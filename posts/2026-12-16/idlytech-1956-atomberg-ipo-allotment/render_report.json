@@ -1,0 +1,80 @@
+[
+ {
+  "size": 94,
+  "lines": 3,
+  "overflow": false,
+  "top": 968,
+  "credit_line": "Image: Atomberg",
+  "slug": "idlytech-1956-atomberg-ipo-allotment",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-16/idlytech-1956-atomberg-ipo-allotment/01.jpg",
+  "scale": 1.461
+ },
+ {
+  "stat": 300,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Chittorgarh, DSIJ, Zerodha; idly's calculation",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-atomberg-ipo-allotment",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlytech-1956-atomberg-ipo-allotment/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 276,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: DSIJ, Chittorgarh, Zerodha",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-atomberg-ipo-allotment",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlytech-1956-atomberg-ipo-allotment/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 164,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Chittorgarh, DSIJ; idly's calculation",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-atomberg-ipo-allotment",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlytech-1956-atomberg-ipo-allotment/04.jpg",
+  "scale": null
+ }
+]

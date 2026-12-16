@@ -1,0 +1,21 @@
+{
+ "account": "idlytech",
+ "headline": "Atomberg's IPO Drew 62 Lakh Applications. Allotment Is Due Today",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": ["atomberg"],
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://atomberg.com/products/aris-ceiling-fan (image file https://cdn.shopify.com/s/files/1/0712/5159/1221/files/aris_gladius_900_sg_pli_09_mar_1.png, Atomberg's own product image)",
+  "licence": "Official company product image, credited Image: Atomberg",
+  "author": "Atomberg",
+  "viewed": true
+ },
+ "sources": [
+  {"name": "The Week", "url": "https://www.theweek.in/news/biz-tech/2026/12/15/atomberg-ipo-subscribed-132-times-check-latest-gmp-allotment-date-and-listing-date-details-here.html", "confirms": "132x subscription, issue size Rs 1,329.57 crore, price band Rs 120-127, lot 118, bidding 11-15 Dec, allotment 16 Dec, listing 18 Dec"},
+  {"name": "DSIJ", "url": "https://insights.dsij.in/dsijarticledetail/atomberg-ipo-allotment-date-check-status-61023", "confirms": "132.64x; QIB 143.64x, NII 146.42x, retail 82.54x; 62,56,727 applications; allotment 16 Dec; refund and demat credit 17 Dec; listing 18 Dec; MUFG Intime; Rs 14,986 per lot"},
+  {"name": "Chittorgarh", "url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/", "confirms": "retail 1,04,35,892 shares, 88,439 max retail allottees; 62,56,727 applications; dates; registrar; subscription page gives shares offered 5,77,28,706 and bid 7,65,70,68,262, retail bid 86,13,35,454"},
+  {"name": "Zerodha", "url": "https://zerodha.com/ipo/464677/atomberg-technologies/", "confirms": "retail reservation 104.36 lakh shares; price band, lot, Rs 14,986; allotment 16 Dec, refund and credit 17 Dec, listing 18 Dec; product range (fans, mixer grinders, water purifiers, smart locks)"},
+  {"name": "Groww", "url": "https://groww.in/blog/atomberg-technologies-ipo-opening-on-december-11-2026-price-band-issue-size-and-key-details", "confirms": "incorporated 2012; retail up to 10% of net issue; dates; registrar MUFG Intime"}
+ ]
+}
