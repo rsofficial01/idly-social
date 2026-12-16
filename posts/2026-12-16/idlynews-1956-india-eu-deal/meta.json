@@ -1,0 +1,104 @@
+{
+ "account": "idlynews",
+ "headline": "India-EU Deal Signing Day: Car Duty to Fall From 110% to 10%",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": [],
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://unsplash.com/photos/modern-glass-building-with-european-union-flags-lURELJ9C_xA",
+  "url": "https://images.unsplash.com/photo-1759169306825-d1d4b832ae3a",
+  "licence": "Unsplash License",
+  "author": "paws and prints (@paws_and_prints)",
+  "viewed": true,
+  "shows": "The Berlaymont, European Commission HQ, Brussels, with EU flags; no people",
+  "size": "6000x4000",
+  "faces": 0,
+  "framing": {
+   "focal": [
+    0.35,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.34,
+   "note": "focal x 0.35 per G3 FIX (curved roofline in, flags above headline)"
+  }
+ },
+ "sources": [
+  {
+   "name": "ThePrint (PTI)",
+   "url": "https://theprint.in/economy/india-eu-set-to-sign-landmark-fta-later-today-an-explainer/3128128/",
+   "confirms": "signing in Brussels with Modi present; 70.4% of lines / 90.7% of India's exports immediate duty elimination; implemented in 2027"
+  },
+  {
+   "name": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/pm-modi-in-brussels-to-sign-historic-india-eu-free-trade-pact-4256318",
+   "confirms": "Modi in Brussels for the signing on 16 Dec"
+  },
+  {
+   "name": "Ministry of Commerce and Industry factsheet",
+   "url": "https://www.commerce.gov.in/wp-content/uploads/2026/01/Factsheet-on-India-EU-trade-deal-27.1.2026.pdf",
+   "confirms": "90.7% of exports (70.4% of tariff lines) immediate duty elimination; textiles, leather & footwear, gems & jewellery"
+  },
+  {
+   "name": "The Statesman",
+   "url": "https://www.thestatesman.com/business/india-eu-fta-to-eliminate-tariffs-on-usd-33-billion-exports-boost-services-trade-commerce-ministry-1503547278.html",
+   "confirms": "tariffs eliminated on over $33 billion of labour-intensive exports (Commerce Ministry)"
+  },
+  {
+   "name": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/india-eu-fta-gives-big-boost-to-domestic-exports-job-creation-513097-2026-01-27",
+   "confirms": "$33.5 billion of labour-intensive exports duty-free on day one"
+  },
+  {
+   "name": "European Commission (EEAS copy of release)",
+   "url": "https://www.eeas.europa.eu/delegations/malawi/eu-and-india-conclude-landmark-free-trade-agreement_en",
+   "confirms": "cars 110% gradually to as low as 10%; wine 150% -> 75% at entry into force -> as low as 20%; olive oil to 0% over five years; machinery/chemicals/pharma mostly eliminated; 96.6% of EU exports"
+  },
+  {
+   "name": "Euronews",
+   "url": "https://www.euronews.com/2026/01/27/eu-inks-mother-of-all-deals-with-india-trade-agreement-amid-global-turmoil",
+   "confirms": "cars gradually 110% -> 10% under quota; wine 150% -> around 20-30%; olive oil to zero; machinery/chemicals/pharma almost entirely eliminated"
+  },
+  {
+   "name": "Business Today (Reuters)",
+   "url": "https://www.businesstoday.in/latest/economy/story/auto-wines-apples-india-eu-fta-gives-a-gradual-tariff-reduction-with-import-quota-513296-2026-01-28",
+   "confirms": "gradual car tariff cut 110% -> 10% with quota"
+  },
+  {
+   "name": "Business Today",
+   "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
+   "confirms": "EU Council cleared signing for 16 Dec; European Parliament consent needed next"
+  },
+  {
+   "name": "Euronews",
+   "url": "https://euronews.com/2026/12/10/eu-india-trade-deal-member-states-give-green-light-to-signature",
+   "confirms": "member states approved signature and provisional application on 9 Dec"
+  },
+  {
+   "name": "EUobserver",
+   "url": "https://euobserver.com/259813/trump-and-xi-pushed-eu-and-india-closer-who-wins-from-their-trade-deal-and-whats-left-unresolved/",
+   "confirms": "talks began 2007; political conclusion 27 Jan 2026"
+  },
+  {
+   "name": "ThePrint (27 Jan)",
+   "url": "https://theprint.in/diplomacy/wines-gems-surgical-equipment-set-to-get-cheaper-the-big-gains-for-india-eu-from-historic-fta/2837731",
+   "confirms": "EU duties: textiles and apparel 12%, marine 26%, eliminated on day one of entry into force"
+  },
+  {
+   "name": "Reuters (via Yahoo Finance, 29 Jan)",
+   "url": "https://finance.yahoo.com/news/india-textile-exporters-pin-hopes-062135304.html",
+   "confirms": "EU to immediately remove duties on 90% of Indian goods incl. the roughly 12% tariff on textiles and apparel"
+  },
+  {
+   "name": "ICRA via ANI (The Tribune, 7 Feb)",
+   "url": "https://www.tribuneindia.com/news/business/fta-to-boost-indian-textiles-pharma-chemicals-agri-exports-as-eu-remains-key-trade-partner-icra/",
+   "confirms": "marine products: tariff reductions of up to 26%"
+  },
+  {
+   "name": "Onmanorama (28 Jan)",
+   "url": "https://www.onmanorama.com/news/kerala/2026/01/28/india-eu-fta-agreement-kerala-benefits-marine-exports-coir.html",
+   "confirms": "certain marine products, duties up to about 26%, reduced to zero"
+  }
+ ]
+}

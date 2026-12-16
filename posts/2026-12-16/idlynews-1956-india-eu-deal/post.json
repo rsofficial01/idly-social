@@ -1,0 +1,57 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-india-eu-deal",
+ "date": "16 Dec 2026",
+ "sources": [
+  "European Commission",
+  "Commerce Ministry",
+  "Euronews",
+  "ThePrint"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "India-EU Deal Signing Day: Car Duty to Fall From 110% to 10%",
+   "photo": "_work/2026-12-16-hourly-1956/desks/idlynews/frame_1/cover_source.png",
+   "photo_credit": "Photo: paws and prints / Unsplash",
+   "focal": [
+    0.35,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "90.7%",
+   "stat_label": "Of India's EU Exports Duty-Free From Day One",
+   "bullets": [
+    "Garments, textiles: 12% EU duty goes to zero",
+    "Marine products: EU duties of up to 26% cut",
+    "Day one expected in 2027, after EU Parliament vote"
+   ],
+   "credit_line": "Sources: Commerce Ministry, ThePrint, Reuters, ICRA via ANI"
+  },
+  {
+   "type": "detail",
+   "stat": "110% TO 10%",
+   "stat_label": "Duty on EU Cars Falls Gradually, Within Quotas",
+   "bullets": [
+    "Wine: 150% now, 75% on day one, 20-30% later",
+    "Olive oil: duty falls to zero within five years",
+    "Machinery, chemicals, pharma duties: mostly eliminated"
+   ],
+   "credit_line": "Sources: European Commission, Euronews, Business Today"
+  },
+  {
+   "type": "detail",
+   "stat": "₹44 LAKH",
+   "stat_label": "Duty at 110% on a ₹40 Lakh Import",
+   "bullets": [
+    "At 10%, the same car pays ₹4 lakh",
+    "Only within the quota, after the phase-down",
+    "idly's illustration; GST and cess come on top"
+   ],
+   "credit_line": "idly calculation from European Commission tariff figures"
+  }
+ ]
+}

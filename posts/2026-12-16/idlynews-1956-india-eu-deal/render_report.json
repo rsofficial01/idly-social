@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Photo: paws and prints / Unsplash",
+  "slug": "idlynews-1956-india-eu-deal",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-16/idlynews-1956-india-eu-deal/01.jpg",
+  "scale": 0.338
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Commerce Ministry, ThePrint, Reuters, ICRA via ANI",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-india-eu-deal",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlynews-1956-india-eu-deal/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 152,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: European Commission, Euronews, Business Today",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-india-eu-deal",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlynews-1956-india-eu-deal/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 192,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly calculation from European Commission tariff figures",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-india-eu-deal",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlynews-1956-india-eu-deal/04.jpg",
+  "scale": null
+ }
+]
