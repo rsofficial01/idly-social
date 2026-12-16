@@ -1,0 +1,57 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-1956-doom-sneakers",
+ "date": "16 Dec 2026",
+ "sources": [
+  "Esquire India",
+  "Comet",
+  "Crocs India",
+  "Superkicks",
+  "Limited Edt"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Comet's Doom Sneakers Sold Out Before Doomsday. These Doom Pairs Haven't",
+   "photo": "_work/2026-12-16-hourly-1956/desks/idlyhype/frame_5/cover_source.png",
+   "photo_credit": "Image: Comet",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹6,299",
+   "stat_label": "Comet's Doctor Doom Pair Sold Out",
+   "bullets": [
+    "Bengaluru label Comet's Avengers: Doomsday drop began 2 Dec",
+    "Comet says the Doom pair sold out in minutes",
+    "Every design, ₹5,499 to ₹6,299, now listed sold out"
+   ],
+   "credit_line": "Sources: Comet, Esquire India, Business News Week"
+  },
+  {
+   "type": "detail",
+   "stat": "FROM ₹6,995",
+   "stat_label": "Doom Pairs Still On Sale In India",
+   "bullets": [
+    "Crocs Doom Comic Clog: ₹6,995, Crocs India store",
+    "adidas AE 3 Doom: ₹14,999 at Superkicks, Limited Edt"
+   ],
+   "credit_line": "Sources: Crocs India, Esquire India, Superkicks, Limited Edt; checked 16 Dec"
+  },
+  {
+   "type": "detail",
+   "stat": "₹696",
+   "stat_label": "More For Crocs' Doom Clog Than Comet's Pair",
+   "bullets": [
+    "Comet's Doom pair: ₹6,299, listed sold out",
+    "Crocs Doom Comic Clog: ₹6,995 on Crocs India",
+    "Doomsday hits Indian cinemas 17 Dec, before the US"
+   ],
+   "credit_line": "idly's maths on Comet and Crocs India prices; Sources: The Week, Esquire India"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "account": "idlyhype",
+ "headline": "Comet's Doom Sneakers Sold Out Before Doomsday. These Doom Pairs Haven't",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": [
+  "thecometuniverse"
+ ],
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://www.wearcomet.com/products/doctor-doom",
+  "licence": "Brand's own product image (Comet product page, gallery image 4), credited Image: Comet",
+  "author": "Comet",
+  "viewed": true,
+  "file": "https://www.wearcomet.com/cdn/shop/files/4_32008f7d-7810-4cce-8122-855a640a9540.jpg",
+  "crop": "box (440, 1330, 3150, 4718) of 3684x4995; Avengers: Doomsday logo and (c) MARVEL mark cropped out"
+ },
+ "sources": [
+  {
+   "name": "Esquire India (2 Dec)",
+   "url": "https://www.esquireindia.co.in/style/grooming/top-sneaker-drops-in-december-2026-air-jordan-11-space-jam-comet-x-avengers-more",
+   "confirms": "Comet x Marvel Avengers: Doomsday collection, Bengaluru label, launched 2 Dec, from ₹5,499"
+  },
+  {
+   "name": "Esquire India (11 Dec)",
+   "url": "https://www.esquireindia.co.in/style/just-landed/doctor-doom-is-everywhere-even-on-your-feet-the-avengers-doomsday-shoes-from-adidas-comet-and-crocs",
+   "confirms": "Comet Doctor Doom X Lows ₹6,299, 2 Dec; Crocs Doom comic Classic Clog ₹6,995, 3 Dec"
+  },
+  {
+   "name": "Business News Week (4 Dec, Comet release)",
+   "url": "https://businessnewsweek.in/business/marvel-avengers-doomsday-launches-on-myntra-in-a-four-day-sneaker-drop/",
+   "confirms": "Myntra drop from 2 Dec; Comet says Doom Edition sold out within minutes"
+  },
+  {
+   "name": "Comet store",
+   "url": "https://www.wearcomet.com/products/doctor-doom",
+   "confirms": "Doom Edition ₹6,299, sold out; collection banner 'THE AVENGERS DOOMSDAY COLLECTION IS SOLD OUT!'; designs ₹5,499-₹6,299 all sold out (checked 16 Dec)"
+  },
+  {
+   "name": "Crocs India store",
+   "url": "https://www.crocs.in/dr-doom-comic-classic-multi-unisex-clog.html",
+   "confirms": "Doctor Doom Comic Classic Clog 212995-90H ₹6,995 in stock (crocs.in catalogue, checked 16 Dec)"
+  },
+  {
+   "name": "Superkicks",
+   "url": "https://www.superkicks.in/products/adidas-anthony-edwards-3-marvel-doctor-doom-silver-metallic-team-dark-green-core-black",
+   "confirms": "adidas Anthony Edwards 3 Marvel Doctor Doom (HP4158) ₹14,999, in stock UK 7-11 (checked 16 Dec)"
+  },
+  {
+   "name": "The Week",
+   "url": "https://www.theweek.in/news/entertainment/2026/11/16/avengers-doomsday-ticket-booking-india-release-date-screen-formats.amp.html",
+   "confirms": "Avengers: Doomsday in Indian theatres 17 Dec, a day before the US"
+  },
+  {
+   "name": "Daily Jagran",
+   "url": "https://www.thedailyjagran.com/entertainment/news/avengers-doomsday-india-advance-bookings-are-live-prices-start-at-just-420-10336610",
+   "confirms": "India release 17 Dec; tickets from about ₹420"
+  },
+  {
+   "name": "Limited Edt",
+   "url": "https://www.limitededt.in/products/anthony-edwards-3-silver-metallic-dark-green-core-black",
+   "confirms": "adidas Anthony Edwards 3 Silver Metallic/Dark Green/Core Black, SKU HP4158 (the Doctor Doom style code), ₹14,999, in stock UK 7-12 (checked 16 Dec 20:28 IST)"
+  }
+ ]
+}

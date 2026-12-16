@@ -1,0 +1,80 @@
+[
+ {
+  "size": 80,
+  "lines": 3,
+  "overflow": false,
+  "top": 1010,
+  "credit_line": "Image: Comet",
+  "slug": "idlyhype-1956-doom-sneakers",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-16/idlyhype-1956-doom-sneakers/01.jpg",
+  "scale": 0.399
+ },
+ {
+  "stat": 292,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Comet, Esquire India, Business News Week",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-doom-sneakers",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlyhype-1956-doom-sneakers/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 144,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Crocs India, Esquire India, Superkicks, Limited Edt; checked 16 Dec",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-doom-sneakers",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlyhype-1956-doom-sneakers/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths on Comet and Crocs India prices; Sources: The Week, Esquire India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-doom-sneakers",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlyhype-1956-doom-sneakers/04.jpg",
+  "scale": null
+ }
+]
