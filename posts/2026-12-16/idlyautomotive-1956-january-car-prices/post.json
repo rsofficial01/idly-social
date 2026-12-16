@@ -1,0 +1,56 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-january-car-prices",
+ "date": "16 Dec 2026",
+ "sources": [
+  "PTI",
+  "Business Today",
+  "Autocar India"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "From Maruti to BMW, 12 Car Brands Get Costlier in January",
+   "photo": "_work/2026-12-16-hourly-1956/desks/idlyautomotive/frame_1/cover_source.png",
+   "photo_credit": "Photo: Suhas Hanjar / Unsplash",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹30,000",
+   "stat_label": "Maruti and Hyundai's Cap From January 2027",
+   "bullets": [
+    "Maruti: up to ₹30,000 on select models",
+    "Maruti hasn't named which models yet",
+    "Hyundai: up to ₹30,000, varies by model"
+   ],
+   "credit_line": "Sources: Autocar India, Business Today, PTI"
+  },
+  {
+   "type": "detail",
+   "stat": "UP TO 5%",
+   "stat_label": "Maximum Rise per Car Brand From 1 January",
+   "bullets": [
+    "MG 5%; Mahindra and Renault 3.5%",
+    "Citroen 3%; Kia and Jeep 2%",
+    "BMW, MINI 3%; Audi 2%; BYD 5%, one variant"
+   ],
+   "credit_line": "Sources: PTI, Business Today"
+  },
+  {
+   "type": "detail",
+   "stat": "₹50,000",
+   "stat_label": "If Your Car Costs ₹10 Lakh: Our Maths",
+   "bullets": [
+    "MG at 5%: up to ₹50,000 more",
+    "Mahindra, Renault 3.5%: up to ₹35,000",
+    "Maruti, Hyundai ₹30,000 cap; Kia 2%: ₹20,000"
+   ],
+   "credit_line": "idly's maths on PTI, Business Today figures"
+  }
+ ]
+}

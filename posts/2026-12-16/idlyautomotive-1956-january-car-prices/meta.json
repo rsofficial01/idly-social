@@ -1,0 +1,22 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-1956-january-car-prices",
+ "headline": "From Maruti to BMW, 12 Car Brands Get Costlier in January",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": [],
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://unsplash.com/photos/jOLJWzGb-aw",
+  "licence": "Unsplash License",
+  "author": "Suhas Hanjar",
+  "viewed": true
+ },
+ "sources": [
+  {"name": "PTI (via Kashmir Reader, 15 Dec 2026)", "url": "https://kashmirreader.com/2026/12/15/cars-set-to-get-costlier-from-january-hyundai-mahindra-kia-luxury-brands-announce-price-hikes/", "confirms": "Hyundai up to Rs 30,000 (varies by model/variant); Mahindra up to 3.5% (avg 1.5%); Kia up to 2%; Renault up to 3.5% (avg 1.5%); JSW MG up to 5%; Citroen up to 3%, Jeep up to 2%; Audi up to 2%; BMW and MINI up to 3%; BYD up to 5% on Sealion 7 Dynamic only; from 1 January"},
+  {"name": "PTI (via The Pioneer, 16 Dec 2026 07:42)", "url": "https://dailypioneer.com/automobile/automakers-gear-up-for-january-price-hikes-as-rising-costs-squeeze-margins", "confirms": "same PTI figures; rising input costs"},
+  {"name": "Business Today (16 Dec 2026 10:08 IST)", "url": "https://www.businesstoday.in/latest/economy/story/cars-acs-fmcg-items-whats-set-to-become-costlier-from-january-1-2027-573606-2026-12-16", "confirms": "Maruti up to Rs 30,000 on select models; Hyundai up to Rs 30,000; Mahindra 3.5%, Kia 2%, Renault 3.5%, MG 5%, Jeep 2%, Citroen 3%, Audi 2%, BMW/MINI 3%, BYD 5% Sealion 7 Dynamic only; higher input costs"},
+  {"name": "Autocar India (16 Dec 2026)", "url": "https://www.autocarindia.com/car-news/maruti-to-hike-prices-by-up-to-rs-30000-in-january-2027-441599", "confirms": "Maruti up to Rs 30,000 across select models from January 2027, models not yet named, input costs; Hyundai Rs 30,000; MG up to 5%"},
+  {"name": "AckoDrive", "url": "https://ackodrive.com/news/hyundai-cars-to-get-costlier-by-up-to-30-000-from-january-2027/", "confirms": "Hyundai up to Rs 30,000 from January 2027"}
+ ]
+}
