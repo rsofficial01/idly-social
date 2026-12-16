@@ -1,0 +1,80 @@
+[
+ {
+  "size": 86,
+  "lines": 3,
+  "overflow": false,
+  "top": 992,
+  "credit_line": "Image: Marvel Studios",
+  "slug": "idlynerd-1956-doomsday-50-lakh-tickets",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-16/idlynerd-1956-doomsday-50-lakh-tickets/01.jpg",
+  "scale": 1.0
+ },
+ {
+  "stat": 192,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Sacnilk, Esquire India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-doomsday-50-lakh-tickets",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlynerd-1956-doomsday-50-lakh-tickets/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 204,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Sacnilk, Esquire India, Koimoi, IANS",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-doomsday-50-lakh-tickets",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlynerd-1956-doomsday-50-lakh-tickets/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 284,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Sacnilk, Esquire India, THR India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-doomsday-50-lakh-tickets",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-16/idlynerd-1956-doomsday-50-lakh-tickets/04.jpg",
+  "scale": null
+ }
+]

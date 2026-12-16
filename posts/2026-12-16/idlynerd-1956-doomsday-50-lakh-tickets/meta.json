@@ -1,0 +1,29 @@
+{
+ "account": "idlynerd",
+ "headline": "Avengers: Doomsday Sells 50 Lakh Tickets in India Before Opening Day",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": ["marvel"],
+ "tag_evidence": "marvel.com's own Avengers: Doomsday film page links to https://www.instagram.com/marvel (confirmed and recorded by the 17 Nov and 20 Nov @idlynerd desks in their meta.json). marvel.com blocked automated fetches on 16 Dec, so @marvelstudios could not be confirmed and is not tagged. Marvel Studios owns the still.",
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://movies.disney.com/avengers-doomsday",
+  "image_url": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengersdoomsday_dr_doom_6cc246af.jpeg?region=0,0,1300,730",
+  "licence": "official studio publicity still (gallery on Disney's own film page, '(c) 2026 Marvel. All Rights Reserved.'), editorial use with credit 'Image: Marvel Studios'",
+  "author": "Marvel Studios",
+  "size": "1300x730, framed full-bleed 4:5 (focal [0.5, 0.5], zoom 1.0, upscale 1.85x, sharpened)",
+  "subject": "Doctor Doom fully masked and hooded, arms out, robots behind; no face, no skin, no lettering, no watermark",
+  "faces": 0,
+  "local": "_work/2026-12-16-hourly-1956/desks/idlynerd/img/doom-still.jpg",
+  "framing_photo": "_work/2026-12-16-hourly-1956/desks/idlynerd/frame_1/cover_source.png",
+  "viewed": true
+ },
+ "sources": [
+  {"name": "Sacnilk", "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Overall_Advance_Booking_Report", "confirms": "Data 7:06 PM IST 16 Dec: 53.97 lakh tickets excl. blocked (59.46 lakh incl.), Rs 261.10 cr gross incl. blocked, Day 1 Rs 113.43 cr gross (Rs 104.78 cr excl.), 1,722 housefull shows, 17-20 Dec tickets excl. blocked 53.12 lakh, languages, formats; 20 Nov count 5.57 lakh (our 20 Nov handoff)"},
+  {"name": "Esquire India", "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/avengers-doomsday-advance-booking-release-date-ticket-prices-and-where-to-book-robert-downey-jr-and-chris-evans-starrer", "confirms": "16 Dec 7:51 AM, citing Sacnilk: 51.69 lakh tickets excl. blocked, Rs 250.49 cr gross, Day 1 Rs 109.63 cr gross / Rs 100.97 cr excl., 1,751 housefull shows, India 17 Dec a day before the 18 Dec international release, four languages, formats"},
+  {"name": "Koimoi", "url": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-1-advance-booking-officially-biggest-hollywood-opener-of-all-time-bye-bye-spider-man-brand-new-day/", "confirms": "13 Dec: biggest Hollywood opener in India on pre-sales alone (Day 1 Rs 64.02 cr net vs Spider-Man: Brand New Day Rs 61 cr); 15 Dec report: Day 1 Rs 89.51 cr gross excl. blocked, ATP Rs 430, release 17 Dec"},
+  {"name": "The Hollywood Reporter India", "url": "https://www.hollywoodreporterindia.com/features/insight/avengers-doomsday-crosses-200-crore-in-advance-bookings-in-india-sells-over-38-lakh-tickets", "confirms": "14 Dec: Rs 202.18 cr gross, 38.65 lakh tickets; India release 17 Dec, a day before the US; language split"},
+  {"name": "The Week", "url": "https://www.theweek.in/news/entertainment/2026/12/14/avengers-doomsday-india-advance-bookings-record.html", "confirms": "14 Dec: Rs 206.09 cr advance incl. blocked; first Hollywood film past Rs 200 cr in advance bookings in India"},
+  {"name": "IANS (Free Press Journal)", "url": "https://www.freepressjournal.in/entertainment/avengers-endgame-breaks-box-office-records-in-india", "confirms": "Endgame India opening day 2019: Rs 63.21 cr gross, Rs 53.10 cr net (also IANS in Business Standard)"}
+ ]
+}

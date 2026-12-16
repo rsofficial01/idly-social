@@ -1,0 +1,49 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-1956-doomsday-50-lakh-tickets",
+ "date": "16 Dec 2026",
+ "sources": ["Sacnilk", "Koimoi", "Esquire India"],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Avengers: Doomsday Sells 50 Lakh Tickets in India Before Opening Day",
+   "photo": "/home/user/idly-social/_work/2026-12-16-hourly-1956/desks/idlynerd/frame_1/cover_source.png",
+   "photo_credit": "Image: Marvel Studios",
+   "focal": [0.5, 0.5],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "50 LAKH+",
+   "stat_label": "Doomsday Tickets Sold in India Before Release",
+   "bullets": [
+    "Tracker Sacnilk's count at 7 PM on 16 Dec",
+    "Nearly 10x Sacnilk's 5.57 lakh count on 20 Nov",
+    "Over 1,700 shows already housefull"
+   ],
+   "credit_line": "Sources: Sacnilk, Esquire India"
+  },
+  {
+   "type": "detail",
+   "stat": "₹100 CR+",
+   "stat_label": "Doomsday's Gross Opening-Day Pre-Sales in India",
+   "bullets": [
+    "Over ₹250 crore gross across all show dates",
+    "Endgame's whole 2019 opening day: ₹63.21 crore gross",
+    "Koimoi: biggest Hollywood opener on pre-sales alone"
+   ],
+   "credit_line": "Sources: Sacnilk, Esquire India, Koimoi, IANS"
+  },
+  {
+   "type": "detail",
+   "stat": "17 DEC",
+   "stat_label": "Avengers: Doomsday Opens in Indian Cinemas Thursday",
+   "bullets": [
+    "A day before its US release on 18 Dec",
+    "In English, Hindi, Tamil and Telugu",
+    "Average ticket about ₹440, idly's maths on Sacnilk data"
+   ],
+   "credit_line": "Sources: Sacnilk, Esquire India, THR India"
+  }
+ ]
+}
