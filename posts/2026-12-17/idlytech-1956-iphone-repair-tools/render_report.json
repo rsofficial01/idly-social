@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "size": 98,
+   "lines": 3,
+   "overflow": false,
+   "top": 956,
+   "credit_line": "Image: Apple",
+   "slug": "idlytech-1956-iphone-repair-tools",
+   "slide": 1,
+   "type": "cover",
+   "jpg": "posts/2026-12-17/idlytech-1956-iphone-repair-tools/01.jpg",
+   "scale": 1.0
+  },
+  {
+   "stat": 256,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Servify, Beebom, Analytics Insight, Gizbot",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-1956-iphone-repair-tools",
+   "slide": 2,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlytech-1956-iphone-repair-tools/02.jpg",
+   "scale": null
+  },
+  {
+   "stat": 168,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "idly's maths on Servify's listed prices; Sources: Servify, Gizbot, Analytics Insight",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-1956-iphone-repair-tools",
+   "slide": 3,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlytech-1956-iphone-repair-tools/03.jpg",
+   "scale": null
+  },
+  {
+   "stat": 284,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Apple Newsroom, FoneArena",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-1956-iphone-repair-tools",
+   "slide": 4,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlytech-1956-iphone-repair-tools/04.jpg",
+   "scale": null
+  }
+ ],
+ "problems": []
+}

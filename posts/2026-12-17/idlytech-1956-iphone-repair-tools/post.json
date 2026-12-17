@@ -1,0 +1,60 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1956-iphone-repair-tools",
+ "date": "17 Dec 2026",
+ "story_id": null,
+ "sources": [
+  "Apple Newsroom",
+  "Servify",
+  "Beebom",
+  "Analytics Insight",
+  "Gizbot",
+  "FoneArena"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "23 Tools Listed for a DIY iPhone 17 Battery Swap Cost ₹1.94 Lakh",
+   "photo": "_work/2026-12-17-hourly-1956/desks/idlytech/frame_3/cover_source.png",
+   "photo_credit": "Image: Apple",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹11,000",
+   "stat_label": "Genuine iPhone 17 Battery, Bought to Fit Yourself",
+   "bullets": [
+    "Price includes all taxes on Servify's portal",
+    "Apple's own fitted estimate: ₹10,900, tax may apply",
+    "iPhone 13 battery ₹9,900; iPhone 17 Pro ₹12,900"
+   ],
+   "credit_line": "Sources: Servify, Beebom, Analytics Insight, Gizbot"
+  },
+  {
+   "type": "detail",
+   "stat": "₹1.94 LAKH",
+   "stat_label": "23 Tools for One iPhone 17 Battery Swap",
+   "bullets": [
+    "Nearly 18 times the price of the battery",
+    "Priciest: a heated display pocket at ₹42,300",
+    "Sold separately; the portal shows no rental option"
+   ],
+   "credit_line": "idly's maths on Servify's listed prices; Sources: Servify, Gizbot, Analytics Insight"
+  },
+  {
+   "type": "detail",
+   "stat": "17 DEC",
+   "stat_label": "Apple's Repair Programmes Go Live in India",
+   "bullets": [
+    "Parts and tools sold at trustedspareparts.com, via Servify",
+    "Covers iPhone, iPad, Mac and Studio Display",
+    "Independent repair shops can open business accounts"
+   ],
+   "credit_line": "Sources: Apple Newsroom, FoneArena"
+  }
+ ]
+}

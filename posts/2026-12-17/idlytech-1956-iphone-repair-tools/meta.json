@@ -1,0 +1,101 @@
+{
+ "account": "idlytech",
+ "headline": "23 Tools Listed for a DIY iPhone 17 Battery Swap Cost ₹1.94 Lakh",
+ "title": "Apple's Self Service Repair and Genuine Parts Distributor programmes went live in India on 17 Dec 2026 via Servify (trustedspareparts.com); a genuine iPhone 17 battery is ₹11,000 incl. taxes (Apple's fitted estimate ₹10,900, tax may apply) and the portal's iPhone 17 battery page lists 23 tools totalling ₹1,94,500",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": [
+  "apple"
+ ],
+ "tag_evidence": "Main, 20:30 IST: Apple's own sites carry no Instagram link, but the handle @apple is confirmed in two sources, as recorded for the 22 Nov @idlytech post (posts/2026-11-22/idlytech-2057-iphone17-flipkart-price/sources.md): TechCrunch 7 Aug 2017 https://techcrunch.com/2017/08/07/apple-has-an-official-instagram-account-showcasing-photos-shot-on-iphone/ and Digital Trends https://digitaltrends.com/mobile/apples-instagram-account-is-live/. Apple is the image owner (Apple Newsroom press image).",
+ "idly_article": false,
+ "story_id": null,
+ "related_idly_articles": [
+  3790
+ ],
+ "photo_source": {
+  "page": "https://www.apple.com/newsroom/2025/09/apple-debuts-iphone-17/",
+  "image_url": "https://www.apple.com/newsroom/images/2025/09/apple-debuts-iphone-17/article/Apple-iPhone-17-color-lineup-250909_big.jpg.large_2x.jpg",
+  "licence": "Apple Newsroom press image, credited 'Image: Apple'",
+  "author": "Apple",
+  "size": "1960x1102 (crop x 50-932 x full height, 4:5, enlarged 1.22x with pipeline.framing render_input Lanczos + light unsharp mask to 1080x1350)",
+  "subject": "iPhone 17 (lavender and blue), rear camera modules; the phone whose battery/tool prices the post is about",
+  "faces": 0,
+  "local": "_work/2026-12-17-hourly-1956/desks/idlytech/Apple-iPhone-17-color-lineup-250909_big.jpg",
+  "framing_photo": "_work/2026-12-17-hourly-1956/desks/idlytech/frame_3/cover_source.png",
+  "focal": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "viewed": true
+ },
+ "rejected_images": [
+  "Apple Newsroom repair photos (Apple_Right-to-repair_Hero 2022/2026, Apple-Self-Service-Repair-iPhone 2024): show a person (hands, back of head) - deleted",
+  "Apple Newsroom 2021 Self Service Repair images and support.apple.com repair banner: illustrations with people - deleted",
+  "Servify portal banners (banner-iphone.jpg, carousel-parts-2.jpg): iPhone parts flat-lay with garbled battery text, looks AI-generated/over-processed; provenance unclear - not used",
+  "Apple iPhone 17 hero (portrait): logo could only sit on a phone edge or the camera got cut at the top - replaced by the colour-lineup image"
+ ],
+ "sources": [
+  {
+   "name": "Apple Newsroom India (17 Dec 2026)",
+   "url": "https://www.apple.com/in/newsroom/2026/12/apple-launches-new-repair-options-in-india/",
+   "confirms": "Self Service Repair and Genuine Parts Distributor now available in India through Servify at trustedspareparts.com; display and battery repairs on supported iPhone, iPad, Mac, Studio Display; independent repair businesses can set up a Servify account"
+  },
+  {
+   "name": "FoneArena (17 Dec 2026)",
+   "url": "https://www.fonearena.com/blog/498945/apple-self-service-repair-india.html",
+   "confirms": "both programmes live in India via Servify/trustedspareparts.com; iPhone, iPad, Mac, Studio Display; repair businesses create a Servify account"
+  },
+  {
+   "name": "Digit",
+   "url": "https://www.digit.in/news/general/apple-brings-self-service-repair-and-genuine-parts-distributor-programmes-to-india.html",
+   "confirms": "launch of both programmes in India"
+  },
+  {
+   "name": "Servify Trusted Spare Parts: iPhone 17 battery page (checked 20:05-20:12 IST)",
+   "url": "https://www.trustedspareparts.com/parts/iphone-17/battery",
+   "confirms": "Battery, iPhone 17, India HN661-56064 ₹11,000 incl. of all taxes; 'Tools 23' with prices (sum ₹1,94,500); Adjustable Heated Display Pocket 3.0 ₹42,300; 'Also Recommended 1' (₹900, excluded); Add to Bag only, no rental"
+  },
+  {
+   "name": "Servify Trusted Spare Parts: iPhone parts catalogue",
+   "url": "https://www.trustedspareparts.com/shop?cat=iphone",
+   "confirms": "iPhone 13 battery ₹9,900; iPhone 17 Pro battery (eSIM) ₹12,900 (page 2); all incl. of all taxes"
+  },
+  {
+   "name": "Servify Trusted Spare Parts: Terms, Shipping, Returns, Warranty, Contact (checked 20:12 IST)",
+   "url": "https://www.trustedspareparts.com/terms",
+   "confirms": "no rental, hire or tool-kit option mentioned anywhere"
+  },
+  {
+   "name": "Beebom Gadgets (17 Dec 2026, 15:17 IST)",
+   "url": "https://gadgets.beebom.com/news/apple-self-service-repair-india-launch",
+   "confirms": "iPhone 17 battery ₹11,000 self-repair vs ₹10,900 Apple fitted (Apple's estimates may exclude tax); iPhone 17 Pro battery ₹12,900; 23 tools on the iPhone 17 battery list"
+  },
+  {
+   "name": "Analytics Insight (17 Dec 2026)",
+   "url": "https://www.analyticsinsight.net/news/apple-now-lets-you-buy-genuine-spare-parts-in-india-see-the-full-price-list",
+   "confirms": "iPhone 17 battery ₹11,000 via Servify vs ₹10,900 at Apple service centre incl. labour; 23 tools; adjustable heated display pocket ₹42,300"
+  },
+  {
+   "name": "Gizbot (17 Dec 2026, 17:00 IST)",
+   "url": "https://www.gizbot.com/mobile/news/apple-self-service-repair-india-iphone-battery-display-price-servify-130449.html",
+   "confirms": "iPhone 13 battery ₹9,900; iPhone 15/16 batteries ₹11,000; prices incl. taxes; tools sold separately, no rental option seen; battery fixture ₹13,000, torque drivers ₹10,400-13,000, repair tray ₹3,500, heated display removal fixture ₹27,700"
+  },
+  {
+   "name": "Apple Support India: Self Service Repair",
+   "url": "https://support.apple.com/en-in/self-service-repair",
+   "confirms": "parts and tools purchased from distributor Servify (trustedspareparts.com); out-of-warranty repairs; for people with repair experience"
+  },
+  {
+   "name": "Apple Support India: battery replacement",
+   "url": "https://support.apple.com/en-in/iphone/repair/battery-replacement",
+   "confirms": "out-of-warranty estimates 'may be subject to tax'; final fee after inspection (price widget did not load for us)"
+  }
+ ],
+ "idly_maths": {
+  "tool_sum": "700 + 42,300 + 8,700 + 1,300 + 24,400 + 900 + 27,700 + 2,400 + 13,000 + 1,600 + 1,300 + 3,500 + 200 + 500 + 1,100 + 1,500 + 1,300 + 1,600 + 13,000 + 11,100 + 10,400 + 13,000 + 13,000 = ₹1,94,500 (23 tools, all incl. of all taxes)",
+  "ratio": "1,94,500 / 11,000 = 17.68 -> 'nearly 18 times'",
+  "note": "Beebom/Analytics Insight's 'top five tools = ₹1,16,100' does not match the portal (top five = ₹1,20,400) and is not used"
+ },
+ "main_recheck": "20:25 IST: trustedspareparts.com iPhone 17 battery page re-read: ₹11,000, 23 tools, prices sum ₹1,94,500 (re-added), no rental/kit; Beebom (17 Dec) ₹11,000 vs ₹10,900 fitted, 23 tools; Apple Newsroom India (17 Dec) programmes live via Servify."
+}
