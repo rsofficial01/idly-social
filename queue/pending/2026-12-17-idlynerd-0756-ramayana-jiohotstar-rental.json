@@ -1,0 +1,74 @@
+{
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "Ramayana: Part One streams on JioHotstar from 17 Dec as its first rental (TVoD) title; plus Chor Nikal Ke Bhaga 2 and Unaccustomed Earth (Netflix) and Call Me Bae S2 (Prime Video), all 17 Dec",
+  "headline": "Ramayana Streams on JioHotstar Today, but Subscribers Must Pay Extra",
+  "caption": "Ramayana: Part One streams on JioHotstar from today, 17 December, in an extended edition with never-before-seen footage, JioHotstar says. It is the app's first rental (TVoD) title, so a regular monthly or annual JioHotstar subscription does not include it and viewers pay separately to watch (JioStar; Esquire India). JioHotstar's announcements do not state the rental price.\n\nThe film plays in seven languages: Hindi, Tamil, Telugu, Kannada, Malayalam, English and, for the first time, Bhojpuri. It reached cinemas on 5 November, 42 days before its streaming premiere, and JioStar put its worldwide box office at over ₹1,900 crore on 11 December, 37 days in. That is over ₹51 crore a day on average, by idly's maths. Until now JioHotstar had no rental titles: its biggest launch, Dhurandhar The Revenge, drew 50 million viewers in its opening weekend in June, JioStar said.\n\nAlso new from today, 17 December: on Netflix, Chor Nikal Ke Bhaga 2, the Hindi heist sequel with Yami Gautam Dhar and Sunny Kaushal, and Unaccustomed Earth, the series based on Jhumpa Lahiri's stories with Freida Pinto and Siddharth; on Prime Video, Call Me Bae Season 2.\n\nWill your family rent Ramayana this weekend?\n\nSources: JioStar, Esquire India, The Hollywood Reporter India, Sacnilk, DT Next, Siasat, The Week, Netflix Tudum\n\n#Ramayana #JioHotstar #NewOnOTT #OTTReleases #idlynerd",
+  "alt_text": "A still from JioHotstar's official promo for Ramayana: Part One, under the headline \"Ramayana Streams on JioHotstar Today, but Subscribers Must Pay Extra\". The next slides say the extended edition streams from 17 December as JioHotstar's first rental title in 7 languages, that it reached streaming 42 days after its 5 November cinema release with over ₹1,900 crore worldwide (over ₹51 crore a day by idly's maths), and list Chor Nikal Ke Bhaga 2 and Unaccustomed Earth on Netflix and Call Me Bae Season 2 on Prime Video, all from 17 December.",
+  "sources": [
+    "JioStar",
+    "Esquire India",
+    "The Hollywood Reporter India",
+    "Sacnilk"
+  ],
+  "detail_slides": [
+    {
+      "stat": "17 DEC",
+      "stat_label": "Ramayana Extended Edition Streams on JioHotstar",
+      "bullets": [
+        "First rental title: subscription plans don't include it",
+        "Adds never-before-seen footage, JioHotstar says",
+        "7 languages, Bhojpuri for the first time"
+      ],
+      "credit_line": "Sources: JioStar, Esquire India, THR India"
+    },
+    {
+      "stat": "42 DAYS",
+      "stat_label": "Ramayana's Gap From Cinemas to JioHotstar",
+      "bullets": [
+        "In cinemas 5 Nov; on JioHotstar 17 Dec",
+        "₹1,900 crore+ worldwide in its first 37 days",
+        "idly's maths: over ₹51 crore a day, on average"
+      ],
+      "credit_line": "Sources: JioStar, THR India; idly's maths"
+    },
+    {
+      "stat": "3 MORE",
+      "stat_label": "Also New on OTT in India Today",
+      "bullets": [
+        "Netflix: Chor Nikal Ke Bhaga 2 (Hindi)",
+        "Netflix: Unaccustomed Earth, from Jhumpa Lahiri's stories",
+        "Prime Video: Call Me Bae Season 2"
+      ],
+      "credit_line": "Sources: The Week, Netflix Tudum, THR India, Esquire India"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=Au4VcK_h6zQ",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=EYsEENhemrc"
+      }
+    ]
+  },
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 2,
+      "original": 1,
+      "alone": 2,
+      "total": 13,
+      "notes": "hook 2: the year's biggest Indian film reaches homes today with a clear stake on the cover (subscribers pay extra), no price or model code. send 2: the family WhatsApp forward today (parents who missed Ramayana in cinemas: it's on JioHotstar from today but the plan doesn't cover it); a new milestone (streaming premiere), not a box-office follow-up, and a new cover still (JioHotstar's 16 Dec promo). keep 2: dates and apps on slides (17 Dec for Ramayana + 3 more titles, 5 Nov cinema date, 7 languages); risk of keep 1 because the rental price is not on a slide (JioHotstar never published it). reply 2: one-word answer about the reader's own weekend ('Will your family rent Ramayana this weekend?'). original 1: idly's 42-day gap and ₹51 crore-a-day maths and the Dhurandhar The Revenge contrast are light; weekly OTT lists are a common format. alone 2: every slide names its subject and app/date. Cover still not yet seen (lane): hook could fall to 1 if the 1.9x upscale is soft or lettering sits on it."
+    }
+  },
+  "created_at": "2026-12-17T08:17:04+05:30",
+  "tags": [],
+  "notes": "idlynerd desk, hourly run 0756 (Thu 17 Dec). OTT-weekend special led by Ramayana's JioHotstar rental premiere. Image: JioHotstar's own Ramayana promo (16 Dec) then its 11 Dec campaign film, both oEmbed-confirmed @JioHotstar uploads (allowlisted). World Of Ramayana trailers left out: both failed lane framing on 20 Nov. If both attempts fail framing: SKIP, no text cover. Gates: G1 BUILD (idlynerd-G1-r1, fixes applied: no price anywhere, new JioHotstar promo image, one list slide), G2G3 PASS (idlynerd-G2G3-r2). G4 pending on the lane render."
+}
