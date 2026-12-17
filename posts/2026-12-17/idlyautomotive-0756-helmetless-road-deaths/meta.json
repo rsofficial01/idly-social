@@ -1,0 +1,67 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-0756-helmetless-road-deaths",
+ "headline": "59,161 Died Without a Helmet on India's Roads in 2025, Government Data Shows",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": [],
+ "tag_evidence": "No tag: the cover is an independent photographer's Unsplash photo, not a brand/maker image; the rider is a private individual (never tagged).",
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://unsplash.com/photos/man-riding-a-motorcycle-on-a-street-NWsYc4Ueh1Q",
+  "image_url": "https://images.unsplash.com/photo-1768227159966-212b475237b7?fm=jpg&q=85&w=3000",
+  "licence": "Unsplash License",
+  "author": "Saksham Vikram",
+  "size": "3000x4512",
+  "subject": "Adult rider without a helmet on a Hero commuter motorcycle, seen from behind, on an Indian street (MP-series registration, Hindi signage, Dial 112 police SUV); Unsplash gives no place name and the post claims none",
+  "faces": 0,
+  "local": "_work/2026-12-17-hourly-0756/desks/idlyautomotive/img/saksham-moto.jpg",
+  "edited": "_work/2026-12-17-hourly-0756/desks/idlyautomotive/img/saksham-moto-plates-pixelated.jpg",
+  "edits": "number plates (motorcycle and police SUV) pixelated by idly; no other change",
+  "framing_photo": "_work/2026-12-17-hourly-0756/desks/idlyautomotive/frame_1/cover_source.png",
+  "focal": [
+   0.5,
+   0.54
+  ],
+  "zoom": 1.0,
+  "upscale": 0.36,
+  "viewed": true
+ },
+ "sources": [
+  {
+   "name": "PTI via ThePrint (12 Dec 2026)",
+   "url": "https://theprint.in/economy/road-accidents-in-india-claimed-1-85-lakh-lives-in-2025-morth/3124788/",
+   "confirms": "MoRTH Road Accidents in India 2025: 1,84,769 deaths (+4.3%, highest on record), 5,03,945 accidents, 506 deaths a day"
+  },
+  {
+   "name": "Free Press Journal (12 Dec 2026)",
+   "url": "https://www.freepressjournal.in/india/india-records-506-road-deaths-daily-in-2025-highest-annual-toll-ever-morth",
+   "confirms": "report released 11 Dec; 1,84,769 deaths; 506 a day; two-wheeler users 88,070 = 47.7%; over-speeding 70.4% (1,30,134 deaths)"
+  },
+  {
+   "name": "Autocar India (16 Dec 2026)",
+   "url": "https://www.autocarindia.com/industry/india-records-504-lakh-accidents-and-185-lakh-fatalities-in-2025-441596",
+   "confirms": "1,84,769 deaths; 59,161 not wearing helmets (43,236 riders + 15,925 pillion); two-wheelers 47.7%; over-speeding 70.4%"
+  },
+  {
+   "name": "The Statesman via Asia News Network (14 Dec 2026)",
+   "url": "https://asianews.network/one-death-every-nine-minutes-indias-road-accidents-killed-nearly-60000-people-not-wearing-helmets-in-2025/",
+   "confirms": "59,161 helmetless deaths: 43,236 drivers, 15,925 passengers; 88,070 two-wheeler deaths = 47.7%; total 1,84,769"
+  },
+  {
+   "name": "Autocar India (14 Dec 2026)",
+   "url": "https://www.autocarindia.com/bike-news/government-proposes-mandatory-abs-for-l2-two-wheelers-from-april-2028-441572",
+   "confirms": "MoRTH draft: ABS on L2 two-wheelers made from 1 Apr 2028 (L2 = above L1 limits, e.g. motorcycles over 50cc); two helmets with each new purchase; still a draft"
+  },
+  {
+   "name": "Business Today (14 Dec 2026)",
+   "url": "https://www.businesstoday.in/india/story/buying-a-two-wheeler-govt-proposes-two-helmets-with-every-purchase-stricter-safety-rules-from-2028-573069-2026-12-14",
+   "confirms": "draft: two BIS helmets with every two-wheeler sold; anti-lock braking from 1 Apr 2028; suggestions within 30 days"
+  },
+  {
+   "name": "Autocar Professional",
+   "url": "https://www.autocarpro.in/news/india-proposes-abs-for-l2-two-wheelers-from-april-2028-along-with-two-helmets-at-purchase-136546",
+   "confirms": "ABS on L2 from 1 Apr 2028; two helmets at purchase; draft amendment to CMVR 1989"
+  }
+ ]
+}

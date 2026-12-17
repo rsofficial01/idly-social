@@ -1,0 +1,56 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-helmetless-road-deaths",
+ "date": "17 Dec 2026",
+ "sources": [
+  "MoRTH via PTI",
+  "Autocar India",
+  "The Statesman"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "59,161 Died Without a Helmet on India's Roads in 2025, Government Data Shows",
+   "photo": "_work/2026-12-17-hourly-0756/desks/idlyautomotive/frame_1/cover_source.png",
+   "photo_credit": "Photo: Saksham Vikram / Unsplash",
+   "focal": [
+    0.5,
+    0.54
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "59,161",
+   "stat_label": "Helmetless Road Deaths in India in 2025",
+   "bullets": [
+    "43,236 were riders; 15,925 were pillion passengers",
+    "All road deaths in 2025: 1,84,769, a record",
+    "Two-wheeler users: 88,070 deaths, 47.7% of all"
+   ],
+   "credit_line": "Source: MoRTH, Road Accidents in India 2025 (via PTI, Autocar India, The Statesman)"
+  },
+  {
+   "type": "detail",
+   "stat": "162 A DAY",
+   "stat_label": "Helmetless Road Deaths per Day: Our Maths",
+   "bullets": [
+    "59,161 deaths ÷ 365 days = 162 a day",
+    "No helmet: 32% of all 2025 road deaths",
+    "Pillion riders: 27% of the helmetless dead"
+   ],
+   "credit_line": "idly's maths on MoRTH's 2025 figures"
+  },
+  {
+   "type": "detail",
+   "stat": "1 APR 2028",
+   "stat_label": "Proposed Start Date for ABS on Two-Wheelers",
+   "bullets": [
+    "ABS would cover bikes and scooters above 50cc",
+    "Same draft: two helmets with every new two-wheeler",
+    "Still a draft; the final rules aren't notified"
+   ],
+   "credit_line": "Sources: Autocar India, Business Today, Autocar Professional"
+  }
+ ]
+}
