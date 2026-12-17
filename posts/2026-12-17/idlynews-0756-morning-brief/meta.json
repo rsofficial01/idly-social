@@ -1,0 +1,156 @@
+{
+ "account": "idlynews",
+ "headline": "47 Lakh Names Left Off Delhi's Draft Voter Roll: Deadline Now 31 December",
+ "format": "special",
+ "special": "Morning Brief",
+ "title": "Morning Brief, Thu 17 Dec 2026: Delhi SIR enumeration deadline extended to 31 Dec (SC, 16 Dec; final roll 31 Jan 2027) (lead); Chinakuri colliery blast: 18 dead, about 40 unaccounted as of Wed; 850-seat Lok Sabha law: SC hearing 6 Jan, fresh PIL alleges defections/coercion, TMC seeks disqualification of 21 MPs; India-EU FTA signed in Brussels 16 Dec, in force expected mid-2027; Houthi projectile hit Saudi power plant in Jazan (coalition), MEA: 2 Indian crew missing off Oman.",
+ "tags": [],
+ "tag_evidence": "No tag: the cover is a Wikimedia Commons photo by an individual photographer (Subhashish Panigrahi), not a brand's or studio's own image.",
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1920px-Supreme_Court_of_India.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Subhashish Panigrahi",
+  "size": [
+   1920,
+   1280
+  ],
+  "subject": "Dome, drum and tricolour of the Supreme Court of India building, Tilak Marg, New Delhi (photo taken 11 Dec 2019); the court that issued the 16 Dec order",
+  "faces": 0,
+  "local": "_work/2026-12-17-hourly-0756/desks/idlynews/img/SC_Panigrahi.jpg",
+  "framing_photo": "_work/2026-12-17-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+  "focal": [
+   0.27,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 1.05,
+  "viewed": true,
+  "credit": "Photo: Subhashish Panigrahi / Wikimedia Commons, CC BY-SA 4.0",
+  "not_reused": "Page used Supreme_Court_of_India_01.jpg (10 Nov, 21 Nov) and Hon'ble_Apex_Court.jpg (10 Nov, 16 Nov); this is a different file."
+ },
+ "sources": [
+  {
+   "name": "Bar & Bench",
+   "url": "https://www.barandbench.com/news/delhi-sir-supreme-court-extends-enumeration-deadline-for-left-out-voters-to-december-31",
+   "confirms": "SC bench, 16 Dec; deadline 7 Dec -> 31 Dec; claims to 15 Jan; final roll 31 Jan 2027 (was 22 Dec); physical forms at every BLO office; EC agreed; EC counsel: voters who filed Form 6 under duress were issued new voter IDs, 'makes no difference' as they remain voters"
+  },
+  {
+   "name": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/sc-asks-ec-to-extend-deadline-for-left-out-delhi-voters-to-submit-enumeration-forms-till-dec-31/3128554",
+   "confirms": "Same order and dates; ~47 lakh omitted from ~1.45 crore; EC 8 Dec press note: 95,358 forms collected; ASDD categories; Form 6: about 5 lakh applications; petitioners say ~5 lakh were 'forced' to file Form 6 and got new EPIC numbers; court to consider at next hearing"
+  },
+  {
+   "name": "Scroll (citing LiveLaw)",
+   "url": "https://scroll.in/latest/1097799/delhi-sir-supreme-court-extends-deadline-to-submit-enumeration-forms-by-24-days-to-december-31",
+   "confirms": "Deadline to 31 Dec; final roll 31 Jan; 47.7 lakh removed from ~1.4 crore; 95,358 forms per EC 8 Dec note; about 5.5 lakh Form 6 applications received"
+  },
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/amp/india-news/sc-extends-deadline-for-delhi-sir-enumeration-form-submission-to-dec-31-126121601350_1.html",
+   "confirms": "SC extends Delhi SIR enumeration deadline to 31 Dec"
+  },
+  {
+   "name": "Al Jazeera (AP/Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18",
+   "confirms": "Chinakuri No 3 (ECL): at least 18 dead; blast late Sunday; Army and Australian experts to join Wednesday"
+  },
+  {
+   "name": "Scroll",
+   "url": "https://scroll.in/latest/1097779/bengal-mine-blast-seven-dead-search-for-over-50-continues",
+   "confirms": "ECL: 18 dead (Wed); at least 40 still trapped; Australian team expected Wed; Sunday blast"
+  },
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-army-joins-rescue-operation-126121600198_1.html",
+   "confirms": "Toll 18; Army joins rescue"
+  },
+  {
+   "name": "PTC News",
+   "url": "https://www.ptcnews.tv/nation/chinakuri-coal-mine-blast-death-toll-18-40-miners-trapped-4432871",
+   "confirms": "Toll 18; 40 still trapped after 63 hours"
+  },
+  {
+   "name": "Down To Earth",
+   "url": "https://www.downtoearth.org.in/mining/bengal-coal-mine-explosion-death-toll-reported-to-have-risen-to-18-around-40-workers-still-trapped",
+   "confirms": "Toll 18; around 40 workers still trapped (as of Wednesday)"
+  },
+  {
+   "name": "Bar & Bench",
+   "url": "https://www.barandbench.com/news/supreme-court-agrees-to-hear-delimitation-law-challenge-on-jan-6-but-says-its-role-is-limited",
+   "confirms": "SC (15 Dec) to hear challenge to 107th Amendment and Delimitation Act on 6 Jan 2027; Lok Sabha to 850; role limited"
+  },
+  {
+   "name": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/supreme-court-to-hear-plea-against-850-lok-sabha-seats-delimitation-on-january-6-4254713",
+   "confirms": "Plea against 850 Lok Sabha seats heard 6 Jan"
+  },
+  {
+   "name": "LiveLaw",
+   "url": "https://www.livelaw.in/top-stories/plea-in-supreme-court-challenges-constitution-107th-amendment-delimitation-acts-alleges-bills-passed-through-defections-coercion-562859",
+   "confirms": "Fresh PIL 16 Dec alleging defections and coercion; laws raise Lok Sabha maximum 550 -> 850; assent 12 Dec"
+  },
+  {
+   "name": "Scroll",
+   "url": "https://scroll.in/latest/1097790/tmc-moves-to-disqualify-21-mps-including-kirti-azad-for-backing-delimitation-bill",
+   "confirms": "TMC filed petitions (16 Dec) to disqualify 21 MPs for defying whip on delimitation bill"
+  },
+  {
+   "name": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/india/kirti-azad-faces-disqualification-as-abhishek-banerjee-writes-to-lok-sabha-speaker",
+   "confirms": "TMC sought Kirti Azad's disqualification for the delimitation vote"
+  },
+  {
+   "name": "ANI",
+   "url": "https://www.aninews.in/news/world/europe/india-eu-sign-landmark-fta-in-presence-of-pm-modi-eu-leaders-costa-von-der-leyen20261216204729/",
+   "confirms": "India-EU FTA signed 16 Dec, Modi, Costa, von der Leyen present"
+  },
+  {
+   "name": "The Federal",
+   "url": "https://thefederal.com/category/business/india-eu-fta-signed-in-presence-of-pm-modi-european-leaders-266434",
+   "confirms": "Signed 16 Dec by Piyush Goyal and Maros Sefcovic"
+  },
+  {
+   "name": "ANI",
+   "url": "https://www.aninews.in/news/world/europe/eu-parliament-likely-to-vote-on-india-eu-fta-in-april-may-2027-eu-official-says-agreement-may-come-into-force-on-june-120261215142956/",
+   "confirms": "EU official: EP vote likely April-May 2027; in force about 1 June 2027"
+  },
+  {
+   "name": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/business/india-eu-fta-expected-to-be-signed-in-dec-come-into-force-by-mid-2027-2007378",
+   "confirms": "EU Ambassador Paquet: needs EP assent; in force by mid-2027"
+  },
+  {
+   "name": "Arab News",
+   "url": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765",
+   "confirms": "Coalition: Houthi projectile hit Jazan power plant (16 Dec); Energy Ministry source: no injuries, limited outage, most reconnected"
+  },
+  {
+   "name": "Deccan Herald",
+   "url": "https://www.deccanherald.com/world/west-asia/saudi-arabia-says-houthi-attack-on-jazan-power-plant-caused-no-casualties-4257445",
+   "confirms": "Saudi Arabia says Jazan attack caused no casualties"
+  },
+  {
+   "name": "Saudi Gazette",
+   "url": "https://saudigazette.com.sa/article/667025/saudi-arabia/power-restored-to-most-affected-customers-in-jazan-following-houthi-attack",
+   "confirms": "Power restored to most affected customers in Jazan after the Houthi attack"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+   "confirms": "Energy ministry: limited outage, no casualties"
+  },
+  {
+   "name": "Akashvani",
+   "url": "https://newsonair.gov.in/two-indian-crew-members-missing-three-injured-after-vessel-attack-near-oman/",
+   "confirms": "MEA 14 Dec: 2 of 11 Indian crew missing after 13 Dec attack on MSV Emirates 5 near Khasab"
+  },
+  {
+   "name": "Outlook",
+   "url": "https://www.outlookindia.com/international/oman-ship-attack-uae-flagged-dhow-msv-emirates-5-indian-sailors-missing-khasab",
+   "confirms": "Two Indian sailors missing after MSV Emirates 5 attack"
+  }
+ ]
+}

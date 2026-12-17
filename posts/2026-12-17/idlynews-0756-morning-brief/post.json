@@ -1,0 +1,90 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "17 Dec 2026",
+ "format": "special",
+ "sources": [
+  "Bar & Bench",
+  "ThePrint",
+  "Scroll",
+  "Business Standard",
+  "Al Jazeera",
+  "Down To Earth",
+  "LiveLaw",
+  "Deccan Herald",
+  "ANI",
+  "The Federal",
+  "Deccan Chronicle",
+  "Arab News",
+  "Saudi Gazette",
+  "Akashvani",
+  "The Week"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "47 Lakh Names Left Off Delhi's Draft Voter Roll: Deadline Now 31 December",
+   "photo": "_work/2026-12-17-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+   "photo_credit": "Photo: Subhashish Panigrahi / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.27,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "2%",
+   "stat_label": "Left-Out Delhi Voters Who Sent Back Forms",
+   "bullets": [
+    "idly's maths: 95,358 of 47 lakh by 8 Dec",
+    "About 5 lakh Form 6 inclusion requests came in",
+    "Forms now due 31 Dec; final roll 31 Jan"
+   ],
+   "credit_line": "Sources: ThePrint, Scroll (EC note of 8 Dec), Bar & Bench"
+  },
+  {
+   "type": "detail",
+   "stat": "18 DEAD",
+   "stat_label": "Chinakuri Colliery Blast at Kulti, Near Asansol",
+   "bullets": [
+    "About 40 unaccounted for as of Wednesday",
+    "Blast hit ECL's mine on Sunday evening",
+    "Army joined; Australian experts called in"
+   ],
+   "credit_line": "Sources: Al Jazeera, Scroll, Down To Earth (as of Wednesday)"
+  },
+  {
+   "type": "detail",
+   "stat": "850",
+   "stat_label": "Lok Sabha Expansion Law Heads to Supreme Court",
+   "bullets": [
+    "New laws raise the seat cap from 550",
+    "Supreme Court hearing set for 6 January",
+    "A fresh plea alleges defections and coercion"
+   ],
+   "credit_line": "Sources: Bar & Bench, LiveLaw, Deccan Herald"
+  },
+  {
+   "type": "detail",
+   "stat": "MID-2027",
+   "stat_label": "Signed India-EU Trade Deal Could Start by Mid-2027",
+   "bullets": [
+    "Signed in Brussels on Wednesday by Goyal, Sefcovic",
+    "Next: the European Parliament's consent",
+    "Parliament vote expected in spring 2027"
+   ],
+   "credit_line": "Sources: ANI, The Federal, Deccan Chronicle"
+  },
+  {
+   "type": "detail",
+   "stat": "16 DEC",
+   "stat_label": "Saudi-Led Coalition Says Houthis Hit Jazan Power Plant",
+   "bullets": [
+    "Saudi officials: limited outage, no one hurt",
+    "Power restored to most affected customers"
+   ],
+   "credit_line": "Sources: Arab News, Saudi Gazette, Deccan Herald, Al Jazeera"
+  }
+ ]
+}

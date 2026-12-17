@@ -1,0 +1,12 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 2,
+ "reply": 1,
+ "original": 2,
+ "alone": 2,
+ "total": 13,
+ "notes": "r2: slide 2 is now a full idly's-maths slide (2% of 47 lakh + Form 6 context), so original 2. Clean 6-slide render. reply 1 (Delhi-only, not about the week). Main: re-check the Chinakuri toll (as of Wed) before publishing.",
+ "packet": "idlynews-G4-r2"
+}

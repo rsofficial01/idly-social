@@ -1,0 +1,127 @@
+{
+ "slides": [
+  {
+   "size": 78,
+   "lines": 3,
+   "overflow": false,
+   "top": 1016,
+   "credit_line": "Photo: Subhashish Panigrahi / Wikimedia Commons, CC BY-SA 4.0",
+   "slug": "idlynews-0756-morning-brief",
+   "slide": 1,
+   "type": "cover",
+   "jpg": "posts/2026-12-17/idlynews-0756-morning-brief/01.jpg",
+   "scale": 1.055
+  },
+  {
+   "stat": 320,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: ThePrint, Scroll (EC note of 8 Dec), Bar & Bench",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlynews-0756-morning-brief",
+   "slide": 2,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlynews-0756-morning-brief/02.jpg",
+   "scale": null
+  },
+  {
+   "stat": 224,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Al Jazeera, Scroll, Down To Earth (as of Wednesday)",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlynews-0756-morning-brief",
+   "slide": 3,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlynews-0756-morning-brief/03.jpg",
+   "scale": null
+  },
+  {
+   "stat": 320,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Bar & Bench, LiveLaw, Deccan Herald",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlynews-0756-morning-brief",
+   "slide": 4,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlynews-0756-morning-brief/04.jpg",
+   "scale": null
+  },
+  {
+   "stat": 188,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: ANI, The Federal, Deccan Chronicle",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlynews-0756-morning-brief",
+   "slide": 5,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlynews-0756-morning-brief/05.jpg",
+   "scale": null
+  },
+  {
+   "stat": 276,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Arab News, Saudi Gazette, Deccan Herald, Al Jazeera",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlynews-0756-morning-brief",
+   "slide": 6,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlynews-0756-morning-brief/06.jpg",
+   "scale": null
+  }
+ ],
+ "problems": []
+}
