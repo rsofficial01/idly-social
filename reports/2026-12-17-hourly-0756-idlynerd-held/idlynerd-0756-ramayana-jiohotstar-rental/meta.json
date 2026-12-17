@@ -1,0 +1,105 @@
+{
+ "account": "idlynerd",
+ "headline": "Ramayana Streams on JioHotstar Today, but Subscribers Must Pay Extra",
+ "format": "official image lane carousel: cover (JioHotstar promo still) + 3 detail slides; Thursday special 'New on OTT This Weekend', led by Ramayana's rental premiere",
+ "lane": true,
+ "lane_spec": "_work/2026-12-17-hourly-0756/desks/idlynerd/lane-ramayana-jiohotstar-rental.json (push as queue/pending/2026-12-17-idlynerd-0756-ramayana-jiohotstar-rental.json; no slug field inside, so any file name works)",
+ "tags": [],
+ "tag_evidence": "Not tagged. @jiohotstar is linked from JioHotstar's own YouTube channel description (Au4VcK_h6zQ: 'Instagram: https://www.instagram.com/jiohotstar/'), but jiostar.com (JioStar's site, newsroom and press releases) links only to instagram.com/jiostar, and the JioHotstar India site geo-redirects to hotstar.com/us from here. One official source only, so no tag. Main may add 'jiohotstar' if it confirms it on JioHotstar's own site.",
+ "idly_article": false,
+ "story_id": null,
+ "related_idly_articles": [
+  3678,
+  3497
+ ],
+ "photo_source": {
+  "page": "https://www.youtube.com/watch?v=Au4VcK_h6zQ",
+  "image_url": "resolved by the official image lane (YouTube thumbnail of the JioHotstar promo; fallback https://www.youtube.com/watch?v=EYsEENhemrc)",
+  "licence": "official streamer publicity (JioHotstar's own YouTube upload, oEmbed author_url https://www.youtube.com/@JioHotstar, allowlisted in config/official_sources.json); lane credit 'Image: JioHotstar (official trailer)' ('official video' if the fallback is used)",
+  "author": "JioHotstar",
+  "size": "expected 1280x720, framed 4:5 by the lane at about 1.9x",
+  "subject": "Ramayana: Part One promo still (shows actors, so lane only; the desk has not downloaded or viewed it)",
+  "faces": null,
+  "local": null,
+  "framing_photo": null,
+  "viewed": false,
+  "note": "People in the image: per RUNBOOK the session never downloads or views it. JioStar's own Ramayana press key art (cdn.jiostar.com/.../Ramayna-on-JioHotstar.jpeg) was tried with dl.py and refused (4 faces). Not a reused cover: earlier Ramayana covers were ReDefine og images, the DNEG banner and the World Of Ramayana Rama video; the World Of Ramayana trailers failed lane framing on 20 Nov and are left out."
+ },
+ "sources": [
+  {
+   "name": "JioStar (press release, 11 Dec 2026)",
+   "url": "https://www.jiostar.com/news/jiohotstar-and-prime-focus-studios-come-together-to-bring-indias-generational-cinematic-phenomenon-namit-malhotras-ramayana-to-every-indian-home-on-17th-december/",
+   "confirms": "premieres exclusively on JioHotstar 17 Dec 2026; JioHotstar's first-ever TVoD offering, 'rent the film'; extended edition with never-before-seen footage; 7 languages incl. Bhojpuri for the first time; over ₹1,900 crore global box office 'and counting'; no price given"
+  },
+  {
+   "name": "JioStar (press release, 21 Oct 2026)",
+   "url": "https://www.jiostar.com/news/namit-malhotras-ramayana-and-jiohotstar-join-hands-to-reimagine-digital-access-to-indias-biggest-epic/",
+   "confirms": "'access it separately on JioHotstar through a dedicated on-demand purchase offering' (pay-per-view); cinema release 5 Nov 2026"
+  },
+  {
+   "name": "The Hollywood Reporter India (11 Dec)",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/ramayana-extended-cut-of-ranbir-kapoor-and-yashs-epic-sets-december-17-premiere-on-jiohotstar",
+   "confirms": "17 Dec premiere, first TVoD, 7 languages, theatrical release 5 Nov, ₹1,926 crore worldwide in 36 days (Sacnilk), 'rental price is yet to be disclosed'"
+  },
+  {
+   "name": "Esquire India (6 Nov)",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/ramayana-ott-release-when-and-where-to-watch-ranbir-kapoor-sai-pallavi-and-yash-pay-per-view-jiohotstar-stream-free-online",
+   "confirms": "'It will not automatically become available with a regular monthly or annual subscription'; 'audiences will have to pay separately'"
+  },
+  {
+   "name": "Esquire India weekly OTT list (14 Dec)",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-ott-releases-this-week-december-14-20-2026-9-new-shows-and-movies-on-prime-video-jiohotstar-and-more",
+   "confirms": "Ramayana rental 17 Dec (not with a regular subscription); Chor Nikal Ke Bhaga 2 Netflix 17 Dec; Unaccustomed Earth Netflix 17 Dec; Call Me Bae S2 Prime Video 17 Dec"
+  },
+  {
+   "name": "Sacnilk weekly OTT list (14 Dec)",
+   "url": "https://www.sacnilk.com/news/new-ott-releases-this-week-december-14-to-20-2026-ramayana-chor-nikal-ke-bhaga-2-aakasamlo-oka-tara-and-more",
+   "confirms": "Ramayana pay-per-view on JioHotstar 17 Dec in 7 languages; CNKB2 Netflix 17 Dec (Hindi); Unaccustomed Earth Netflix 17 Dec; Call Me Bae S2 Prime Video 17 Dec (Hindi)"
+  },
+  {
+   "name": "Siasat weekly OTT list (14-15 Dec)",
+   "url": "https://www.siasat.com/netflix-to-hotstar-10-new-releases-on-ott-this-week-dec-14-20-3600873/",
+   "confirms": "same four 17 Dec titles and platforms"
+  },
+  {
+   "name": "JioHotstar YouTube promo (16 Dec)",
+   "url": "https://www.youtube.com/watch?v=Au4VcK_h6zQ",
+   "confirms": "'Watch the extended version of Namit Malhotra's Ramayana from tomorrow, 17th December on JioHotstar' (description via the channel's RSS feed)"
+  },
+  {
+   "name": "JioStar (press release, 9 Jun 2026)",
+   "url": "https://www.jiostar.com/news/dhurandhar-the-revenge-becomes-the-biggest-ever-digital-launch-opening-to-50-million-viewers-on-jiohotstar/",
+   "confirms": "Dhurandhar The Revenge: biggest-ever JioHotstar digital launch, 50 million viewers in its opening weekend"
+  },
+  {
+   "name": "DT Next",
+   "url": "https://www.dtnext.in/entertainment/ott/dhurandhar-the-revenge-becomes-jiohotstars-biggest-digital-launch-with-50-million-viewers",
+   "confirms": "Dhurandhar The Revenge 50 million viewers, JioHotstar's biggest digital launch (also India TV)"
+  },
+  {
+   "name": "The Week (3 Dec)",
+   "url": "https://www.theweek.in/news/entertainment/2026/12/03/chor-nikal-ke-bhaga-2-netflix-release.html",
+   "confirms": "Chor Nikal Ke Bhaga 2 on Netflix worldwide from 17 Dec 2026, Hindi, Yami Gautam Dhar, Sunny Kaushal (announced by Netflix)"
+  },
+  {
+   "name": "Sacnilk (CNKB2 trailer)",
+   "url": "https://www.sacnilk.com/news/yami-gautams-chor-nikal-ke-bhaga-2-trailer-out-streams-on-netflix-from-december-17",
+   "confirms": "Chor Nikal Ke Bhaga 2 streams on Netflix from 17 Dec"
+  },
+  {
+   "name": "Netflix Tudum",
+   "url": "https://www.netflix.com/tudum/articles/unaccustomed-earth-jhumpa-lahiri-series-cast-photos",
+   "confirms": "Unaccustomed Earth streams Dec. 17 only on Netflix; Freida Pinto, Siddharth; based on Jhumpa Lahiri's collection"
+  },
+  {
+   "name": "The Hollywood Reporter India (Call Me Bae)",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/call-me-bae-season-2-prime-video-announces-december-release-date-for-ananya-panday-show",
+   "confirms": "Call Me Bae Season 2 premieres on Prime Video on 17 Dec, Hindi, 8 episodes"
+  },
+  {
+   "name": "The Week (Call Me Bae)",
+   "url": "https://www.theweek.in/news/entertainment/2026/11/28/call-me-bae-season-2-release-date-prime-video.html",
+   "confirms": "Call Me Bae Season 2 on Prime Video from 17 Dec"
+  }
+ ]
+}

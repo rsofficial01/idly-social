@@ -1,0 +1,58 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-0756-ramayana-jiohotstar-rental",
+ "date": "17 Dec 2026",
+ "sources": [
+  "JioStar",
+  "Esquire India",
+  "The Hollywood Reporter India",
+  "Sacnilk"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Ramayana Streams on JioHotstar Today, but Subscribers Must Pay Extra",
+   "photo": "LANE (official image lane renders the cover): youtube_official https://www.youtube.com/watch?v=Au4VcK_h6zQ, fallback https://www.youtube.com/watch?v=EYsEENhemrc",
+   "photo_credit": "Image: JioHotstar (official trailer)",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "17 DEC",
+   "stat_label": "Ramayana Extended Edition Streams on JioHotstar",
+   "bullets": [
+    "First rental title: subscription plans don't include it",
+    "Adds never-before-seen footage, JioHotstar says",
+    "7 languages, Bhojpuri for the first time"
+   ],
+   "credit_line": "Sources: JioStar, Esquire India, THR India"
+  },
+  {
+   "type": "detail",
+   "stat": "42 DAYS",
+   "stat_label": "Ramayana's Gap From Cinemas to JioHotstar",
+   "bullets": [
+    "In cinemas 5 Nov; on JioHotstar 17 Dec",
+    "₹1,900 crore+ worldwide in its first 37 days",
+    "idly's maths: over ₹51 crore a day, on average"
+   ],
+   "credit_line": "Sources: JioStar, THR India; idly's maths"
+  },
+  {
+   "type": "detail",
+   "stat": "3 MORE",
+   "stat_label": "Also New on OTT in India Today",
+   "bullets": [
+    "Netflix: Chor Nikal Ke Bhaga 2 (Hindi)",
+    "Netflix: Unaccustomed Earth, from Jhumpa Lahiri's stories",
+    "Prime Video: Call Me Bae Season 2"
+   ],
+   "credit_line": "Sources: The Week, Netflix Tudum, THR India, Esquire India"
+  }
+ ],
+ "lane_spec": "_work/2026-12-17-hourly-0756/desks/idlynerd/lane-ramayana-jiohotstar-rental.json -> queue/pending/2026-12-17-idlynerd-0756-ramayana-jiohotstar-rental.json"
+}
