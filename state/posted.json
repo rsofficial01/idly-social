@@ -5492,5 +5492,21 @@
     "tagged": [
       "nike"
     ]
+  },
+  {
+    "story_id": null,
+    "account": "idlyautomotive",
+    "media_id": "18018400155002279",
+    "permalink": "https://www.instagram.com/p/DhCJ0Dwm7Wd/",
+    "posted_at": "2026-12-17T02:55:07+00:00",
+    "date": "2026-12-17",
+    "slot": "am",
+    "images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-17/idlyautomotive-0756-helmetless-road-deaths/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-17/idlyautomotive-0756-helmetless-road-deaths/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-17/idlyautomotive-0756-helmetless-road-deaths/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-17/idlyautomotive-0756-helmetless-road-deaths/04.jpg"
+    ],
+    "score_total": 13
   }
 ]
