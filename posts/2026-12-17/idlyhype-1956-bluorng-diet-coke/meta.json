@@ -1,0 +1,72 @@
+{
+ "account": "idlyhype",
+ "headline": "Bluorng Put a Crystal Diet Coke Can on a ₹20,000 Hoodie",
+ "format": "news carousel (cover + 2 detail slides)",
+ "tags": [
+  "bluorng"
+ ],
+ "tag_evidence": "bluorng.com homepage HTML links https://www.instagram.com/bluorng (checked 17 Dec 2026, 20:14 IST); Bluorng is the image owner (its own product photo of the collab hoodie). No Coca-Cola tag (reviewer G1).",
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://bluorng.com/products/bluorng-x-diet-coke-crystal-can-hoodie-zipper",
+  "image_url": "https://cdn.shopify.com/s/files/1/0514/9494/4962/files/diet-1.jpg",
+  "licence": "Bluorng's own official product photo of the Bluorng x Diet Coke Crystal Can Zipper Hoodie (brand imagery, editorial use), credited Image: Bluorng",
+  "author": "Bluorng",
+  "size": "2452x3072",
+  "subject": "Bluorng x Diet Coke Crystal Can Zipper Hoodie (front, black, red-lined hood) with a Diet Coke can in silver and red crystals on the chest, studio product shot on black; product only; cover crop shows the crystal can and surrounding hoodie fabric",
+  "faces": 0,
+  "local": "_work/2026-12-17-hourly-1956/desks/idlyhype/img/full_diet-1.jpg (dl.py sha256 ee7b575078ef2044)",
+  "framing_photo": "_work/2026-12-17-hourly-1956/desks/idlyhype/frame_1/cover_source.png (focal 0.76,1.0; zoom 2.1; crop ~1168x1460 scaled 0.93, no upscale)",
+  "viewed": true,
+  "alternates_viewed": "diet-3 (same hoodie, three-quarter; used at G2G3 preview), diet-4 (crystal close-up); rtbvrgfdc refused by dl.py (face)"
+ },
+ "sources": [
+  {
+   "name": "afaqs (15 Dec 2026, 15:02 IST)",
+   "url": "https://www.afaqs.com/news/mktg/from-a-fridge-staple-to-a-fashion-staple-diet-coke-launches-apparel-12910998",
+   "confirms": "Diet Coke launched merchandise with Bluorng, an Indian streetwear brand; Crystal Can Zipper Hoodie Rs 20,000 with Diet Coke embroidery in silver and red crystals; Grey Can Fly tee Rs 5,200; Thirst Trap tee Rs 5,500; black and white jersey tops Rs 4,200; phone cases Rs 4,000 each"
+  },
+  {
+   "name": "Bluorng, Bluorng for Diet Coke collection",
+   "url": "https://bluorng.com/collections/bluorng-for-diet-coke",
+   "confirms": "collection name; 16 products and their prices; all published 12 Dec 2026 (products.json: https://bluorng.com/collections/bluorng-for-diet-coke/products.json, checked 20:13 IST)"
+  },
+  {
+   "name": "Bluorng, Crystal Can Zipper Hoodie",
+   "url": "https://bluorng.com/products/bluorng-x-diet-coke-crystal-can-hoodie-zipper",
+   "confirms": "price Rs 20,000; product photos (black zip hoodie, crystal Diet Coke can)"
+  },
+  {
+   "name": "Bluorng, Grey Can Fly T-Shirt",
+   "url": "https://bluorng.com/products/bluorng-x-diet-coke-grey-can-fly-t-shirt",
+   "confirms": "Rs 5,200"
+  },
+  {
+   "name": "Bluorng, Thirst Trap T-Shirt",
+   "url": "https://bluorng.com/products/bluorng-x-diet-coke-thirst-trap-t-shirt",
+   "confirms": "Rs 5,500"
+  },
+  {
+   "name": "Bluorng, White Official Top",
+   "url": "https://bluorng.com/products/bluorng-x-diet-coke-official-top",
+   "confirms": "Rs 4,200 (Black Official Top also Rs 4,200)"
+  },
+  {
+   "name": "Bluorng, Official Case",
+   "url": "https://bluorng.com/products/bluorng-x-diet-coke-official-case",
+   "confirms": "Rs 4,000 (Tin Can Case also Rs 4,000)"
+  },
+  {
+   "name": "Bluorng official YouTube",
+   "url": "https://www.youtube.com/watch?v=o781-YHtw7w",
+   "confirms": "official film 'Bluorng for Diet Coke' on Bluorng's channel (collab is official; not on the card)"
+  },
+  {
+   "name": "Curated Weekly newsletter (12 Dec 2026)",
+   "url": "https://curatedopinion.substack.com/p/curated-weekly-dianas-72m-revenge",
+   "confirms": "supporting only: the Bluorng for Diet Coke capsule was live on Bluorng's site by 12 Dec ('last week')"
+  }
+ ],
+ "idly_maths": "Sum of one of each of the 16 collection products at Bluorng's listed price (each product once, no colour/size variants): 5,500+5,200+5,000+5,000+20,000+5,200+5,500+5,500+4,200+4,200+14,000+6,000+6,000+6,000+4,000+4,000 = Rs 1,05,300; 20,000/1,05,300 = 18.99% -> 19%. 9 tees/polos/full-sleeve tees, 2 hoodies, 2 tops, 1 joggers, 2 cases."
+}

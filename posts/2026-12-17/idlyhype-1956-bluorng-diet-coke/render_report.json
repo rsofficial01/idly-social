@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "size": 100,
+   "lines": 3,
+   "overflow": false,
+   "top": 950,
+   "credit_line": "Image: Bluorng",
+   "slug": "idlyhype-1956-bluorng-diet-coke",
+   "slide": 1,
+   "type": "cover",
+   "jpg": "posts/2026-12-17/idlyhype-1956-bluorng-diet-coke/01.jpg",
+   "scale": 0.925
+  },
+  {
+   "stat": 136,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Bluorng, afaqs",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlyhype-1956-bluorng-diet-coke",
+   "slide": 2,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlyhype-1956-bluorng-diet-coke/02.jpg",
+   "scale": null
+  },
+  {
+   "stat": 168,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "idly's maths on Bluorng's listed prices; Sources: Bluorng, afaqs",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlyhype-1956-bluorng-diet-coke",
+   "slide": 3,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlyhype-1956-bluorng-diet-coke/03.jpg",
+   "scale": null
+  }
+ ],
+ "problems": []
+}

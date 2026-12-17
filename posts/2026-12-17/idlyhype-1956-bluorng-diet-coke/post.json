@@ -1,0 +1,45 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-1956-bluorng-diet-coke",
+ "date": "17 Dec 2026",
+ "story_id": null,
+ "sources": [
+  "Bluorng",
+  "afaqs"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Bluorng Put a Crystal Diet Coke Can on a ₹20,000 Hoodie",
+   "photo": "_work/2026-12-17-hourly-1956/desks/idlyhype/frame_1/cover_source.png",
+   "photo_credit": "Image: Bluorng",
+   "focal": [
+    0.76,
+    1.0
+   ],
+   "zoom": 2.1
+  },
+  {
+   "type": "detail",
+   "stat": "FROM ₹4,000",
+   "stat_label": "What the Bluorng x Diet Coke Pieces Cost",
+   "bullets": [
+    "Crystal Can zip hoodie ₹20,000; jersey tops ₹4,200",
+    "Two graphic tees at ₹5,200 and ₹5,500",
+    "Phone cases ₹4,000; sold on Bluorng's website"
+   ],
+   "credit_line": "Sources: Bluorng, afaqs"
+  },
+  {
+   "type": "detail",
+   "stat": "₹1.05 LAKH",
+   "stat_label": "One of Every Bluorng x Diet Coke Piece",
+   "bullets": [
+    "16 pieces listed, from ₹4,000 to ₹20,000",
+    "9 tees, 2 hoodies, 2 tops, joggers, 2 cases",
+    "The crystal hoodie alone is 19% of it"
+   ],
+   "credit_line": "idly's maths on Bluorng's listed prices; Sources: Bluorng, afaqs"
+  }
+ ]
+}
