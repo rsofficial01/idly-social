@@ -5561,5 +5561,21 @@
     "tagged": [
       "apple"
     ]
+  },
+  {
+    "story_id": null,
+    "account": "idlynews",
+    "media_id": "17920145151562005",
+    "permalink": "https://www.instagram.com/p/DhDcFqHHBia/",
+    "posted_at": "2026-12-17T14:54:02+00:00",
+    "date": "2026-12-17",
+    "slot": "pm",
+    "images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-17/idlynews-1956-up-kamal-yojana/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-17/idlynews-1956-up-kamal-yojana/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-17/idlynews-1956-up-kamal-yojana/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-17/idlynews-1956-up-kamal-yojana/04.jpg"
+    ],
+    "score_total": 13
   }
 ]
