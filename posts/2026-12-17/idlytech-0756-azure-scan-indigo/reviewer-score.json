@@ -1,0 +1,12 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 1,
+ "reply": 2,
+ "original": 2,
+ "alone": 2,
+ "total": 13,
+ "notes": "Clean render; the line 2 'Blames' is about 20 px from the vertical credit (OK). keep 1: only past-event dates/fix ETA on slides, no reader deadline/link. original 2: idly's IST timeline + 10+ hours + 12.7% maths tying the PIR to IndiGo. send 2: Monday's 51k IndiGo passengers / IT teams, new today.",
+ "packet": "idlytech-G4-r1"
+}

@@ -1,0 +1,40 @@
+{
+ "account": "idlytech",
+ "headline": "287 IndiGo Flights Cancelled. Microsoft Blames Its Own Security Scan",
+ "title": "Microsoft's preliminary post-incident review (YG6T-SK8) says one of its own internal, authorised security scans triggered a latent Host Agent defect that caused the 13-14 Dec Azure Storage outage; IndiGo cancelled 287 of 2,253 flights on Mon 14 Dec (51,264 passengers), per the Civil Aviation Ministry",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": [],
+ "tag_evidence": "None: no Instagram link found on news.microsoft.com/source, news.microsoft.com/source/asia, news.microsoft.com/en-in or microsoft.com/en-in (checked 17 Dec 2026, 08:00-08:30 IST), so the image owner is not tagged.",
+ "idly_article": false,
+ "story_id": null,
+ "related_idly_articles": [3666],
+ "photo_source": {
+  "page": "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/",
+  "image_url": "https://news.microsoft.com/source/wp-content/uploads/2026/06/2026_05_26_MKE0304-6-1920.jpg",
+  "licence": "Microsoft newsroom (Microsoft Source) press image, credited 'Image: Microsoft'",
+  "author": "Microsoft",
+  "size": "1920x1080 (framed to 1080x1350 at 1.25x, enlarged and sharpened by pipeline.framing)",
+  "subject": "Microsoft datacenter facility, Village of Mount Pleasant, Wisconsin (aerial). Microsoft's own datacenter; not claimed to be a site affected by this outage.",
+  "faces": 0,
+  "local": "_work/2026-12-17-hourly-0756/desks/idlytech/img/mss-2026_05_26_MKE0304-6-1920.jpg",
+  "framing_photo": "_work/2026-12-17-hourly-0756/desks/idlytech/frame_1/cover_source.png",
+  "focal": [0.5, 0.5],
+  "zoom": 1.0,
+  "viewed": true
+ },
+ "sources": [
+  {"name": "Microsoft Azure status history (Preliminary PIR, Tracking ID YG6T-SK8)", "url": "https://azure.status.microsoft/en-us/status/history/", "confirms": "internal, authorised security scan triggered a latent software defect in Host Agent; servers taken offline to protect data; impact 17:20 UTC 13 Dec to 04:30 UTC 14 Dec (>99.9% restored), remaining storage 11:55 UTC; scan ended ~18:25 UTC; no malicious activity or unauthorised access; permanent fix ETA April 2027; Final PIR after retrospective (generally within 14 days)"},
+  {"name": "GeekWire (Todd Bishop, 17 Dec 2026 02:25 UTC)", "url": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/", "confirms": "scan trigger per Microsoft's preliminary review (published Wednesday); dormant bug in Host Agent; scan ended ~10:25 am PT, about an hour after failures began; 99.9% back 8:30 pm PT Sun; rest by 3:55 am PT Mon; no malicious activity; April 2027 fix; final review in about two weeks; IndiGo cancelled 287 flights per MoCA"},
+  {"name": "Deccan Herald (14 Dec 2026, 14:43 IST)", "url": "https://www.deccanherald.com/india/51000-passengers-hit-by-indigo-cancellations-operations-may-normalise-by-late-evening-says-ministry-4253473", "confirms": "MoCA: 287 of 2,253 scheduled IndiGo flights cancelled, 458 departed, ~12%; 51,264 passengers affected, 31,134 rebooked, 3,497 refunds"},
+  {"name": "Swarajya (14 Dec 2026)", "url": "https://swarajyamag.com/infrastructure/indigo-restores-check-in-systems-after-global-microsoft-azure-outage-eyes-normalisation-of-flight-operations-by-late-evening", "confirms": "287 cancelled of 2,253 scheduled, 458 departed, per MoCA; 51,264 passengers; 31,134 rebooked; 3,497 refunds"},
+  {"name": "TheNextWeb (14 Dec 2026, citing Reuters/MoCA)", "url": "https://thenextweb.com/news/indigo-flights-cancelled-microsoft-azure-outage", "confirms": "287 flights, ~12%, 2,253 scheduled, 51,000+ passengers per the civil aviation ministry"},
+  {"name": "Business Today (14 Dec 2026, updated 13:44 IST)", "url": "https://www.businesstoday.in/india/story/indigo-cancels-flights-tweaks-schedules-as-microsoft-azure-outage-hits-ops-offers-full-refunds-572982-2026-12-14", "confirms": "IndiGo: customers 'can either take a full refund or a free move on the same sector'; MoCA ~12%"},
+  {"name": "Inc42 (14 Dec 2026)", "url": "https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/", "confirms": "full refund or free rescheduling on the same route; ~12% cancelled per MoCA"}
+ ],
+ "idly_maths": {
+  "outage_to_99_9pct": "17:20 to 04:30 UTC = 11 h 10 min = 670 min",
+  "after_scan": "scan ended 18:25 UTC = 65 min in; 670 - 65 = 605 min = 10 h 5 min after the scan ended (90.3%)",
+  "indigo_share": "287 / 2,253 = 12.74%",
+  "ist": "17:20 UTC = 10:50 pm IST Sun 13 Dec; 18:25 UTC = 11:55 pm IST; 04:30 UTC = 10:00 am IST Mon 14 Dec; 11:55 UTC = 5:25 pm IST"
+ }
+}

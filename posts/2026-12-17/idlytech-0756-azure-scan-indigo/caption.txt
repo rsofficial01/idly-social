@@ -1,0 +1,17 @@
+Microsoft says one of its own internal, authorised security scans set off the Azure outage that led IndiGo to cancel 287 flights on Monday, 14 December.
+
+In a preliminary review this week, Microsoft says the scan triggered a dormant bug in Host Agent, software that runs on each Azure server and manages its health. When it stopped, Azure took those servers offline to protect customer data, and they stopped serving storage. Microsoft says it found no evidence of malicious activity.
+
+Failures began at 10:50 pm IST on Sunday, 13 December. The scan ended at about 11:55 pm, but 99.9% of the affected data was back only by 10 am on Monday, and the rest by 5:25 pm. By idly's maths, more than 10 of those 11 hours came after the scan had stopped.
+
+IndiGo cancelled 287 of its 2,253 scheduled flights that day, affecting 51,264 passengers, the Civil Aviation Ministry said. IndiGo offered a full refund or a free move on the same sector.
+
+Microsoft says a permanent fix for the bug will be in place by April 2027, and a final review will follow in about two weeks.
+
+Were you booked on an IndiGo flight on Monday?
+
+Sources: Microsoft Azure status, GeekWire, Deccan Herald, Swarajya, Business Today
+
+#Microsoft #Azure #IndiGo #TechIndia #idlytech
+
+Image: Microsoft

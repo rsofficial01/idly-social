@@ -1,0 +1,58 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-azure-scan-indigo",
+ "date": "17 Dec 2026",
+ "sources": [
+  "Microsoft Azure status",
+  "GeekWire",
+  "Deccan Herald",
+  "Swarajya",
+  "Business Today"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "287 IndiGo Flights Cancelled. Microsoft Blames Its Own Security Scan",
+   "photo": "_work/2026-12-17-hourly-0756/desks/idlytech/frame_1/cover_source.png",
+   "photo_credit": "Image: Microsoft",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "1 SCAN",
+   "stat_label": "What Microsoft Says Set Off the Azure Outage",
+   "bullets": [
+    "Microsoft's own security scan hit a dormant software bug",
+    "Servers went offline to protect data; no hack found",
+    "Permanent fix due April 2027, Microsoft says"
+   ],
+   "credit_line": "Sources: Microsoft's preliminary review, GeekWire"
+  },
+  {
+   "type": "detail",
+   "stat": "11 HR 10 MIN",
+   "stat_label": "Hours Azure Was Down Before 99.9% Recovered",
+   "bullets": [
+    "Began 10:50 pm IST Sunday, 13 Dec",
+    "Scan ended 11:55 pm; 99.9% back 10 am Monday",
+    "10+ hours ran after the scan ended: idly's maths"
+   ],
+   "credit_line": "Sources: Microsoft's preliminary review, GeekWire; idly's maths"
+  },
+  {
+   "type": "detail",
+   "stat": "287",
+   "stat_label": "IndiGo Flights Cancelled on Monday, 14 Dec",
+   "bullets": [
+    "12.7% of 2,253 scheduled flights: idly's maths",
+    "51,264 passengers hit, the aviation ministry said",
+    "IndiGo: full refund or a free same-route move"
+   ],
+   "credit_line": "Sources: Deccan Herald, Swarajya, Business Today; idly's maths"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "size": 76,
+   "lines": 3,
+   "overflow": false,
+   "top": 1022,
+   "credit_line": "Image: Microsoft",
+   "slug": "idlytech-0756-azure-scan-indigo",
+   "slide": 1,
+   "type": "cover",
+   "jpg": "posts/2026-12-17/idlytech-0756-azure-scan-indigo/01.jpg",
+   "scale": 1.0
+  },
+  {
+   "stat": 268,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Microsoft's preliminary review, GeekWire",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-0756-azure-scan-indigo",
+   "slide": 2,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlytech-0756-azure-scan-indigo/02.jpg",
+   "scale": null
+  },
+  {
+   "stat": 144,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Microsoft's preliminary review, GeekWire; idly's maths",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-0756-azure-scan-indigo",
+   "slide": 3,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlytech-0756-azure-scan-indigo/03.jpg",
+   "scale": null
+  },
+  {
+   "stat": 320,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Deccan Herald, Swarajya, Business Today; idly's maths",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-0756-azure-scan-indigo",
+   "slide": 4,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlytech-0756-azure-scan-indigo/04.jpg",
+   "scale": null
+  }
+ ],
+ "problems": []
+}
