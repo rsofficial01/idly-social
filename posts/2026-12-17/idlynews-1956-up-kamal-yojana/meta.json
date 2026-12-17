@@ -1,0 +1,109 @@
+{
+ "account": "idlynews",
+ "headline": "UP Sets Aside ₹60,325 Crore to Give About 3 Crore Women ₹20,000 Each",
+ "format": "news",
+ "title": "UP's second supplementary budget 2026-27 (₹80,446.96 crore, presented 17 Dec by FM Suresh Khanna) gives ₹60,325 crore to CM Kamal Yojana: ₹20,000 in two ₹10,000 instalments for women 18-60 on UP's voter list (about 3 crore, per the state); first ₹10,000 targeted before 25 Dec; apply at CSCs, Gram Sachivalayas, urban local bodies or cmkamal.up.gov.in.",
+ "tags": [],
+ "tag_evidence": "No tag: the cover is a Wikimedia Commons photo by an individual photographer (ArmouredCyborg), not a brand's, studio's or government department's own image.",
+ "idly_article": false,
+ "story_id": null,
+ "baseline": "Not Tamil Nadu: no baseline exists for Uttar Pradesh (RUNBOOK 'The baseline'). checkcopy's TN keyword warning (budget items) is a word match only; nothing in the post touches Tamil Nadu.",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Lucknow_Vidhan_Bhawan.jpg",
+  "image_url": "https://commons.wikimedia.org/w/thumb.php?f=Lucknow_Vidhan_Bhawan.jpg&w=2560",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Lucknow_Vidhan_Bhawan.jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "author": "ArmouredCyborg",
+  "size": [
+   2560,
+   1707
+  ],
+  "original_size": [
+   3757,
+   2505
+  ],
+  "subject": "Vidhan Bhavan, Lucknow: the Uttar Pradesh Legislative Assembly building (dome, central arches, tricolour), where the supplementary budget was presented on 17 Dec 2026; photo Exif Sep 2026, uploaded 15 Dec 2026",
+  "faces": 0,
+  "people": "none (a small bronze statue stands under the right-hand arch)",
+  "local": "_work/2026-12-17-hourly-1956/desks/idlynews/vidhan_bhawan_a.jpg",
+  "framing_photo": "_work/2026-12-17-hourly-1956/desks/idlynews/frame_1/cover_source.png",
+  "focal": [
+   0.56,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 0.79,
+  "viewed": true,
+  "credit": "Photo: ArmouredCyborg / Wikimedia Commons, CC BY-SA 4.0",
+  "not_reused": "First use of this file on @idlynews (uploaded to Commons 15 Dec 2026)."
+ },
+ "sources": [
+  {
+   "name": "Outlook",
+   "url": "https://www.outlookindia.com/elections/up-polls-2027-cm-yogi-women-farmers-welfare-ups-80447-cr-supplementary-budget",
+   "confirms": "17 Dec: FM Suresh Khanna presented the ₹80,446.96 crore second supplementary budget 2026-27 in the Assembly; largest allocation ₹60,000 crore for CM Kamal Yojana; Women and Child Development total ₹60,325 crore incl. ₹325 crore admin; ₹12,500 crore farmers' scheme; scheme for ~3 crore women aged 18-60 on electoral rolls; ₹20,000 in two instalments; interest-free loans up to ₹10 lakh; 2027 elections"
+  },
+  {
+   "name": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/india/uttar-pradesh-supplementary-budget-2026-27-allocates-60000-crore-for-cm-kamal-yojana-ahead-of-assembly-elections",
+   "confirms": "Thursday: ₹80,446.96 crore (implied: ₹79,359.24 cr revenue + ₹1,087.72 cr capital); ₹60,000 crore for the scheme, ~74.6% of the supplementary; department ₹60,325 crore incl. ₹325 crore admin; ₹20,000 in two instalments; ₹12,500 crore farmers' scheme; 2027 elections"
+  },
+  {
+   "name": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/up-govt-announces-80-446-cr-supplementary-budget-60-325cr-for-cm-kamal-yojna-101797496739268.html",
+   "confirms": "17 Dec: ₹80,446 crore second supplementary budget presented by Suresh Khanna in the winter session; ₹60,325 crore for CM Kamal Yojana, cash incentive to women"
+  },
+  {
+   "name": "The Indian Express (17 Dec)",
+   "url": "https://indianexpress.com/article/cities/lucknow/up-supplementary-budget-2026-27-yogi-adityanath-kamal-yojana-60325-crore-2027-polls-11009853/",
+   "confirms": "₹60,325 crore ≈ 75% of ₹80,446.96 crore; ₹60,000 crore scheme + ₹325 crore admin; ₹12,500 crore farmers' scheme"
+  },
+  {
+   "name": "The Indian Express (15 Dec explainer)",
+   "url": "https://indianexpress.com/article/cities/lucknow/up-cm-kamal-yojana-launched-benefits-eligibility-documents-11006473/",
+   "confirms": "₹20,000 in two instalments, first ₹10,000; interest-free loans up to ₹10 lakh; first payment before 25 Dec per the state; women 18-60 (as of 1 Jan 2027), UP residents on the voter list; apply at Gram Sachivalayas, CSCs, urban local bodies or cmkamal.up.gov.in; about 3 crore women per the CM"
+  },
+  {
+   "name": "The Indian Express (14 Dec)",
+   "url": "https://indianexpress.com/article/cities/lucknow/hours-after-cm-yogi-launches-cm-kamal-yojana-portal-fake-website-flagged-for-cyber-action-11005650/",
+   "confirms": "Official portal cmkamal.up.gov.in inaugurated 14 Dec; applications from 15 Dec; CM: first instalment to as many women as possible before 25 Dec; Aadhaar + voter ID, Form 6 receipt accepted; forms at Gram Sachivalayas, CSCs, urban local bodies"
+  },
+  {
+   "name": "DD News",
+   "url": "https://ddnews.gov.in/en/adityanath-launches-portal-for-cm-kamal-scheme-offering-interest-free-loans-to-women/",
+   "confirms": "14 Dec: portal launched, applications from 15 Dec; government aims to transfer initial assistance before 25 Dec; nearly 3 crore women; forms at every Gram Sachivalaya and CSC; Aadhaar, voter ID or Form 6 receipt; CM: second ₹10,000 after free training; CM's X post: 'a financial grant of ₹10,000 will be provided in each of two stages'"
+  },
+  {
+   "name": "UNI",
+   "url": "https://www.uniindia.com/north-india/admin-up-women-kamal-yojana/279738",
+   "confirms": "16 Dec: eligible women to receive the first instalment of ₹10,000 by 25 Dec"
+  },
+  {
+   "name": "India TV",
+   "url": "https://www.indiatvnews.com/explainers/kamal-yojana-to-empower-3-crore-up-women-through-aid-training-interest-free-loans-all-you-need-to-know-2026-12-11-1061588",
+   "confirms": "Two instalments of ₹10,000; second after inspection and skill development training; interest-free, collateral-free loans up to ₹5 lakh then up to ₹10 lakh"
+  },
+  {
+   "name": "Vikaspedia (Government of India scheme portal)",
+   "url": "https://schemes.vikaspedia.in/viewcontent/schemesall/state-specific-schemes/welfare-schemes-of-uttar-pradesh/cm-kamal-yojana-of-uttar-pradesh-state?lgn=en",
+   "confirms": "Official portal cmkamal.up.gov.in; registration from 15 Dec 11:30 am; ~3 crore women in phase 1; government grants of ₹10,000 x 2; Aadhaar eKYC; Gram Sachivalaya/CSC/ULB help",
+   "note": "Returned 404 to the reviewer at G2G3 (loaded for the desk at ~20:12 IST); Republic World is the second portal source."
+  },
+  {
+   "name": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/uttar-pradesh/akhilesh-yadav-calls-yogi-govts-cm-kamal-yojana-a-financial-trap-claims-women-may-face-recovery-action",
+   "confirms": "11 Dec: SP chief Akhilesh Yadav called the scheme a 'financial trap', alleged the money could be recovered with interest after the elections"
+  },
+  {
+   "name": "Outlook (11 Dec)",
+   "url": "https://www.outlookindia.com/elections/uttar-pradesh-assembly-elections-2027-akhilesh-yadav-samajwadi-party-kamal-yojana-bjp",
+   "confirms": "Akhilesh Yadav: 'financial trap'; 'the money ... will also have to be repaid tomorrow with interest'; scheme covers 3 crore women aged 18-60 who are registered voters"
+  },
+  {
+   "name": "Republic World",
+   "url": "https://www.republicworld.com/india/cm-kamal-yojana-registration-begins-today-women-can-get-rs-20000-check-eligibility-documents-and-how-to-apply-2026-12-15-143332",
+   "confirms": "15 Dec: official website https://cmkamal.up.gov.in/; applications from 11:30 am 15 Dec, also via Gram Sachivalayas, CSCs, urban local bodies; women 18-60 (as of 1 Jan 2027) on UP's voter list; Aadhaar + UP voter ID, or Form-6 receipt for women not yet on the list; ₹20,000 in two ₹10,000 instalments; first instalment targeted before 25 Dec; about 3 crore women"
+  }
+ ]
+}

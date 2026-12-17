@@ -1,0 +1,65 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-up-kamal-yojana",
+ "date": "17 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "Hindustan Times",
+  "The Indian Express",
+  "Outlook",
+  "Free Press Journal",
+  "DD News",
+  "UNI",
+  "India TV",
+  "Vikaspedia",
+  "The Tribune",
+  "Republic"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "UP Sets Aside ₹60,325 Crore to Give About 3 Crore Women ₹20,000 Each",
+   "photo": "_work/2026-12-17-hourly-1956/desks/idlynews/frame_1/cover_source.png",
+   "photo_credit": "Photo: ArmouredCyborg / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.56,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "18-60",
+   "stat_label": "Who Can Apply for CM Kamal Yojana",
+   "bullets": [
+    "Women 18-60 on, or registering for, UP's voter list",
+    "Aadhaar plus voter ID or Form 6 receipt",
+    "Apply at CSCs, Gram Sachivalayas or cmkamal.up.gov.in"
+   ],
+   "credit_line": "Sources: DD News, The Indian Express, Outlook, Republic"
+  },
+  {
+   "type": "detail",
+   "stat": "25 DEC",
+   "stat_label": "UP's Target for Kamal Yojana's First ₹10,000",
+   "bullets": [
+    "Applications opened on 15 December",
+    "Second ₹10,000 follows free skill training",
+    "Interest-free business loans of up to ₹10 lakh"
+   ],
+   "credit_line": "Sources: DD News, UNI, India TV, Outlook"
+  },
+  {
+   "type": "detail",
+   "stat": "75%",
+   "stat_label": "Kamal Yojana's Share of UP's Supplementary Budget",
+   "bullets": [
+    "₹60,325 crore of ₹80,446.96 crore",
+    "₹60,000 crore ÷ ₹20,000 = 3 crore women",
+    "Next-biggest item: ₹12,500 crore for farmers"
+   ],
+   "credit_line": "idly's maths on UP budget data; Sources: Outlook, Free Press Journal, HT"
+  }
+ ]
+}

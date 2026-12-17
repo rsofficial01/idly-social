@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "size": 78,
+   "lines": 3,
+   "overflow": false,
+   "top": 1016,
+   "credit_line": "Photo: ArmouredCyborg / Wikimedia Commons, CC BY-SA 4.0",
+   "slug": "idlynews-1956-up-kamal-yojana",
+   "slide": 1,
+   "type": "cover",
+   "jpg": "posts/2026-12-17/idlynews-1956-up-kamal-yojana/01.jpg",
+   "scale": 0.791
+  },
+  {
+   "stat": 320,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: DD News, The Indian Express, Outlook, Republic",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlynews-1956-up-kamal-yojana",
+   "slide": 2,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlynews-1956-up-kamal-yojana/02.jpg",
+   "scale": null
+  },
+  {
+   "stat": 272,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: DD News, UNI, India TV, Outlook",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlynews-1956-up-kamal-yojana",
+   "slide": 3,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlynews-1956-up-kamal-yojana/03.jpg",
+   "scale": null
+  },
+  {
+   "stat": 320,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "idly's maths on UP budget data; Sources: Outlook, Free Press Journal, HT",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlynews-1956-up-kamal-yojana",
+   "slide": 4,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlynews-1956-up-kamal-yojana/04.jpg",
+   "scale": null
+  }
+ ],
+ "problems": []
+}
