@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "size": 80,
+   "lines": 3,
+   "overflow": false,
+   "top": 1010,
+   "credit_line": "Image: Nike",
+   "slug": "idlyhype-0756-nikeskims-india",
+   "slide": 1,
+   "type": "cover",
+   "jpg": "posts/2026-12-17/idlyhype-0756-nikeskims-india/01.jpg",
+   "scale": 0.562
+  },
+  {
+   "stat": 284,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: afaqs, Social Samosa, SMEStreet, Nike store locator",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlyhype-0756-nikeskims-india",
+   "slide": 2,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlyhype-0756-nikeskims-india/02.jpg",
+   "scale": null
+  },
+  {
+   "stat": 204,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "idly's maths on Nike newsroom dates; Sources: Nike, SGB Online",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlyhype-0756-nikeskims-india",
+   "slide": 3,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlyhype-0756-nikeskims-india/03.jpg",
+   "scale": null
+  },
+  {
+   "stat": 280,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Images BoF, Fashion Value Chain, Indian Retailer",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlyhype-0756-nikeskims-india",
+   "slide": 4,
+   "type": "detail",
+   "jpg": "posts/2026-12-17/idlyhype-0756-nikeskims-india/04.jpg",
+   "scale": null
+  }
+ ],
+ "problems": []
+}

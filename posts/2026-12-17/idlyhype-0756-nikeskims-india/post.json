@@ -1,0 +1,57 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-nikeskims-india",
+ "date": "17 Dec 2026",
+ "sources": [
+  "afaqs",
+  "Social Samosa",
+  "SGB Online",
+  "Nike"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "NikeSKIMS Reaches India 447 Days After the US, at One Delhi Store and Nike.in",
+   "photo": "_work/2026-12-17-hourly-0756/desks/idlyhype/frame_1/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "17 DEC",
+   "stat_label": "Where to Buy NikeSKIMS in India",
+   "bullets": [
+    "Online: Nike.in, from today",
+    "In store: Nike Delhi, Select Citywalk, Saket",
+    "Wider rollout from the Spring 2027 season"
+   ],
+   "credit_line": "Sources: afaqs, Social Samosa, SMEStreet, Nike store locator"
+  },
+  {
+   "type": "detail",
+   "stat": "447 DAYS",
+   "stat_label": "How Long India Waited for NikeSKIMS",
+   "bullets": [
+    "US launch: 26 Sept 2025",
+    "Europe, Middle East: 5 Feb 2026",
+    "India: 17 Dec 2026, nearly 15 months on"
+   ],
+   "credit_line": "idly's maths on Nike newsroom dates; Sources: Nike, SGB Online"
+  },
+  {
+   "type": "detail",
+   "stat": "12 DEC",
+   "stat_label": "SKIMS' Own Mumbai Pop-Up Opened First",
+   "bullets": [
+    "Jio World Drive, BKC; daily 11 am-10 pm",
+    "Sells SKIMS underwear, loungewear and shapewear",
+    "Permanent Mumbai, Delhi stores: second half of 2027"
+   ],
+   "credit_line": "Sources: Images BoF, Fashion Value Chain, Indian Retailer"
+  }
+ ]
+}

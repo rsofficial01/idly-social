@@ -1,0 +1,36 @@
+{
+ "account": "idlyhype",
+ "headline": "NikeSKIMS Reaches India 447 Days After the US, at One Delhi Store and Nike.in",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": ["nike"],
+ "tag_evidence": "nike.com homepage HTML links https://www.instagram.com/nike/ (checked 17 Dec 2026, ~08:05 IST); Nike is the image owner (Nike newsroom press asset)",
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://about.nike.com/en/newsroom/releases/nikeskims-adds-gym-essentials-to-spring-26-collection",
+  "image_url": "https://nmp.about.nike.com/about/prod/a8a23664-f1a0-4c7a-9478-3f1dc1aa8269/sp26-2-nikeskims-riftmesh-1.jpg (1920 px rendition; original 2538x3200)",
+  "licence": "Nike newsroom press asset (Download all assets), editorial use, credited Image: Nike",
+  "author": "Nike",
+  "size": "1920x2421",
+  "subject": "NikeSKIMS Rift Mesh split-toe shoes, Light Bone, pair, studio product shot; product only",
+  "faces": 0,
+  "local": "_work/2026-12-17-hourly-0756/desks/idlyhype/img/sp26-2-nikeskims-riftmesh-1.jpg",
+  "framing_photo": "_work/2026-12-17-hourly-0756/desks/idlyhype/frame_1/cover_source.png (focal 0.5,0.5; zoom 1.0; upscale 0.56)",
+  "viewed": true,
+  "india_range_note": "Rift Mesh not yet confirmed on nike.in (no NikeSKIMS listing at 08:16 IST); copy and alt do not claim it is sold in India"
+ },
+ "sources": [
+  {"name": "afaqs (16 Dec)", "url": "https://www.afaqs.com/news/mktg/nikeskims-makes-india-debut-brings-nike-and-skims-together-in-activewear-12914410", "confirms": "NikeSKIMS on Nike.in and at Nike Delhi Select City from 17 Dec; core styles + latest seasonal pieces; footwear, apparel, accessories; wider from Spring 2027 season"},
+  {"name": "Social Samosa (16 Dec)", "url": "https://www.socialsamosa.com/industry-updates/nike-and-skims-joint-activewear-brand-nikeskims-india-12913600", "confirms": "India launch 17 Dec; footwear, apparel, accessories; core styles + latest collection"},
+  {"name": "Local Samosa (16 Dec)", "url": "https://www.localsamosa.com/news/nikeskims-12915745", "confirms": "launches on 17 December across Nike.in and Nike Delhi Select City"},
+  {"name": "SMEStreet (15 Dec)", "url": "https://smestreet.in/sectors/nike-skims-launches-india-december-17-12911921", "confirms": "Nike.in and Nike Delhi Select City from 17 Dec; expands from Spring 2027 season"},
+  {"name": "SGB Online (16 Dec)", "url": "https://sgbonline.com/nikeskims-expands-into-india-as-international-rollout-continues/", "confirms": "India debut 17 Dec on Nike.in and Delhi Select City store; US launch Sept 2025; Feb 2026 Europe, Middle East, Australia, South Korea; broader from Spring 2027"},
+  {"name": "Nike newsroom (22 Sep 2025)", "url": "https://about.nike.com/en-GB/newsroom/releases/nikeskims-unveils-bold-vision-with-first-collection-inspired-by-the-strength-of-women-athletes", "confirms": "first NikeSKIMS collection available 26 September (2025) in the US"},
+  {"name": "Nike newsroom (27 Jan 2026)", "url": "https://about.nike.com/en-GB/newsroom/releases/nikeskims-debuts-first-head-to-toe-system-of-dress-with-the-spring-26-collection", "confirms": "available from 5 February in North America, Europe and the Middle East; Australia 6 Feb; Korea end-Feb"},
+  {"name": "Nike store locator", "url": "https://www.nike.com/in/retail/s/nike-select-city", "confirms": "Nike Delhi store at Select City Walk Mall, Saket, New Delhi 110017"},
+  {"name": "FashionNetwork (25 Nov 2022)", "url": "https://in.fashionnetwork.com/news/Nike-relaunches-Select-Citywalk-store-in-New-Delhi,1462242.html", "confirms": "Nike's Delhi store is at Select Citywalk, Saket"},
+  {"name": "Images BoF (14 Dec)", "url": "https://www.imagesbof.in/skims-makes-its-india-debut-with-jio-world-drive-pop-up-plans-permanent-stores-in-2027/", "confirms": "SKIMS pop-up opened 12 Dec, Jio World Drive ground floor, BKC, 750 sq ft, 11 am-10 pm daily; underwear, loungewear, shapewear; Reliance Brands; permanent stores at Jio World Drive and DLF Promenade in H2 2027"},
+  {"name": "Fashion Value Chain (16 Dec)", "url": "https://fashionvaluechain.com/skims-opens-first-india-pop-up-at-jio-world-drive/", "confirms": "same pop-up facts: 12 Dec, Jio World Drive, 11 am-10 pm, underwear/loungewear/shapewear, Reliance Brands, permanent stores H2 2027 at Jio World Drive and DLF Promenade"},
+  {"name": "Indian Retailer (14 Dec)", "url": "https://www.indianretailer.com/news/skims-opens-first-india-store-jio-world-drive-mumbai", "confirms": "SKIMS first India store at Jio World Drive, Mumbai, via Reliance Brands"}
+ ]
+}
