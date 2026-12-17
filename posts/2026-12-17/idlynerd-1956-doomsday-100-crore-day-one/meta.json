@@ -1,0 +1,73 @@
+{
+ "account": "idlynerd",
+ "headline": "Avengers: Doomsday Crosses ₹100 Crore in India on Day One, a Hollywood First",
+ "format": "news carousel (cover + 3 detail slides)",
+ "story_id": null,
+ "idly_article": false,
+ "follow_up_of": "posts/2026-12-16/idlynerd-1956-doomsday-50-lakh-tickets (16 Dec, pre-sales). New milestone: actual first-day collection past ₹100 crore net, first for a Hollywood film in India. New cover: Marvel.com key art (Doom from behind), never used by idly; 16 Dec used a Disney gallery frame (front-on Doom, arms out, robots).",
+ "tags": [
+  "marvel"
+ ],
+ "tag_evidence": "Marvel's own film page https://www.marvel.com/movies/avengers-doomsday (and https://www.marvel.com/) link to https://www.instagram.com/marvel (fetched 17 Dec 2026 ~20:10 IST with curl: instagram.com/marvel appears in the page's social links). Marvel owns the cover image. Not tagging @marvelstudios (not linked from marvel.com).",
+ "photo_source": {
+  "page": "https://www.marvel.com/movies/avengers-doomsday",
+  "image_url": "https://cdn.marvel.com/content/2x/avengersdoomsday_lob_mas_mob_03.webp",
+  "licence": "official studio publicity key art (masthead of Marvel's own Avengers: Doomsday film page, (c) Marvel); editorial use with credit 'Image: Marvel Studios'",
+  "author": "Marvel Studios",
+  "size": "1680x800 source; framed full-bleed 4:5 by pipeline.framing (crop centred, focal [0.5, 0.5], zoom 1.0, upscale 1.69x, pre-enlarged and sharpened)",
+  "subject": "Doctor Doom seen from behind, hood up, long green cloak, facing a gold tapestry between two torches, a metal mask in his hand; no face, no skin, no lettering, no watermark",
+  "faces": 0,
+  "local": "_work/2026-12-17-hourly-1956/desks/idlynerd/img/m_avengersdoomsday_lob_mas_mob_03.jpg",
+  "sha256_16": "8be714cb9f4d05fe",
+  "framing_photo": "_work/2026-12-17-hourly-1956/desks/idlynerd/frame_4/cover_source.png",
+  "viewed": true,
+  "reviewer": "G2G3 PASS frame_4 (idlynerd-G2G3-r1)"
+ },
+ "sources": [
+  {
+   "name": "Sacnilk (Day 1 live estimate)",
+   "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_1",
+   "confirms": "Live estimate 8:03 PM IST 17 Dec: ₹118.35 cr net, ₹139.65 cr gross, 21,406 shows, 55.1% occupancy; 'officially crossed the ₹100 Crore net mark'; India final collections yet to be reported; four language rows (English, Hindi, Tamil, Telugu)"
+  },
+  {
+   "name": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-marvel-film-sets-new-record-125-crore-opening-beat-dhurandhar-baahubali-kgf-mcu-robert-downey-jr-doom-101797491275621.html",
+   "confirms": "Updated 17 Dec 20:06 IST (Abhimanyu Mathur): ₹118 crore net by 8 PM on release day; broke the Hollywood day-1 record, Spider-Man: Brand New Day's ₹60 crore; first Hollywood film past ₹100 crore in India; India a day ahead of the US and European release; globally 18 December. No tracker named."
+  },
+  {
+   "name": "PTI (in Hindustan Times)",
+   "url": "https://www.hindustantimes.com/entertainment/hollywood/fans-turn-out-in-force-for-avengers-doomsday-film-eyes-rs-100-cr-plus-india-opening-101797507067287.html",
+   "confirms": "17 Dec 17:01 IST: a ₹100 crore-plus opening day would make Doomsday the first Hollywood film to achieve the milestone in India; Spider-Man: Brand New Day (July 2026) holds the Hollywood opening-day record with ₹60 crore"
+  },
+  {
+   "name": "Koimoi (Hollywood openers list)",
+   "url": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-1-advance-booking-officially-biggest-hollywood-opener-of-all-time-bye-bye-spider-man-brand-new-day/",
+   "confirms": "13 Dec 11:42 IST: Top Hollywood openers in India: Spider-Man: Brand New Day ₹61 cr, Avengers: Endgame ₹53.10 cr (net)"
+  },
+  {
+   "name": "IANS (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/entertainment/avengers-endgame-breaks-box-office-records-in-india",
+   "confirms": "Avengers: Endgame India opening day 2019: ₹53.10 cr net"
+  },
+  {
+   "name": "Sacnilk (Day 2 advance)",
+   "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Second_Day_Advance_Booking_Report",
+   "confirms": "Updated 7:20 PM IST 17 Dec: Friday 18 Dec advance ₹50.28 cr gross excl. blocked (₹56.54 cr incl.), 11.00 lakh tickets excl. blocked (12.42 lakh incl.), 18,663 shows, ATP ₹455"
+  },
+  {
+   "name": "Koimoi (Day 2 advance)",
+   "url": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-2-advance-booking-crosses-50-crore-mark-already-for-the-1st-friday-surpassing-gadar-2-pathaans-1st-friday/",
+   "confirms": "17 Dec 4:43 PM IST (as of 3 PM): Friday advance crossed ₹50 crore gross, ₹42.5 cr net, 10.99 lakh tickets, 18,522 shows, ATP ₹454"
+  },
+  {
+   "name": "Esquire India",
+   "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/avengers-doomsday-advance-booking-release-date-ticket-prices-and-where-to-book-robert-downey-jr-and-chris-evans-starrer",
+   "confirms": "Updated 16 Dec 7:51 AM: India release Thursday 17 Dec; English, Hindi, Tamil and Telugu; international release 18 Dec per Disney's film page; formats 2D, 3D, Dolby Cinema 3D, Infinity Vision, MX4D/4DX"
+  }
+ ],
+ "idly_maths": [
+  "118.35 / 53.10 = 2.23 (HT 118 / 53.10 = 2.22) -> '2.2X' Endgame's opening day",
+  "118 / 60 = 1.97 -> 'nearly double the ₹60 crore Hollywood record'"
+ ],
+ "notes": "All day-one numbers are live trade estimates at ~8 PM IST on 17 Dec, labelled as such on slide 2 and in the caption; night shows not counted. Main should re-check Sacnilk's current figure at publish time; the card says '₹118 CR by 8 PM' and 'crosses ₹100 crore', both of which hold as long as the 8 PM estimate stands."
+}

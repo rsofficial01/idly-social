@@ -1,0 +1,59 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-1956-doomsday-100-crore-day-one",
+ "date": "17 Dec 2026",
+ "story_id": null,
+ "sources": [
+  "Sacnilk",
+  "Hindustan Times",
+  "PTI",
+  "Koimoi",
+  "IANS",
+  "Esquire India"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Avengers: Doomsday Crosses ₹100 Crore in India on Day One, a Hollywood First",
+   "photo": "/home/user/idly-social/_work/2026-12-17-hourly-1956/desks/idlynerd/frame_4/cover_source.png",
+   "photo_credit": "Image: Marvel Studios",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹118 CR",
+   "stat_label": "Day-One Net by 8 PM, Trade Estimate",
+   "bullets": [
+    "Night shows not yet counted; not final figures",
+    "First Hollywood film past ₹100 crore in a day",
+    "Previous Hollywood record: Spider-Man: Brand New Day, ₹60 crore"
+   ],
+   "credit_line": "Sources: Sacnilk, Hindustan Times, PTI"
+  },
+  {
+   "type": "detail",
+   "stat": "2.2X",
+   "stat_label": "Doomsday's Day One Against Endgame's in 2019",
+   "bullets": [
+    "Endgame opened at ₹53.10 crore net in 2019",
+    "Nearly double the ₹60 crore Hollywood record"
+   ],
+   "credit_line": "idly's maths on Sacnilk, HT and PTI figures; Sources: Sacnilk, Hindustan Times, PTI, Koimoi, IANS"
+  },
+  {
+   "type": "detail",
+   "stat": "₹455",
+   "stat_label": "Average Friday Ticket Price, per Trade Trackers",
+   "bullets": [
+    "Friday pre-sales: over ₹50 crore gross, 11 lakh tickets",
+    "Showing in English, Hindi, Tamil and Telugu",
+    "India opened Thursday; US, Europe open Friday, 18 Dec"
+   ],
+   "credit_line": "Sources: Sacnilk, Koimoi, Esquire India, Hindustan Times"
+  }
+ ]
+}
