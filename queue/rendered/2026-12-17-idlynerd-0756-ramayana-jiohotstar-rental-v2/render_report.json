@@ -1,0 +1,191 @@
+{
+  "slug": "2026-12-17-idlynerd-0756-ramayana-jiohotstar-rental-v2",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-17T02:57:04+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=Y54oAi249DM",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=j6HjaFvXQJw",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=j6HjaFvXQJw",
+    "source_url": "https://www.youtube.com/watch?v=j6HjaFvXQJw",
+    "image_url": "https://i.ytimg.com/vi/j6HjaFvXQJw/maxresdefault.jpg",
+    "credit": "Image: World Of Ramayana (official video)",
+    "organisation": "World Of Ramayana",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=j6HjaFvXQJw: author 'World Of Ramayana' https://www.youtube.com/@WorldOfRamayana, title 'Ramayana: Ravana Tandav (HINDI) | Namit M, Nitesh T | Ranbir, Yash | AR Rahman, Vishal D, Kumar V'",
+      "thumbnail https://i.ytimg.com/vi/j6HjaFvXQJw/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@WorldOfRamayana",
+    "video_title": "Ramayana: Ravana Tandav (HINDI) | Namit M, Nitesh T | Ranbir, Yash | AR Rahman, Vishal D, Kumar V"
+  },
+  "faces": [
+    [
+      608.2,
+      150.6,
+      30.7,
+      38.4,
+      0.829
+    ]
+  ],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.4872,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      336.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [
+      [
+        504,
+        274,
+        575,
+        363
+      ]
+    ],
+    "logo_saliency": 0.9,
+    "notes": [
+      "1 face(s) detected"
+    ],
+    "faces_src": [
+      [
+        608.2,
+        150.6,
+        30.7,
+        38.4,
+        0.829
+      ]
+    ],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 4 known items, 1 needing care (minister-sarathkumar-video-inquiry-2026: alleged); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: World Of Ramayana (official video)",
+      "Sources: JioStar, Esquire India, THR India",
+      "Sources: JioStar, THR India; idly's maths",
+      "Sources: The Week, Netflix Tudum, THR India, Esquire India"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 78,
+      "lines": 3,
+      "overflow": false,
+      "top": 1016,
+      "credit_line": "Image: World Of Ramayana (official video)",
+      "slug": "2026-12-17-idlynerd-0756-ramayana-jiohotstar-rental-v2",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 284,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: JioStar, Esquire India, THR India",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-17-idlynerd-0756-ramayana-jiohotstar-rental-v2",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 228,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: JioStar, THR India; idly's maths",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-17-idlynerd-0756-ramayana-jiohotstar-rental-v2",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 236,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: The Week, Netflix Tudum, THR India, Esquire India",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-17-idlynerd-0756-ramayana-jiohotstar-rental-v2",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "caption_final": "Ramayana: Part One streams on JioHotstar from today, 17 December, in an extended edition with never-before-seen footage, JioHotstar says. It is the app's first rental (TVoD) title, so a regular monthly or annual JioHotstar subscription does not include it and viewers pay separately to watch (JioStar; Esquire India). JioHotstar's announcements do not state the rental price.\n\nThe film plays in seven languages: Hindi, Tamil, Telugu, Kannada, Malayalam, English and, for the first time, Bhojpuri. It reached cinemas on 5 November, 42 days before its streaming premiere, and JioStar put its worldwide box office at over ₹1,900 crore on 11 December, 37 days in. That is over ₹51 crore a day on average, by idly's maths. Until now JioHotstar had no rental titles: its biggest launch, Dhurandhar The Revenge, drew 50 million viewers in its opening weekend in June, JioStar said.\n\nAlso new from today, 17 December: on Netflix, Chor Nikal Ke Bhaga 2, the Hindi heist sequel with Yami Gautam Dhar and Sunny Kaushal, and Unaccustomed Earth, the series based on Jhumpa Lahiri's stories with Freida Pinto and Siddharth; on Prime Video, Call Me Bae Season 2.\n\nWill your family rent Ramayana this weekend?\n\nSources: JioStar, Esquire India, The Hollywood Reporter India, Sacnilk, DT Next, Siasat, The Week, Netflix Tudum\n\n#Ramayana #JioHotstar #NewOnOTT #OTTReleases #idlynerd\n\nImage: World Of Ramayana (official video)",
+  "story": {
+    "status": "skipped",
+    "reasons": [
+      "framing: vertical: no crop keeps every face inside y 380-880 and clear of the edges"
+    ],
+    "file": null
+  }
+}
