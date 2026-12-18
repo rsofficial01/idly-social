@@ -103,5 +103,14 @@
     }
   },
   "notes": "idlynerd desk, hourly run 0756 (Fri 18 Dec). Special 'New on OTT This Weekend'. G1 BUILD (idlynerd-G1-r1), G2+3 PASS (r1). v1 rejected at framing (5/5 attempts). v2 rendered and passed G4 (13/14) but main held it: the Ray Gunn face cover under a Chiranjeevi-led headline, and the logo touching the hair. v3: the headline leads with Ray Gunn ('Today' + '7 PM', no 'Tonight'), the Ray Gunn slide comes first, the caption's Netflix paragraph is reordered, and the alt text names Ray Gunn. Image chain is Ray Gunn only: Tudum brad-bird-interview-ray-gunn (wider shot), then ray-gunn-cast-guide (the v2 image). No larger allowlisted Ray Gunn asset exists. No idly article. story false. G2 r2 PASS (idlynerd-G2G3-r2).",
-  "created_at": "2026-12-18T08:27:36+05:30"
+  "created_at": "2026-12-18T08:27:36+05:30",
+  "caption_final": "Six new films and series reach Indian streaming apps on Friday, 18 December.\n\nNetflix streams Ray Gunn, Brad Bird's animated sci-fi detective film with the voices of Sam Rockwell, Scarlett Johansson and Tom Waits; Netflix says the idea has been with Bird for more than 30 years. Netflix also premieres Chiranjeevi's Megaverse at 7 PM. Netflix calls it its first Telugu talk show. Nagarjuna, Naga Chaitanya and Akhil Akkineni are the first guests, and its 10 episodes arrive one each Friday at 7 PM. Tantara Part 2, the Korean drama with Song Hye-kyo and Gong Yoo, adds episodes 9 to 15, and the last seven arrive on 25 December.\n\nZEE5 has Rangbaaz: Khauf Ka Khel, the fourth season of the Hindi crime series, with Mohit Raina as a feared gangster, and Ayogya 2, a Kannada political action comedy with Sathish Ninasam and Rachitha Ram.\n\nJioHotstar streams Melcow Pondicherry, the Malayalam comedy that reached cinemas on 13 November, in five languages, 35 days after its cinema release.\n\nWhich of these six are you watching first this weekend?\n\nSources: Netflix, ZEE5, IANS, MediaNews4U, The Hans India, Esquire India, Siasat, Sacnilk, Koimoi, DiscussingFilm, What's on Netflix\n\n#NewOnOTT #RayGunn #ChiranjeevisMegaverse #Tantara #idlynerd\n\nImage: Netflix",
+  "image_credit": "Image: Netflix",
+  "lane": {
+    "spec_sha256": "0256b0a07af3516a2b505e0e2e047f7ac18a5ee7342d47241b23be917fb6af65",
+    "rendered_at": "2026-12-18T02:58:24+00:00",
+    "resolver": "og_image_official",
+    "source_url": "https://www.netflix.com/tudum/features/brad-bird-interview-ray-gunn",
+    "image_url": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQcTr5H5pXI25JAqpkATEw_C1OJVzM0srXnJBQNaoSUwRthYZ49O41LhpYjnoUMCd5fNiKjVuFiRDESD8tMl-zxTlWPBXlk-OydkN1uoL6kEFwTrW4P9lJNgj5qYh66JhawRZgrpZFNu2WRfIx1wVSIKnEoI.jpg?r=6fe"
+  }
 }
