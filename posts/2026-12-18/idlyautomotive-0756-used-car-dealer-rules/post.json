@@ -1,0 +1,58 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-used-car-dealer-rules",
+ "date": "18 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "Greater Kashmir",
+  "Upstox",
+  "Telangana Today (IANS)"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Selling to a Dealer From 1 Jan? Your Name Comes Off Within 6 Months",
+   "photo": "_work/2026-12-18-hourly-0756/desks/idlyautomotive/frame_1/cover_source.png",
+   "photo_credit": "Photo: A.Savin / Wikimedia Commons, FAL",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "6 MONTHS",
+   "stat_label": "Off Your Name by Then, Sold or Not",
+   "bullets": [
+    "Day 0: you file Form 29C with the dealer",
+    "Day 10: your window to take it back shuts",
+    "Month 6 unsold: dealer holding it becomes owner"
+   ],
+   "credit_line": "idly's timeline from MoRTH's rules (Greater Kashmir, Upstox)"
+  },
+  {
+   "type": "detail",
+   "stat": "2 MOVES",
+   "stat_label": "Most Dealer-to-Dealer Transfers Before a Sale",
+   "bullets": [
+    "You're told online about every such move",
+    "₹200 fee for each dealer-to-dealer intimation",
+    "Owner's handover and take-back notices: no fee"
+   ],
+   "credit_line": "Sources: Greater Kashmir, Upstox, IANS"
+  },
+  {
+   "type": "detail",
+   "stat": "1 JAN 2027",
+   "stat_label": "From Then, a Dealer Handover Needs These",
+   "bullets": [
+    "Valid registration, insurance and PUC certificate",
+    "No pending challans, tax or user-fee dues",
+    "No running loan, lease or hire-purchase on it"
+   ],
+   "credit_line": "Sources: Greater Kashmir, Telangana Today (IANS), Upstox"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "size": 86,
+   "lines": 3,
+   "overflow": false,
+   "top": 992,
+   "credit_line": "Photo: A.Savin / Wikimedia Commons, FAL",
+   "slug": "idlyautomotive-0756-used-car-dealer-rules",
+   "slide": 1,
+   "type": "cover",
+   "jpg": "posts/2026-12-18/idlyautomotive-0756-used-car-dealer-rules/01.jpg",
+   "scale": 1.0
+  },
+  {
+   "stat": 168,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "idly's timeline from MoRTH's rules (Greater Kashmir, Upstox)",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlyautomotive-0756-used-car-dealer-rules",
+   "slide": 2,
+   "type": "detail",
+   "jpg": "posts/2026-12-18/idlyautomotive-0756-used-car-dealer-rules/02.jpg",
+   "scale": null
+  },
+  {
+   "stat": 208,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Greater Kashmir, Upstox, IANS",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlyautomotive-0756-used-car-dealer-rules",
+   "slide": 3,
+   "type": "detail",
+   "jpg": "posts/2026-12-18/idlyautomotive-0756-used-car-dealer-rules/03.jpg",
+   "scale": null
+  },
+  {
+   "stat": 172,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Greater Kashmir, Telangana Today (IANS), Upstox",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlyautomotive-0756-used-car-dealer-rules",
+   "slide": 4,
+   "type": "detail",
+   "jpg": "posts/2026-12-18/idlyautomotive-0756-used-car-dealer-rules/04.jpg",
+   "scale": null
+  }
+ ],
+ "problems": []
+}
