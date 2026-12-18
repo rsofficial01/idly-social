@@ -1,0 +1,14 @@
+{
+  "photo_source_page": "https://www.harrypotter.com/features/from-diagon-alley-to-hogwarts-a-virtual-walking-tour-through-the-mind-blowing-sets-of-hbo-harry-potter",
+  "image_url": "https://contentful.harrypotter.com/usf1vwtuqyxm/3L4QzEbP5u7etGnqC8J3Gf/569128d65c9d2c65647dced911fbd7bf/hbo-finding-harry-herbage-and-seed-web-landscape.jpg",
+  "owner": "HBO / Warner Bros. Discovery, published on harrypotter.com (Wizarding World, the official Harry Potter site)",
+  "licence": "Official publicity still of the HBO series on the rights-holder's own site; no people (dl.py: 0 faces); no watermark",
+  "author": "HBO",
+  "credit": "Image: HBO, via harrypotter.com",
+  "subject": "Herbage & Seed shopfront on the Diagon Alley set of HBO's Harry Potter series (the page's 'Other shops spotted on Diagon Alley' section)",
+  "download": "python3 -I _work/2026-12-18-hourly-1956/tools/dl.py -> _work/2026-12-18-hourly-1956/desks/idlynerd/img/hbo-finding-harry-herbage-and-seed-web-l.jpg, 1920x912, faces 0",
+  "sha256_source": "db146e17c884a1fa396eac7126c3e5aca317a059b8a0875675b1c2abc09363f0",
+  "framing": {"photo": "_work/2026-12-18-hourly-1956/desks/idlynerd/frame_3/cover_source.png", "focal": [0.5, 0.5], "zoom": 1.0, "upscale": 1.48, "faces": 0, "note": "enlarged and sharpened"},
+  "tag": "none",
+  "lane_history": "v1 2026-12-18-idlynerd-1956-christmas-releases rejected at framing (4 JioHotstar HP thumbnails); v2 rendered from JioHotstar Short Fg7Lakm5Bcg but G4r1 HOLD (pillarbox/blur sides, baked captions and logos, soft at 1.9x). Desk build replaces the lane item; v2 must not be approved."
+}
