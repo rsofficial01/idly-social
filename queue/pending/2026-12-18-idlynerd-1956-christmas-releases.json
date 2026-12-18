@@ -1,0 +1,95 @@
+{
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "Christmas Releases: King and Dada in cinemas Thu 24 Dec; Harry Potter series on JioHotstar Fri 25 Dec 1:30 PM IST",
+  "headline": "Harry Potter Arrives on Christmas Day, a Day After King and Dada",
+  "caption": "Two big films open in cinemas on Thursday, 24 December, and Harry Potter's new series starts streaming the next day.\n\nShah Rukh Khan's King, directed by Siddharth Anand, opens on 24 December. India bookings are open: Bollywood Hungama counted 1,04,988 opening-day tickets by 11:46 AM on Friday, 18 December, and Sacnilk counted 1.31 lakh, including block seats, by 5:50 PM.\n\nThe same day, Balakrishna's Telugu gangster drama Dada, directed by Gopichand Malineni, opens too, with Manchu Manoj as the rival. The makers have said the 24 December date stands.\n\nOn Christmas Day, Friday 25 December, HBO's Harry Potter and the Philosopher's Stone series starts on HBO Max on JioHotstar, with episodes 1 and 2 at 1:30 PM IST. The other six of its eight episodes follow every Monday at 6:30 AM IST, from 4 January to the finale on 8 February.\n\nCinema on Thursday or Hogwarts on Friday?\n\nSources: Bollywood Hungama, Sacnilk, Esquire India, The Hans India, ANI, 123Telugu, JioHotstar\n\n#ChristmasReleases #HarryPotter #KingMovie #Dada #idlynerd",
+  "alt_text": "An official JioHotstar trailer still from HBO's Harry Potter and the Philosopher's Stone series, under the headline \"Harry Potter Arrives on Christmas Day, a Day After King and Dada\". The next slides give the dates: Harry Potter's first two episodes on JioHotstar at 1:30 PM IST on 25 December and then every Monday to 8 February, and Shah Rukh Khan's King and Balakrishna's Dada in cinemas on 24 December.",
+  "sources": [
+    "JioHotstar",
+    "Esquire India",
+    "The Hans India",
+    "Bollywood Hungama",
+    "Sacnilk"
+  ],
+  "detail_slides": [
+    {
+      "stat": "1:30 PM",
+      "stat_label": "Harry Potter Series Starts on JioHotstar, 25 Dec",
+      "bullets": [
+        "HBO's Harry Potter and the Philosopher's Stone",
+        "Episodes 1 and 2 arrive together, 1:30 PM IST",
+        "Streams on HBO Max on JioHotstar in India"
+      ],
+      "credit_line": "Sources: JioHotstar, Esquire India, The Hans India, ANI"
+    },
+    {
+      "stat": "6 MONDAYS",
+      "stat_label": "Harry Potter Episodes Every Monday Till 8 Feb",
+      "bullets": [
+        "Episodes 3 to 8, each at 6:30 AM IST",
+        "First Monday episode: 4 January 2027",
+        "Eight episodes in the first season"
+      ],
+      "credit_line": "Sources: Esquire India, The Hans India, ANI; idly maths"
+    },
+    {
+      "stat": "24 DEC",
+      "stat_label": "Shah Rukh Khan's King Opens in Cinemas, Thursday",
+      "bullets": [
+        "Siddharth Anand directs; India bookings are open",
+        "Bollywood Hungama: 1,04,988 opening-day tickets by 11:46 AM, 18 Dec"
+      ],
+      "credit_line": "Sources: Bollywood Hungama, Sacnilk, Esquire India"
+    },
+    {
+      "stat": "24 DEC",
+      "stat_label": "Balakrishna's Dada Opens in Cinemas Thursday, 24 Dec",
+      "bullets": [
+        "Telugu gangster drama by Gopichand Malineni",
+        "Balakrishna is Deva; Manchu Manoj plays the rival",
+        "The makers say the 24 Dec date stands"
+      ],
+      "credit_line": "Sources: Sacnilk, The Hans India, 123Telugu"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=DUxkY7A6IKE",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=Xr3V8DeLqW4"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=AXGvjtZuG20"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=1M3qYZUMZCU"
+      }
+    ]
+  },
+  "tags": [
+    "jiohotstar"
+  ],
+  "story": false,
+  "created_at": "2026-12-18T20:12:51+05:30",
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 2,
+      "original": 1,
+      "alone": 2,
+      "total": 13,
+      "notes": "hook 2: Harry Potter's official still plus the two-day Christmas stake (King and Dada on 24 Dec, HP on 25 Dec); open to 1 because the HP date was announced weeks ago and there is no surprising number on the cover. read 2. send 2: the family or friends group planning the Christmas outing, and the Harry Potter fan friend (1:30 PM IST on the 25th). keep 2: date, time (IST) and where on every slide, plus a calendar slide. reply 2: one-word pick about the reader's own week (cinema Thursday or Hogwarts Friday). original 1: the calendar and the 6-Mondays count are light synthesis; outlets ran each date separately. alone 2: every slide names its title, date and where."
+    }
+  },
+  "notes": "idlynerd desk, hourly run 1956 (Fri 18 Dec). Christmas special 'Christmas Releases: In Cinemas and on OTT' (1 of 4). G1 BUILD (idlynerd-G1-r1). King 100 left out (24 Dec date in doubt), Jumanji 31 Dec left out (one source). No idly article."
+}
