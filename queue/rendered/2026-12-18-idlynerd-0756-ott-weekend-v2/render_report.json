@@ -1,0 +1,257 @@
+{
+  "slug": "2026-12-18-idlynerd-0756-ott-weekend-v2",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-18T02:51:55+00:00",
+  "resolver": "og_image_official",
+  "attempts": [
+    {
+      "resolver": "og_image_official",
+      "ref": "https://www.netflix.com/tudum/articles/ray-gunn-trailer",
+      "ok": true
+    },
+    {
+      "resolver": "og_image_official",
+      "ref": "https://www.netflix.com/tudum/articles/ray-gunn-cast-guide",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "og_image_official",
+    "ref": "https://www.netflix.com/tudum/articles/ray-gunn-cast-guide",
+    "source_url": "https://www.netflix.com/tudum/articles/ray-gunn-cast-guide",
+    "image_url": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQTIc6E1_MF9ZiUVZPHUJznAVGc8o4esrhZKqdJ52IeOdcHzWfC0g37cyfPd8yLvNT0eoW-KFsdS99fxSOlomyVrg7GY_9wSmklp82UOXmaglNmNLz2SvI_7Frb31SVA0dy2Tx2oJCH2ILGIFnY7UTajxm4k.jpg?r=498",
+    "credit": "Image: Netflix",
+    "organisation": "Netflix",
+    "image_size": [
+      1200,
+      675
+    ],
+    "log": [
+      "page https://www.netflix.com/tudum/articles/ray-gunn-cast-guide (Netflix): og:title 'Who Is in the Ray Gunn Voice Cast? Meet the Unusual Suspects', 1 image(s)",
+      "image https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQTIc6E1_MF9ZiUVZPHUJznAVGc8o4esrhZKqdJ52IeOdcHzWfC0g37cyfPd8yLvNT0eoW-KFsdS99fxSOlomyVrg7GY_9wSmklp82UOXmaglNmNLz2SvI_7Frb31SVA0dy2Tx2oJCH2ILGIFnY7UTajxm4k.jpg?r=498 (1200x675)"
+    ],
+    "og_title": "Who Is in the Ray Gunn Voice Cast? Meet the Unusual Suspects"
+  },
+  "faces": [
+    [
+      551.7,
+      118.9,
+      124.2,
+      177.8,
+      0.935
+    ]
+  ],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5115,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 2.0,
+    "crop": [
+      344.0,
+      0.0,
+      540.0,
+      675.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [
+      [
+        386,
+        195,
+        694,
+        636
+      ]
+    ],
+    "logo_saliency": 1.64,
+    "notes": [
+      "1 face(s) detected"
+    ],
+    "faces_src": [
+      [
+        551.7,
+        118.9,
+        124.2,
+        177.8,
+        0.935
+      ]
+    ],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 2.0,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Netflix",
+      "Sources: Netflix India, MediaNews4U, The Hans India",
+      "Sources: Netflix Tudum, DiscussingFilm, Siasat",
+      "Sources: Esquire India, Siasat, What's on Netflix; idly maths",
+      "Sources: ZEE5, IANS, Siasat",
+      "Sources: MediaNews4U, Koimoi, Sacnilk; idly maths",
+      "Sources: MediaNews4U, Sacnilk"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 82,
+      "lines": 3,
+      "overflow": false,
+      "top": 1004,
+      "credit_line": "Image: Netflix",
+      "slug": "2026-12-18-idlynerd-0756-ott-weekend-v2",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Netflix India, MediaNews4U, The Hans India",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-18-idlynerd-0756-ott-weekend-v2",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 172,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Netflix Tudum, DiscussingFilm, Siasat",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-18-idlynerd-0756-ott-weekend-v2",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 240,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Esquire India, Siasat, What's on Netflix; idly maths",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-18-idlynerd-0756-ott-weekend-v2",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 276,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: ZEE5, IANS, Siasat",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-18-idlynerd-0756-ott-weekend-v2",
+      "slide": 5,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 232,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: MediaNews4U, Koimoi, Sacnilk; idly maths",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-18-idlynerd-0756-ott-weekend-v2",
+      "slide": 6,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 276,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: MediaNews4U, Sacnilk",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-18-idlynerd-0756-ott-weekend-v2",
+      "slide": 7,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "caption_final": "Six new films and series reach Indian streaming apps on Friday, 18 December.\n\nNetflix premieres Chiranjeevi's Megaverse at 7 PM. Netflix calls it its first Telugu talk show. Nagarjuna, Naga Chaitanya and Akhil Akkineni are the first guests, and its 10 episodes arrive one each Friday at 7 PM. Netflix also streams Ray Gunn, Brad Bird's animated sci-fi detective film with the voices of Sam Rockwell, Scarlett Johansson and Tom Waits; Netflix says the idea has been with Bird for more than 30 years. Tantara Part 2, the Korean drama with Song Hye-kyo and Gong Yoo, adds episodes 9 to 15, and the last seven arrive on 25 December.\n\nZEE5 has Rangbaaz: Khauf Ka Khel, the fourth season of the Hindi crime series, with Mohit Raina as a feared gangster, and Ayogya 2, a Kannada political action comedy with Sathish Ninasam and Rachitha Ram.\n\nJioHotstar streams Melcow Pondicherry, the Malayalam comedy that reached cinemas on 13 November, in five languages, 35 days after its cinema release.\n\nWhich of these six are you watching first this weekend?\n\nSources: Netflix, ZEE5, IANS, MediaNews4U, The Hans India, Esquire India, Siasat, Sacnilk, Koimoi, DiscussingFilm, What's on Netflix\n\n#NewOnOTT #ChiranjeevisMegaverse #RayGunn #Tantara #idlynerd\n\nImage: Netflix",
+  "story": {
+    "status": "off",
+    "reasons": [
+      "the spec says \"story\": false"
+    ],
+    "file": null
+  }
+}
