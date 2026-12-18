@@ -1,0 +1,80 @@
+[
+ {
+  "size": 74,
+  "lines": 3,
+  "overflow": false,
+  "top": 1028,
+  "credit_line": "Image: Mercedes-Benz",
+  "slug": "idlyautomotive-1956-mercedes-fta-cuts",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-18/idlyautomotive-1956-mercedes-fta-cuts/01.jpg",
+  "scale": 0.376
+ },
+ {
+  "stat": 188,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Autocar India, MotorBeam, autoX",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-mercedes-fta-cuts",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-18/idlyautomotive-1956-mercedes-fta-cuts/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Per cent cuts: idly's maths on ex-showroom prices. Sources: Autocar India, MotorBeam, autoX",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-mercedes-fta-cuts",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-18/idlyautomotive-1956-mercedes-fta-cuts/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 168,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Autocar India, MotorBeam, autoX, GaadiWaadi",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-mercedes-fta-cuts",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-18/idlyautomotive-1956-mercedes-fta-cuts/04.jpg",
+  "scale": null
+ }
+]

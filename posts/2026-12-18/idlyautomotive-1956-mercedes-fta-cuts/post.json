@@ -1,0 +1,57 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-mercedes-fta-cuts",
+ "date": "18 Dec 2026",
+ "story_id": null,
+ "sources": [
+  "Autocar India",
+  "MotorBeam",
+  "autoX"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "After the EU Deal, Mercedes Cuts ₹40 Lakh Off the G 63. India-Made Mercs Rise in Jan",
+   "photo": "_work/2026-12-18-hourly-1956/desks/idlyautomotive/frame_1/cover_source.png",
+   "photo_credit": "Image: Mercedes-Benz",
+   "focal": [
+    0.548,
+    0.516
+   ],
+   "zoom": 1.15
+  },
+  {
+   "type": "detail",
+   "stat": "₹40 LAKH",
+   "stat_label": "Off the Mercedes-AMG G 63, Now ₹3.40 Crore",
+   "bullets": [
+    "Down from ₹3.80 crore, ex-showroom",
+    "A 10.5% cut, idly's maths; Offroad Pro too",
+    "Mercedes cites India-EU deal, stronger rupee"
+   ],
+   "credit_line": "Sources: Autocar India, MotorBeam, autoX"
+  },
+  {
+   "type": "detail",
+   "stat": "14.8%",
+   "stat_label": "Biggest Per Cent Cut: Maybach SL 680",
+   "bullets": [
+    "₹4.40 crore to ₹3.75 crore, ex-showroom",
+    "AMG GT 63 Pro 11%; CLE 300 Cabriolet 10.3%",
+    "AMG A45 8.6%; Maybach S 680 lowest at 5.8%"
+   ],
+   "credit_line": "Per cent cuts: idly's maths on ex-showroom prices. Sources: Autocar India, MotorBeam, autoX"
+  },
+  {
+   "type": "detail",
+   "stat": "UP TO 2.5%",
+   "stat_label": "India-Made Mercs: No FTA Cut, Dearer in January",
+   "bullets": [
+    "India-made GLA, C-Class, GLC and E-Class",
+    "Mercedes-Benz India: from 1 January 2027",
+    "Imported EVs, plug-in hybrids: no change"
+   ],
+   "credit_line": "Sources: Autocar India, MotorBeam, autoX, GaadiWaadi"
+  }
+ ]
+}

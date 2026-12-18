@@ -1,0 +1,38 @@
+{
+ "photo_source": {
+  "page": "https://media.mercedes-benz.com/press-kit/eb339427-63e4-4cf9-b730-2b0444f9535e",
+  "page_title": "The GELÄNDEWAGEN: Off-road. Unlimited. Established in 1979. (Mercedes-Benz Media press kit, 26 Mar 2024)",
+  "image_api": "https://api.media.mercedes-benz.com/en/jsonapi/images/1284faca-d834-480f-a0b8-5e4405a95385",
+  "image_url": "https://static.media.mercedes-benz.com/public/images/56/56666410/29236/24C0079_006.jpg",
+  "image_url_signed": "https://static.media.mercedes-benz.com/public/images/56/56666410/29236/24C0079_006.jpg?sv=2017-11-09&sr=b&se=2027-12-16T16:49:19Z&sp=r&sig=59wXg7YdNomvtoPtWl5Pb%2BFbaMmQxLdfklDPxFe%2FIOA%3D",
+  "filename": "24C0079_006.jpg",
+  "shelf_number": "24C0079_006",
+  "caption": "Mercedes-AMG G63, Exterior: MANUFAKTUR dark olive magno, Interior: MANUFAKTUR catalana beige / black",
+  "licence": "Mercedes-Benz press image (© Mercedes-Benz AG), provided on Mercedes-Benz Media for editorial use",
+  "author": "Mercedes-Benz AG",
+  "viewed": true,
+  "faces": 0,
+  "size": [
+   3307,
+   4961
+  ]
+ },
+ "sha256": "95f0b457a30e068035a634de16e6fe068000fa59da2688d032bc29c250818e9b",
+ "framing": {
+  "tool": "python3 -m pipeline.framing -> ok, focal [0.5,0.5], zoom 1.0, upscale 0.33, faces 0",
+  "used": {
+   "photo": "_work/2026-12-18-hourly-1956/desks/idlyautomotive/frame_1/cover_source.png",
+   "focal": [
+    0.548,
+    0.516
+   ],
+   "zoom": 1.15,
+   "render_scale": 0.376,
+   "note": "focal/zoom set by hand (cardkit_crop maths) so the whole car sits in y ~265-845 of 1350, clear of the logo and the headline block"
+  }
+ },
+ "credit": "Image: Mercedes-Benz",
+ "tag": null,
+ "idly_article": null,
+ "idly_article_note": "idly.news article 4003 matches the story but does not carry the up-to-2.5% January rise on India-made models, so the caption uses a Sources line (--no-idly-article)"
+}
