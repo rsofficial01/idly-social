@@ -5614,5 +5614,21 @@
     "tagged": [
       "bluorng"
     ]
+  },
+  {
+    "story_id": null,
+    "account": "idlytech",
+    "media_id": "18030345476940768",
+    "permalink": "https://www.instagram.com/p/DhEtxwnjBfk/",
+    "posted_at": "2026-12-18T02:47:49+00:00",
+    "date": "2026-12-18",
+    "slot": "am",
+    "images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-18/idlytech-0756-whatsapp-sim-binding/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-18/idlytech-0756-whatsapp-sim-binding/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-18/idlytech-0756-whatsapp-sim-binding/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-18/idlytech-0756-whatsapp-sim-binding/04.jpg"
+    ],
+    "score_total": 13
   }
 ]
