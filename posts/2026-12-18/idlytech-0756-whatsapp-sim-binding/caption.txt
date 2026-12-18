@@ -1,0 +1,15 @@
+From 1 Jan 2027, WhatsApp, Telegram, Signal, Arattai, ShareChat and JioChat must tie every account to the KYC-verified SIM inside the user's phone, under the Department of Telecommunications' SIM binding directions. New accounts can be opened only after the SIM check, DoT says.
+
+Accounts that exist on 31 Dec get an automatic check. If the SIM isn't found, DoT says apps may first show in-app prompts and offer online help, then apply phased restrictions, and only "after adequate opportunity" log the account out. A logged-out user can return once the SIM is bound. DoT has not said how long this transition can last. WhatsApp Web and desktop keep working once linked to the phone with the registered SIM; the computer needs no SIM.
+
+In letters dated 15 Dec, the Internet Freedom Foundation said DoT has not published the directions, and asked it to recall them or keep them in abeyance, hold a 30-day public consultation, and confirm in writing before 31 Dec that no account will be restricted or logged out during that review. Snapchat and Josh, named in the original 2025 directions, are no longer on DoT's list.
+
+idly's read: three common setups still have no official answer, IFF says: Wi-Fi-only tablets, eSIM-only phones and users abroad.
+
+Does your WhatsApp run on a phone without its registered SIM?
+
+Sources: Inc42, Digit, MediaNama, Internet Freedom Foundation, Business Today
+
+#SIMBinding #WhatsApp #DoT #idlytech
+
+Photo: Amin Moshrefi / Unsplash

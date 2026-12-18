@@ -1,0 +1,60 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-whatsapp-sim-binding",
+ "date": "18 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "Inc42",
+  "Digit",
+  "MediaNama",
+  "Internet Freedom Foundation",
+  "Business Today"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "From 1 Jan, WhatsApp Must Tie Your Account to Your Phone's SIM",
+   "photo": "_work/2026-12-18-hourly-0756/desks/idlytech/frame_1/cover_source.png",
+   "photo_credit": "Photo: Amin Moshrefi / Unsplash",
+   "focal": [
+    0.37,
+    0.6
+   ],
+   "zoom": 1.25
+  },
+  {
+   "type": "detail",
+   "stat": "6 APPS",
+   "stat_label": "Apps That Must Bind Accounts to a SIM",
+   "bullets": [
+    "WhatsApp, Telegram, Signal, Arattai, ShareChat, JioChat",
+    "From 1 Jan, new accounts need the SIM check",
+    "Web and desktop work once linked to that phone"
+   ],
+   "credit_line": "Sources: DoT via Inc42, Digit; IFF"
+  },
+  {
+   "type": "detail",
+   "stat": "3 STEPS",
+   "stat_label": "If Your WhatsApp SIM Isn't in the Phone",
+   "bullets": [
+    "First: in-app prompts and online help",
+    "Then: phased restrictions on using the app",
+    "Logout only \"after adequate opportunity\", DoT says"
+   ],
+   "credit_line": "Sources: DoT via Inc42, Digit, MediaNama"
+  },
+  {
+   "type": "detail",
+   "stat": "3 CASES",
+   "stat_label": "Cases DoT's SIM Rule Leaves Unexplained, IFF Says",
+   "bullets": [
+    "Wi-Fi-only tablets that have no SIM",
+    "Phones that run on only an eSIM",
+    "Users travelling or living outside India"
+   ],
+   "credit_line": "Sources: Internet Freedom Foundation, MediaNama"
+  }
+ ]
+}

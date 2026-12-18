@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "size": 94,
+   "lines": 3,
+   "overflow": false,
+   "top": 968,
+   "credit_line": "Photo: Amin Moshrefi / Unsplash",
+   "slug": "idlytech-0756-whatsapp-sim-binding",
+   "slide": 1,
+   "type": "cover",
+   "jpg": "posts/2026-12-18/idlytech-0756-whatsapp-sim-binding/01.jpg",
+   "scale": 0.844
+  },
+  {
+   "stat": 268,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: DoT via Inc42, Digit; IFF",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-0756-whatsapp-sim-binding",
+   "slide": 2,
+   "type": "detail",
+   "jpg": "posts/2026-12-18/idlytech-0756-whatsapp-sim-binding/02.jpg",
+   "scale": null
+  },
+  {
+   "stat": 232,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: DoT via Inc42, Digit, MediaNama",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-0756-whatsapp-sim-binding",
+   "slide": 3,
+   "type": "detail",
+   "jpg": "posts/2026-12-18/idlytech-0756-whatsapp-sim-binding/03.jpg",
+   "scale": null
+  },
+  {
+   "stat": 232,
+   "label": 54,
+   "bullet": 44,
+   "overflow": false,
+   "credit_line": "Sources: Internet Freedom Foundation, MediaNama",
+   "credit_injected": false,
+   "credit_collision": [],
+   "credit_truncated": false,
+   "credit_inside": true,
+   "credit_rect": [
+    72,
+    1180,
+    1008,
+    1200
+   ],
+   "slug": "idlytech-0756-whatsapp-sim-binding",
+   "slide": 4,
+   "type": "detail",
+   "jpg": "posts/2026-12-18/idlytech-0756-whatsapp-sim-binding/04.jpg",
+   "scale": null
+  }
+ ],
+ "problems": []
+}
