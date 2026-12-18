@@ -1,0 +1,119 @@
+{
+  "slug": "2026-12-18-idlynerd-0756-ott-weekend",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "New on OTT Fri 18 Dec: Chiranjeevi's Megaverse (Netflix, 7 PM), Ray Gunn, Tantara Part 2 (Netflix); Rangbaaz: Khauf Ka Khel, Ayogya 2 (ZEE5); Melcow Pondicherry (JioHotstar)",
+  "headline": "Chiranjeevi's Netflix Talk Show Starts 7 PM Tonight, Plus Ray Gunn and 4 More",
+  "caption": "Six new films and series reach Indian streaming apps on Friday, 18 December.\n\nNetflix premieres Chiranjeevi's Megaverse at 7 PM. Netflix calls it its first Telugu talk show. Nagarjuna, Naga Chaitanya and Akhil Akkineni are the first guests, and its 10 episodes arrive one each Friday at 7 PM. Netflix also streams Ray Gunn, Brad Bird's animated sci-fi detective film with the voices of Sam Rockwell, Scarlett Johansson and Tom Waits; Netflix says the idea has been with Bird for more than 30 years. Tantara Part 2, the Korean drama with Song Hye-kyo and Gong Yoo, adds episodes 9 to 15, and the last seven arrive on 25 December.\n\nZEE5 has Rangbaaz: Khauf Ka Khel, the fourth season of the Hindi crime series, with Mohit Raina as a feared gangster, and Ayogya 2, a Kannada political action comedy with Sathish Ninasam and Rachitha Ram.\n\nJioHotstar streams Melcow Pondicherry, the Malayalam comedy that reached cinemas on 13 November, in five languages, 35 days after its cinema release.\n\nWhich of these six are you watching first this weekend?\n\nSources: Netflix, ZEE5, IANS, MediaNews4U, The Hans India, Esquire India, Siasat, Sacnilk, Koimoi, DiscussingFilm, What's on Netflix\n\n#NewOnOTT #ChiranjeevisMegaverse #RayGunn #Tantara #idlynerd",
+  "alt_text": "An official Netflix image under the headline \"Chiranjeevi's Netflix Talk Show Starts 7 PM Tonight, Plus Ray Gunn and 4 More\". The next six slides give each title's app, date and language: Chiranjeevi's Megaverse, Ray Gunn and Tantara Part 2 on Netflix, Rangbaaz: Khauf Ka Khel and Ayogya 2 on ZEE5, and Melcow Pondicherry on JioHotstar, all from Friday, 18 December.",
+  "sources": [
+    "Netflix",
+    "ZEE5",
+    "Esquire India",
+    "Siasat"
+  ],
+  "detail_slides": [
+    {
+      "stat": "7 PM",
+      "stat_label": "Chiranjeevi's Megaverse Premieres on Netflix, Fri 18 Dec",
+      "bullets": [
+        "Netflix calls it its first Telugu talk show",
+        "10 episodes: a new one every Friday, 7 PM",
+        "First guests: Nagarjuna, Naga Chaitanya, Akhil Akkineni"
+      ],
+      "credit_line": "Sources: Netflix India, MediaNews4U, The Hans India"
+    },
+    {
+      "stat": "30+ YEARS",
+      "stat_label": "Since Brad Bird First Dreamt Up Ray Gunn",
+      "bullets": [
+        "Streams on Netflix from Friday, 18 Dec",
+        "Animated sci-fi detective film, in English",
+        "Voices: Sam Rockwell, Scarlett Johansson, Tom Waits"
+      ],
+      "credit_line": "Sources: Netflix Tudum, DiscussingFilm, Siasat"
+    },
+    {
+      "stat": "15 OF 22",
+      "stat_label": "Tantara Episodes Out After Part 2 on Netflix",
+      "bullets": [
+        "Part 2 (episodes 9-15) streams Fri 18 Dec",
+        "The final 7 episodes arrive on 25 Dec",
+        "Korean drama with Song Hye-kyo and Gong Yoo"
+      ],
+      "credit_line": "Sources: Esquire India, Siasat, What's on Netflix; idly maths"
+    },
+    {
+      "stat": "18 DEC",
+      "stat_label": "Rangbaaz Season 4 Arrives on ZEE5, in Hindi",
+      "bullets": [
+        "This season is titled Rangbaaz: Khauf Ka Khel",
+        "Mohit Raina leads as a feared gangster",
+        "Vijay Raaz co-stars; Ranjan Chandel directs"
+      ],
+      "credit_line": "Sources: ZEE5, IANS, Siasat"
+    },
+    {
+      "stat": "35 DAYS",
+      "stat_label": "Melcow Pondicherry, From Cinemas to JioHotstar",
+      "bullets": [
+        "In cinemas 13 Nov; streams from Fri 18 Dec",
+        "Malayalam comedy, also in Tamil, Telugu, Kannada, Hindi",
+        "A bachelor trip to Pondicherry goes off script"
+      ],
+      "credit_line": "Sources: MediaNews4U, Koimoi, Sacnilk; idly maths"
+    },
+    {
+      "stat": "18 DEC",
+      "stat_label": "Ayogya 2 Streams on ZEE5, in Kannada",
+      "bullets": [
+        "A political action comedy",
+        "Sathish Ninasam and Rachitha Ram star"
+      ],
+      "credit_line": "Sources: MediaNews4U, Sacnilk"
+    }
+  ],
+  "image": {
+    "resolver": "og_image_official",
+    "ref": "https://www.netflix.com/tudum/ray-gunn",
+    "fallback": [
+      {
+        "resolver": "og_image_official",
+        "ref": "https://www.netflix.com/tudum/articles/ray-gunn-first-look"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=1BEx4qqp_Ms"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=8b8R5cDp6BM"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=fuJgLsOiUPw"
+      }
+    ]
+  },
+  "tags": [
+    "netflix_in"
+  ],
+  "story": false,
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 2,
+      "original": 1,
+      "alone": 2,
+      "total": 13,
+      "notes": "original 1: weekend OTT lists are a common format; idly's maths (35 days cinema-to-OTT, 15 of 22 Tantara episodes, 10 Friday episodes) is light. hook 2 rests on the 7 PM tonight stake for Chiranjeevi's first Netflix show, and on a crisp cover. reply 2: one-word answer (a title) about the reader's own weekend."
+    }
+  },
+  "notes": "idlynerd desk, hourly run 0756 (Fri 18 Dec). Special 'New on OTT This Weekend' (due; missed Thu). G1 BUILD (idlynerd-G1-r1). Cover chain: Netflix Tudum Ray Gunn og:images (animated key art, landscape), then Netflix India Megaverse videos; the headline names both Megaverse and Ray Gunn. Aakasamlo Oka Tara and Love Scam Aur Dhokha left out (not confirmed by Netflix / release disputed). No idly article: Sources line, no idly.news link. Stories paused: story false. G2G3 PASS (idlynerd-G2G3-r1). 'Tonight' on the cover assumes it posts Fri 18 Dec before 7 PM IST.",
+  "created_at": "2026-12-18T08:14:30+05:30"
+}
