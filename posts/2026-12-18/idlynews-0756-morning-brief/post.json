@@ -1,0 +1,94 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "18 Dec 2026",
+ "story_id": null,
+ "format": "special",
+ "sources": [
+  "Bar & Bench",
+  "LiveLaw",
+  "Free Press Journal",
+  "Punekar News",
+  "Outlook",
+  "Al Jazeera",
+  "Scroll",
+  "PTI",
+  "The Tribune",
+  "Down To Earth",
+  "Deccan Herald",
+  "The Quint",
+  "National Herald",
+  "India TV",
+  "The Statesman",
+  "Deccan Chronicle",
+  "IANS"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "2.07 Crore Off Maharashtra's Draft Voter Roll: Forms Due 31 December",
+   "photo": "_work/2026-12-18-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+   "photo_credit": "Photo: Prashant Nadar / Wikimedia Commons, CC BY-SA 3.0",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "0.34%",
+   "stat_label": "Maharashtra's Left-Out Voters Who Applied Back, per Petitioners",
+   "bullets": [
+    "Petitioners told SC only about 71,000 applied back",
+    "ECI: forms till 31 Dec, final roll 1 Feb",
+    "ECI lists them as absent, shifted, dead or duplicate"
+   ],
+   "credit_line": "idly's maths: 71,000 of 2.07 crore. Sources: Bar & Bench, LiveLaw, Free Press Journal"
+  },
+  {
+   "type": "detail",
+   "stat": "36 DEAD",
+   "stat_label": "Chinakuri Coal Mine Blast Toll Rises, West Bengal",
+   "bullets": [
+    "At least 36 dead by Thursday night",
+    "Blast hit the Kulti colliery on Sunday evening",
+    "Police have arrested officials of the private operator"
+   ],
+   "credit_line": "Sources: Deccan Chronicle, IANS, Scroll, PTI (as of Thursday)"
+  },
+  {
+   "type": "detail",
+   "stat": "11 STATES",
+   "stat_label": "Supreme Court Bans Building on Ganga Floodplains",
+   "bullets": [
+    "Order of 16 Dec covers Ganga and its tributaries",
+    "Illegal structures must be found and removed",
+    "Next hearing on 24 February 2027"
+   ],
+   "credit_line": "Sources: LiveLaw, Bar & Bench, The Tribune, Down To Earth"
+  },
+  {
+   "type": "detail",
+   "stat": "21-30 DEC",
+   "stat_label": "Parliament's Winter Session Begins Monday",
+   "bullets": [
+    "Seven sitting days by idly's count, Christmas off",
+    "Supplementary grants for 2026-27 expected",
+    "Opposition MPs say it is too short for debate"
+   ],
+   "credit_line": "Sources: Deccan Herald, The Quint, National Herald"
+  },
+  {
+   "type": "detail",
+   "stat": "2 INDIANS",
+   "stat_label": "Missing After Tanker Attack Off Djibouti",
+   "bullets": [
+    "MT Lilac was struck on Wednesday, then sank",
+    "Djibouti says cause unknown; Sonowal cites a projectile",
+    "MEA: Indian Navy is helping search and rescue"
+   ],
+   "credit_line": "Sources: Scroll, Al Jazeera, India TV, The Statesman"
+  }
+ ]
+}
