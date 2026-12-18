@@ -5664,5 +5664,42 @@
       "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-18/idlyhype-0756-hoka-india-prices/04.jpg"
     ],
     "score_total": 13
+  },
+  {
+    "lane": "official-image",
+    "lane_slug": "2026-12-18-idlynerd-0756-ott-weekend-v3",
+    "image_credit": "Image: Netflix",
+    "image_source": "https://www.netflix.com/tudum/features/brad-bird-interview-ray-gunn",
+    "archived_images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-18-idlynerd-0756-ott-weekend-v3/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-18-idlynerd-0756-ott-weekend-v3/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-18-idlynerd-0756-ott-weekend-v3/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-18-idlynerd-0756-ott-weekend-v3/04.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-18-idlynerd-0756-ott-weekend-v3/05.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-18-idlynerd-0756-ott-weekend-v3/06.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-18-idlynerd-0756-ott-weekend-v3/07.jpg"
+    ],
+    "score_self": 13,
+    "score_reviewer": 13,
+    "story_id": null,
+    "account": "idlynerd",
+    "media_id": "18122390812798615",
+    "permalink": "https://www.instagram.com/p/DhEvcgeHQcE/",
+    "posted_at": "2026-12-18T03:02:28+00:00",
+    "date": "2026-12-18",
+    "slot": "lane",
+    "images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-18-idlynerd-0756-ott-weekend-v3/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-18-idlynerd-0756-ott-weekend-v3/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-18-idlynerd-0756-ott-weekend-v3/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-18-idlynerd-0756-ott-weekend-v3/04.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-18-idlynerd-0756-ott-weekend-v3/05.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-18-idlynerd-0756-ott-weekend-v3/06.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-18-idlynerd-0756-ott-weekend-v3/07.jpg"
+    ],
+    "score_total": 13,
+    "tagged": [
+      "netflix_in"
+    ]
   }
 ]
