@@ -1,0 +1,107 @@
+{
+  "slug": "2026-12-18-idlynerd-0756-ott-weekend-v3",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "New on OTT Fri 18 Dec: Ray Gunn, Chiranjeevi's Megaverse (7 PM), Tantara Part 2 (Netflix); Rangbaaz: Khauf Ka Khel, Ayogya 2 (ZEE5); Melcow Pondicherry (JioHotstar)",
+  "headline": "Ray Gunn Leads 6 New OTT Releases Today, Plus Chiranjeevi's Show at 7 PM",
+  "caption": "Six new films and series reach Indian streaming apps on Friday, 18 December.\n\nNetflix streams Ray Gunn, Brad Bird's animated sci-fi detective film with the voices of Sam Rockwell, Scarlett Johansson and Tom Waits; Netflix says the idea has been with Bird for more than 30 years. Netflix also premieres Chiranjeevi's Megaverse at 7 PM. Netflix calls it its first Telugu talk show. Nagarjuna, Naga Chaitanya and Akhil Akkineni are the first guests, and its 10 episodes arrive one each Friday at 7 PM. Tantara Part 2, the Korean drama with Song Hye-kyo and Gong Yoo, adds episodes 9 to 15, and the last seven arrive on 25 December.\n\nZEE5 has Rangbaaz: Khauf Ka Khel, the fourth season of the Hindi crime series, with Mohit Raina as a feared gangster, and Ayogya 2, a Kannada political action comedy with Sathish Ninasam and Rachitha Ram.\n\nJioHotstar streams Melcow Pondicherry, the Malayalam comedy that reached cinemas on 13 November, in five languages, 35 days after its cinema release.\n\nWhich of these six are you watching first this weekend?\n\nSources: Netflix, ZEE5, IANS, MediaNews4U, The Hans India, Esquire India, Siasat, Sacnilk, Koimoi, DiscussingFilm, What's on Netflix\n\n#NewOnOTT #RayGunn #ChiranjeevisMegaverse #Tantara #idlynerd",
+  "alt_text": "An official Netflix still of Ray Gunn, the animated detective from Brad Bird's film, under the headline \"Ray Gunn Leads 6 New OTT Releases Today, Plus Chiranjeevi's Show at 7 PM\". The next six slides give each title's app, date and language: Ray Gunn, Chiranjeevi's Megaverse and Tantara Part 2 on Netflix, Rangbaaz: Khauf Ka Khel and Ayogya 2 on ZEE5, and Melcow Pondicherry on JioHotstar, all from Friday, 18 December.",
+  "sources": [
+    "Netflix",
+    "ZEE5",
+    "Esquire India",
+    "Siasat"
+  ],
+  "detail_slides": [
+    {
+      "stat": "30+ YEARS",
+      "stat_label": "Since Brad Bird First Dreamt Up Ray Gunn",
+      "bullets": [
+        "Streams on Netflix from Friday, 18 Dec",
+        "Animated sci-fi detective film, in English",
+        "Voices: Sam Rockwell, Scarlett Johansson, Tom Waits"
+      ],
+      "credit_line": "Sources: Netflix Tudum, DiscussingFilm, Siasat"
+    },
+    {
+      "stat": "7 PM",
+      "stat_label": "Chiranjeevi's Megaverse Premieres on Netflix, Fri 18 Dec",
+      "bullets": [
+        "Netflix calls it its first Telugu talk show",
+        "10 episodes: a new one every Friday, 7 PM",
+        "First guests: Nagarjuna, Naga Chaitanya, Akhil Akkineni"
+      ],
+      "credit_line": "Sources: Netflix India, MediaNews4U, The Hans India"
+    },
+    {
+      "stat": "15 OF 22",
+      "stat_label": "Tantara Episodes Out After Part 2 on Netflix",
+      "bullets": [
+        "Part 2 (episodes 9-15) streams Fri 18 Dec",
+        "The final 7 episodes arrive on 25 Dec",
+        "Korean drama with Song Hye-kyo and Gong Yoo"
+      ],
+      "credit_line": "Sources: Esquire India, Siasat, What's on Netflix; idly maths"
+    },
+    {
+      "stat": "18 DEC",
+      "stat_label": "Rangbaaz Season 4 Arrives on ZEE5, in Hindi",
+      "bullets": [
+        "This season is titled Rangbaaz: Khauf Ka Khel",
+        "Mohit Raina leads as a feared gangster",
+        "Vijay Raaz co-stars; Ranjan Chandel directs"
+      ],
+      "credit_line": "Sources: ZEE5, IANS, Siasat"
+    },
+    {
+      "stat": "35 DAYS",
+      "stat_label": "Melcow Pondicherry, From Cinemas to JioHotstar",
+      "bullets": [
+        "In cinemas 13 Nov; streams from Fri 18 Dec",
+        "Malayalam comedy, also in Tamil, Telugu, Kannada, Hindi",
+        "A bachelor trip to Pondicherry goes off script"
+      ],
+      "credit_line": "Sources: MediaNews4U, Koimoi, Sacnilk; idly maths"
+    },
+    {
+      "stat": "18 DEC",
+      "stat_label": "Ayogya 2 Streams on ZEE5, in Kannada",
+      "bullets": [
+        "A political action comedy",
+        "Sathish Ninasam and Rachitha Ram star"
+      ],
+      "credit_line": "Sources: MediaNews4U, Sacnilk"
+    }
+  ],
+  "image": {
+    "resolver": "og_image_official",
+    "ref": "https://www.netflix.com/tudum/features/brad-bird-interview-ray-gunn",
+    "fallback": [
+      {
+        "resolver": "og_image_official",
+        "ref": "https://www.netflix.com/tudum/articles/ray-gunn-cast-guide"
+      }
+    ]
+  },
+  "tags": [
+    "netflix_in"
+  ],
+  "story": false,
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 2,
+      "original": 1,
+      "alone": 2,
+      "total": 13,
+      "notes": "v3 (Ray Gunn leads the headline to match the cover). hook 2: the cover now names the title it shows, with 'Today' plus Chiranjeevi's show at 7 PM as the stake; open to a 1 because Ray Gunn is a weaker India draw than the Chiranjeevi lead. read 2. send 2: the Telugu family forward of the 7 PM Megaverse premiere, plus the K-drama and Malayali friends. keep 2: app, date and language on every slide. reply 2: one-word title pick for the reader's own weekend. original 1: a common list format; the maths (35 days, 15 of 22, 10 Fridays) is light. alone 2."
+    }
+  },
+  "notes": "idlynerd desk, hourly run 0756 (Fri 18 Dec). Special 'New on OTT This Weekend'. G1 BUILD (idlynerd-G1-r1), G2+3 PASS (r1). v1 rejected at framing (5/5 attempts). v2 rendered and passed G4 (13/14) but main held it: the Ray Gunn face cover under a Chiranjeevi-led headline, and the logo touching the hair. v3: the headline leads with Ray Gunn ('Today' + '7 PM', no 'Tonight'), the Ray Gunn slide comes first, the caption's Netflix paragraph is reordered, and the alt text names Ray Gunn. Image chain is Ray Gunn only: Tudum brad-bird-interview-ray-gunn (wider shot), then ray-gunn-cast-guide (the v2 image). No larger allowlisted Ray Gunn asset exists. No idly article. story false. G2 r2 PASS (idlynerd-G2G3-r2).",
+  "created_at": "2026-12-18T08:27:36+05:30"
+}
