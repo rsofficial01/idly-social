@@ -1,0 +1,61 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1956-bank-sms-alerts",
+ "date": "18 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "RBI",
+  "Business Today",
+  "Free Press Journal",
+  "The Hans India",
+  "CreditKeeda",
+  "Outlook Money"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Axis, HDFC, ICICI Stop SMS for Payments Up to ₹500 in January",
+   "photo": "_work/2026-12-18-hourly-1956/desks/idlytech/frame_1/cover_source.png",
+   "photo_credit": "Photo: Zoshua Colah / Unsplash",
+   "focal": [
+    0.455,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹500",
+   "stat_label": "RBI's SMS Alert Rule From 1 January",
+   "bullets": [
+    "Above ₹500: banks must send an instant SMS",
+    "Up to ₹500: each bank decides, free if sent",
+    "Email alerts cover every amount: keep yours updated"
+   ],
+   "credit_line": "Sources: RBI, Business Today, Free Press Journal"
+  },
+  {
+   "type": "detail",
+   "stat": "1-15 JAN",
+   "stat_label": "When Three Banks Stop Small-Payment SMS Alerts",
+   "bullets": [
+    "HDFC, 1 Jan: UPI payments up to ₹500",
+    "ICICI, 7 Jan: all e-banking up to ₹500",
+    "Axis, 15 Jan: all e-banking up to ₹500"
+   ],
+   "credit_line": "Sources: Business Today, The Hans India, CreditKeeda, Outlook Money"
+  },
+  {
+   "type": "detail",
+   "stat": "₹300",
+   "stat_label": "Who Texts You for a ₹300 UPI Payment",
+   "bullets": [
+    "Canara Bank: SMS, as it texts debits above ₹200",
+    "Axis, HDFC, ICICI: email only from 15 Jan",
+    "Above ₹500, every bank must still send an SMS"
+   ],
+   "credit_line": "Sources: RBI, Business Today, The Hans India, Gizbot"
+  }
+ ]
+}

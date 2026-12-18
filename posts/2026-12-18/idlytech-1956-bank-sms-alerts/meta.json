@@ -1,0 +1,16 @@
+{
+ "photo_source": {
+  "page": "https://unsplash.com/photos/a-bank-building-with-a-sign-on-the-front-of-it-Na-l8iK1oiE",
+  "image_url": "https://images.unsplash.com/photo-1739065147340-61cb0fe79d67?w=3000&q=90&fm=jpg",
+  "licence": "Unsplash License",
+  "author": "Zoshua Colah",
+  "description": "Axis Bank ATM, near HDFC Bank ATM, Kamshet, Pune, Maharashtra (published 9 Feb 2025)",
+  "viewed": true,
+  "downloaded_with": "dl.py (faces 0, 3000x2000)",
+  "sha256": "145d058e3b1f7d7d3dfd76076cb75aa53bdea1e7e39c515c0688af36785f416e"
+ },
+ "framing": {"tool": "pipeline.framing", "photo": "_work/2026-12-18-hourly-1956/desks/idlytech/frame_1/cover_source.png", "planned_focal": [0.5, 0.5], "used_focal": [0.455, 0.5], "zoom": 1.0, "upscale": 0.68, "faces": 0, "note": "focal moved left to keep the whole Axis logo and crop out a private plots-for-sale board with a phone number"},
+ "credit": "Photo: Zoshua Colah / Unsplash",
+ "tag": null,
+ "idly_article": null
+}

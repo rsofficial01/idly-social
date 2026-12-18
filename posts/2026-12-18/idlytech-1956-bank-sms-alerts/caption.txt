@@ -1,0 +1,15 @@
+Axis Bank, HDFC Bank and ICICI Bank will stop sending SMS alerts for small payments in January, and Canara Bank is moving its line too. RBI's revised rules, in force from 1 January 2027, make an instant SMS mandatory only for electronic banking transactions above ₹500; up to ₹500, each bank decides, and cannot charge for any SMS it sends.
+
+HDFC Bank stops SMS for UPI payments of ₹500 or less from 1 Jan, the bank told customers. ICICI Bank stops SMS for all electronic banking transactions of ₹500 or less from 7 Jan. Axis Bank does the same from 15 Jan. Canara Bank will text only for debits above ₹200 and credits above ₹500 from 1 Jan.
+
+Email alerts continue for every amount at all four banks, and RBI's rules require an email alert wherever a customer has given an email address. HDFC Bank has asked customers to keep their registered email up to date.
+
+idly's read: from 15 Jan, a ₹300 UPI payment gets an SMS only from Canara Bank of these four; at Axis, HDFC and ICICI it shows up by email. HDFC's change covers only UPI; ICICI's and Axis's cover every electronic banking transaction of ₹500 or less.
+
+Is the email on your bank account one you still check?
+
+Sources: RBI, Business Today, Free Press Journal, The Hans India, CreditKeeda, Outlook Money, Gizbot
+
+#SMSAlerts #UPI #RBI #Banking #idlytech
+
+Photo: Zoshua Colah / Unsplash
