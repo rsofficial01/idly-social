@@ -1,0 +1,88 @@
+{
+ "account": "idlynews",
+ "headline": "Supreme Court: Full Toll Can't Be Charged on a Broken Highway",
+ "format": "news",
+ "title": "Supreme Court (18 Dec 2026, NHAI v Sugandha Sawhney, Justices Ujjal Bhuyan and Atul S. Chandurkar) dismisses NHAI's appeal against the J&K and Ladakh HC's Feb 2025 order (Lakhanpur and Bann toll at 20% of earlier rates until the NH-44 Pathankot-Udhampur stretch is fully operational); holds toll must match road quality (remedy: suspend or proportionately cut), and that NHAI can't approve more than one plaza within 60 km on the same section and direction (Rule 8(2), NH Fee Rules 2008).",
+ "tags": [],
+ "tag_evidence": "No tag: the cover is a Wikimedia Commons photo by an individual photographer (Pinaki1983), not an institution's own image.",
+ "idly_article": false,
+ "story_id": null,
+ "baseline": "Not Tamil Nadu. checkcopy's TN baseline warning is a keyword match (court words) only; nothing in the post touches Tamil Nadu.",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Hon%27ble_Apex_Court.jpg",
+  "image_url": "https://commons.wikimedia.org/w/thumb.php?f=Hon%27ble_Apex_Court.jpg&w=3840",
+  "original_size": [
+   4096,
+   2699
+  ],
+  "size": [
+   3840,
+   2530
+  ],
+  "licence": "CC BY-SA 4.0",
+  "licence_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "author": "Pinaki1983 (Own work; uploaded by Pinakpani)",
+  "date_taken": "2017-02-03",
+  "subject": "The Supreme Court of India, New Delhi: central wing with dome and tricolour, seen across the front lawns (pigeons on the lawn), daylight",
+  "faces": 0,
+  "people": "none identifiable (a few tiny distant figures at the building's far left, under the headline gradient)",
+  "local": "_work/2026-12-18-hourly-1956/desks/idlynews/apex_big.jpg",
+  "sha256": "46e199f8e183e6e58eb24127a62b35a78552b589a91c8ff28b0401bb05a66742",
+  "framing_photo": "_work/2026-12-18-hourly-1956/desks/idlynews/frame_3/cover_source.png",
+  "focal": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 0.53,
+  "viewed": true,
+  "credit": "Photo: Pinaki1983 / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "sources": [
+  {
+   "name": "LiveLaw",
+   "url": "https://www.livelaw.in/supreme-court/nhai-cant-approve-multiple-toll-plazas-within-60-km-on-same-section-direction-of-national-highway-supreme-court-563242",
+   "confirms": "18 Dec; bench Bhuyan & Chandurkar; NHAI v Sugandha Sawhney; impermissible to approve multiple plazas within 60 km on same section and direction; SG's 'any number' reading rejected; 'An exception cannot be read in such a way as to dilute the main provision itself'; Lakhanpur, Thandi Khui, Bann on Pathankot-Udhampur NH-44; HC restricted collection until stretch fully operational"
+  },
+  {
+   "name": "LiveLaw (road-quality report)",
+   "url": "https://www.livelaw.in/supreme-court/toll-cannot-be-levied-if-highway-is-incomplete-or-poorly-maintained-supreme-court-563214",
+   "confirms": "18 Dec: toll can't be collected at full rate when road incomplete/unusable; dismissed NHAI's appeal; upheld HC's 20% at Lakhanpur and Bann; remedy suspension or proportionate reduction; 'Recovery of investment cost is only one of the factors'"
+  },
+  {
+   "name": "The Federal",
+   "url": "https://thefederal.com/category/news/supreme-court-nhai-toll-road-conditions-60-km-rule-266660",
+   "confirms": "18 Dec 8:02 PM; bench; SC upheld HC; toll must reflect road quality; remedy suspend or proportionate reduction until standards met; investment recovery 'can never be the sole consideration'; NHAI argued investment recovery; SG's 60 km reading rejected; exception cannot dilute main provision; HC: 20% of pre-26 Jan 2024 rates at Lakhanpur and Bann until independent surveyor certifies fully operational"
+  },
+  {
+   "name": "LawChakra",
+   "url": "https://lawchakra.in/supreme-court/highway-toll-nhai/",
+   "confirms": "18 Dec; 2026 INSC 1397; appeal dismissed; HC order in force; full toll can't be charged on unfinished/broken/unmaintained section; remedy suspension or proportionate cut; 'Recovery of investment cost is only one of the factors to be considered while levying toll'; Lakhanpur and Bann at 20%; 60 km direction consistent with Rule 8(2)"
+  },
+  {
+   "name": "Business Today (22 Mar 2022)",
+   "url": "https://www.businesstoday.in/latest/story/toll-booths-within-60-kms-of-other-booths-to-be-shut-in-next-3-months-gadkari-326917-2022-03-22",
+   "confirms": "Gadkari in Lok Sabha, Tuesday 22 Mar 2022: 'only one toll plaza within 60 kms', second 'shut in next 3 months'"
+  },
+  {
+   "name": "ThePrint (ANI, 22 Mar 2022)",
+   "url": "https://theprint.in/india/will-ensure-no-toll-plazas-within-60-km-on-highways-says-gadkari/883979",
+   "confirms": "'I will ensure that there will be only one toll plaza within 60 km ... if there's a second toll plaza, then it will be shut in the next three months' (Lok Sabha, demands for grants)"
+  },
+  {
+   "name": "DNA (23 Mar 2022)",
+   "url": "https://dnaindia.com/india/report-no-toll-plazas-within-60-km-of-each-other-on-national-highways-nitin-gadkari-2941605/amp",
+   "confirms": "same quote, Lok Sabha, Tuesday"
+  },
+  {
+   "name": "LiveLaw (15 Apr 2025)",
+   "url": "https://www.livelaw.in/top-stories/supreme-court-stays-hc-order-slashing-toll-to-20-on-nh-44-stretch-nhai-to-levy-toll-at-75-rate-289434",
+   "confirms": "SC stayed HC's 20% order; NHAI to continue at 75% of the fixed rate under the Rules, Lakhanpur and Bann"
+  },
+  {
+   "name": "Kashmir Life (16 Apr 2025)",
+   "url": "https://kashmirlife.net/supreme-court-stays-jammu-kashmir-high-court-order-slashing-toll-fees-by-80-per-cent-at-nh-44-plazas-388352/",
+   "confirms": "SC stayed HC order cutting toll 80% at Lakhanpur and Bann; NHAI allowed to collect 75% of the standard rate"
+  }
+ ]
+}

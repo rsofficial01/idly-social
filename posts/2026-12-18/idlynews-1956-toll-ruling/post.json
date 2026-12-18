@@ -1,0 +1,58 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-toll-ruling",
+ "date": "18 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "LiveLaw",
+  "The Federal",
+  "LawChakra"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Supreme Court: Full Toll Can't Be Charged on a Broken Highway",
+   "photo": "_work/2026-12-18-hourly-1956/desks/idlynews/frame_3/cover_source.png",
+   "photo_credit": "Photo: Pinaki1983 / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "60 KM",
+   "stat_label": "Gap Needed Between Plazas, Same Stretch and Direction",
+   "bullets": [
+    "NHAI can't approve a second toll plaza any closer",
+    "The written-reasons exception can't override the rule",
+    "NHAI v Sugandha Sawhney (SC, 18 Dec 2026)"
+   ],
+   "credit_line": "Sources: LiveLaw, The Federal, LawChakra"
+  },
+  {
+   "type": "detail",
+   "stat": "20%",
+   "stat_label": "Share of Earlier Toll at Lakhanpur and Bann",
+   "bullets": [
+    "Apr 2025: SC stay let NHAI charge 75% meanwhile",
+    "18 Dec 2026: appeal dismissed, J&K HC's 20% stands",
+    "Supreme Court's remedy for bad roads: suspend or cut toll"
+   ],
+   "credit_line": "Sources: LiveLaw, The Federal, LawChakra, Kashmir Life"
+  },
+  {
+   "type": "detail",
+   "stat": "22 MAR 2022",
+   "stat_label": "What Gadkari Told Lok Sabha on Toll Plazas",
+   "bullets": [
+    "\"Only one toll plaza within 60 km,\" he said",
+    "Gadkari: a second would shut within 3 months",
+    "18 Dec 2026: SC rejects NHAI's wider Rule 8(2) reading"
+   ],
+   "credit_line": "Sources: Business Today, ThePrint (ANI), DNA, LiveLaw"
+  }
+ ]
+}

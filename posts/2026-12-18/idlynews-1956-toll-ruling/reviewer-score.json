@@ -1,0 +1,12 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 2,
+ "reply": 2,
+ "original": 1,
+ "alone": 2,
+ "total": 13,
+ "notes": "original 1: the cover is the stock Supreme Court building every outlet runs, and the slides restate the ruling plus context lines (Apr 2025 75% stay, Gadkari's 2022 words) rather than idly's own comparison or arithmetic on a slide.",
+ "gate": "idlynews-G4-r1 PASS"
+}
