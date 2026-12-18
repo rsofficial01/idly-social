@@ -1,0 +1,83 @@
+{
+ "account": "idlyhype",
+ "headline": "This Pink Jordan 4 Costs ₹822 Less in India Than the US",
+ "format": "news carousel (cover + 3 detail slides)",
+ "tags": [
+  "nike"
+ ],
+ "tag_evidence": "Nike is the image owner (Nike SNKRS launch gallery). Nike's own pages https://www.nike.com/launch/t/women-s-air-jordan-4-pink-thunder and https://www.nike.com/jordan link https://instagram.com/nike in their footer (HTML checked 18 Dec 2026, ~20:05 IST). No Jordan-specific handle found on Nike's own site, so no @jumpman23.",
+ "idly_article": false,
+ "story_id": null,
+ "photo_source": {
+  "page": "https://www.nike.com/launch/t/women-s-air-jordan-4-pink-thunder",
+  "image_url": "https://static.nike.com/a/images/w_1920,q_auto,f_jpg/d1f83cb4-6027-42c9-b77d-f222e5d29e1d/women-s-air-jordan-4-pink-thunder-hv0823-001-release-date.jpg",
+  "licence": "Nike's own official launch imagery for the product (brand imagery, editorial use), credited Image: Nike",
+  "author": "Nike",
+  "size": "1920x2400",
+  "subject": "Women's Air Jordan 4 'Pink Thunder' (HV0823-001) on foot, side profile, black nubuck with Rust Pink midsole, mesh and lace wings, on a green floor; only shoes and the hems of grey patterned trousers visible (no skin, no face)",
+  "faces": 0,
+  "local": "_work/2026-12-18-hourly-1956/desks/idlyhype/img/x_d1f83c.jpg",
+  "sha256": "99468c69032b27059cd6cf31d47981fa97de178a43c2fb4ba626366751b3b5ab",
+  "framing_photo": "_work/2026-12-18-hourly-1956/desks/idlyhype/frame_x_d1f83c/cover_source.png (framing.py: focal 0.5,0.5 zoom 1.0; final cover per G2G3 r1 FIX: focal [0.47, 0.60], zoom 1.25 -> cardkit crop left 134, top 480, 1536x1920; photo scale 0.70 = downscale, no enlargement; sha256 e74fb88349faec64a56bc2ba733d862e712aad6f9cf33efb71644e44a7e6dd63)",
+  "viewed": true,
+  "alternates_viewed": "x_9d18b3 (second on-foot shot), pt3 (sole), pt7 (rear pair on white), x_b21da1 (heel close-up on white), x_204bfa (small kids' shoe on white); 5 gallery shots refused by dl.py (face false positives on side profiles)"
+ },
+ "sources": [
+  {
+   "name": "Nike SNKRS US launch page",
+   "url": "https://www.nike.com/launch/t/women-s-air-jordan-4-pink-thunder",
+   "confirms": "Women's Air Jordan 4 Pink Thunder $220.00, Available 12/19, SKU HV0823-001, black nubuck with Rust Pink, classic Thunder colorway; Little Kids' $105.00, Toddler $90.00, Available 12/19"
+  },
+  {
+   "name": "Complex release guide (14 Dec)",
+   "url": "https://www.complex.com/sneakers/a/victor-deng/sneaker-release-guide-12-14-26-nike-foamposite-pro-dr-doom",
+   "confirms": "Air Jordan 4 Pink Thunder, Saturday Dec 19, $220, women's release, Thunder colour blocking with pink in place of yellow"
+  },
+  {
+   "name": "Hypebeast (16 Dec)",
+   "url": "https://hypebeast.com/2026/12/air-jordan-4-retro-pink-thunder-hv0823-001-release-info",
+   "confirms": "$220 MSRP, HV0823-001, Black/White-Rust Pink (via search snippet; page body blocked for me)"
+  },
+  {
+   "name": "Superkicks product page",
+   "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-black-white-rust-pink-white",
+   "confirms": "₹19,495 MRP (inclusive of all taxes), Article Code HV0823-001, Jordan | Women, UK 3-7, 'ORDER WILL BE SHIPPED FORM 19TH DECEMBER 2026'"
+  },
+  {
+   "name": "Superkicks releases page",
+   "url": "https://superkicks.in/pages/upcoming-sneaker-apparel-releases",
+   "confirms": "AIR JORDAN 4 RETRO (black/white-rust pink) and kids' TD/PS: 19 Dec 2026, PRE-ORDER"
+  },
+  {
+   "name": "Superkicks kids' (PS) page",
+   "url": "https://www.superkicks.in/products/jordan-jordan-4-retro-og-ps-black-white-rust-pink",
+   "confirms": "₹6,995 MRP incl. taxes, IV4003-001, ships from 19 Dec, UK 13, 1, 2"
+  },
+  {
+   "name": "VegNonVeg product page",
+   "url": "https://www.vegnonveg.com/products/jordan-air-jordan-4-retro-blackwhite-rust-pink",
+   "confirms": "₹19,495 MRP Inclusive Of All Taxes, HV0823001, imported by Nike India Private Limited, 'YOU'VE GOT EARLY RESERVATION', 'Skip the line and reserve your pair today', Thunder black-and-yellow, yellow swapped for Rust Pink"
+  },
+  {
+   "name": "VegNonVeg kids' (PS) page",
+   "url": "https://www.vegnonveg.com/products/jordan-4-retro-og-ps-blackwhite-rust-pink",
+   "confirms": "AIR JORDAN 4 RETRO OG PS 'PINK THUNDER' ₹6,995 MRP Inclusive Of All Taxes, IV4003001"
+  },
+  {
+   "name": "The Hindu (18 Dec)",
+   "url": "https://www.thehindu.com/business/markets/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830800.ece",
+   "confirms": "rupee closed at 92.35 per US dollar on 18 Dec"
+  },
+  {
+   "name": "Free Press Journal (18 Dec)",
+   "url": "https://www.freepressjournal.in/business/rupee-slips-to-9235-against-us-dollar-strong-greenback-costly-crude-fuel-third-straight-decline",
+   "confirms": "rupee at 92.35 per US dollar, 18 Dec"
+  },
+  {
+   "name": "Foot Locker release calendar",
+   "url": "https://www.footlocker.com/release-calendar/jordan/IV644003.html",
+   "confirms": "Jordan Pre School Retro 4 Pink Thunder, $105.00, Dec 19, COMING SOON"
+  }
+ ],
+ "idly_maths": "220 x 92.35 = 20,317.0; 20,317 - 19,495 = 822; 822 / 20,317 = 4.05% (about 4%). Kids: 105 x 92.35 = 9,696.75 -> 9,697; 9,697 - 6,995 = 2,702; 2,702 / 9,697 = 27.9% (about 28%). India MRP includes GST; US prices exclude sales tax."
+}

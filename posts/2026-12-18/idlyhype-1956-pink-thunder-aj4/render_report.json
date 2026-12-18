@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: Nike",
+  "slug": "idlyhype-1956-pink-thunder-aj4",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-18/idlyhype-1956-pink-thunder-aj4/01.jpg",
+  "scale": 0.703
+ },
+ {
+  "stat": 168,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, VegNonVeg, Nike SNKRS, Complex (checked 18 Dec)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-pink-thunder-aj4",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-18/idlyhype-1956-pink-thunder-aj4/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 188,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Nike SNKRS, Superkicks, VegNonVeg; idly's maths at \u20b992.35 per $ (18 Dec close)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-pink-thunder-aj4",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-18/idlyhype-1956-pink-thunder-aj4/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 300,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, VegNonVeg, Nike SNKRS, Foot Locker; idly's maths at \u20b992.35 per $",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-pink-thunder-aj4",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-18/idlyhype-1956-pink-thunder-aj4/04.jpg",
+  "scale": null
+ }
+]

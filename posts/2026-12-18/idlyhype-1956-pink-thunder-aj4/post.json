@@ -1,0 +1,57 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-1956-pink-thunder-aj4",
+ "date": "18 Dec 2026",
+ "story_id": null,
+ "sources": [
+  "Nike",
+  "Superkicks",
+  "VegNonVeg"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "This Pink Jordan 4 Costs ₹822 Less in India Than the US",
+   "photo": "_work/2026-12-18-hourly-1956/desks/idlyhype/frame_x_d1f83c/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.47,
+    0.6
+   ],
+   "zoom": 1.25
+  },
+  {
+   "type": "detail",
+   "stat": "SAT 19 DEC",
+   "stat_label": "When the Pink Thunder Jordan 4 Drops",
+   "bullets": [
+    "Women's HV0823-001: ₹19,495 MRP, taxes included",
+    "Superkicks: pre-order, shipping from 19 Dec",
+    "VegNonVeg lists it under \"Early Reservation\""
+   ],
+   "credit_line": "Sources: Superkicks, VegNonVeg, Nike SNKRS, Complex (checked 18 Dec)"
+  },
+  {
+   "type": "detail",
+   "stat": "₹822 LESS",
+   "stat_label": "Pink Thunder Jordan 4: India vs US Price",
+   "bullets": [
+    "US: $220 on Nike SNKRS, about ₹20,317",
+    "India: ₹19,495, about 4% lower",
+    "India MRP has taxes; US $220 is before sales tax"
+   ],
+   "credit_line": "Sources: Nike SNKRS, Superkicks, VegNonVeg; idly's maths at ₹92.35 per $ (18 Dec close)"
+  },
+  {
+   "type": "detail",
+   "stat": "₹6,995",
+   "stat_label": "The Kids' Pink Thunder Pair in India",
+   "bullets": [
+    "Little kids' sizes, same black and Rust Pink",
+    "US price $105, about ₹9,697",
+    "India's pair is ₹2,702 (about 28%) less"
+   ],
+   "credit_line": "Sources: Superkicks, VegNonVeg, Nike SNKRS, Foot Locker; idly's maths at ₹92.35 per $"
+  }
+ ]
+}
