@@ -1,0 +1,59 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-hoka-india-prices",
+ "date": "18 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "Indian Retailer",
+  "Franchise India",
+  "Inc42",
+  "HOKA India"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "HOKA Lands in India: A Clifton Costs Just ₹692 More Than in the US",
+   "photo": "_work/2026-12-18-hourly-0756/desks/idlyhype/frame_1/cover_source.png",
+   "photo_credit": "Photo: Softwingde / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.625,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹12,999",
+   "stat_label": "Where HOKA's India Prices Start",
+   "bullets": [
+    "Clifton 11 ₹14,999; Bondi 9 ₹16,999",
+    "Speedgoat 7 ₹15,999; Mach Remastered ₹13,999",
+    "Transport 2 GTX hiking shoe: ₹18,999"
+   ],
+   "credit_line": "Sources: HOKA India site (checked 18 Dec), Indian Retailer, Franchise India"
+  },
+  {
+   "type": "detail",
+   "stat": "₹692",
+   "stat_label": "What a US Cousin Saves, at List Price",
+   "bullets": [
+    "Clifton 11 US list: $155, about ₹14,307",
+    "India MRP ₹14,999, GST included: 4.8% more",
+    "US sales tax, where charged, shrinks the gap"
+   ],
+   "credit_line": "idly's maths at ₹92.3 per $ (ECB data, 17 Dec); Sources: Marathon Handbook, Treeline Review"
+  },
+  {
+   "type": "detail",
+   "stat": "20 DEC",
+   "stat_label": "HOKA India's Early Access Shopping Window",
+   "bullets": [
+    "12 PM to 3 PM on in.hoka.com, HOKA says",
+    "Only for applicants HOKA selects, partly on running",
+    "First THE:KIT store: Jaipur, by end-December"
+   ],
+   "credit_line": "Sources: HOKA India site and FAQ, Indian Retailer, best media info"
+  }
+ ]
+}
