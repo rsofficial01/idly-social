@@ -1,0 +1,72 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-christmas-gift-guide",
+ "date": "19 Dec 2026",
+ "story_id": null,
+ "format": "christmas",
+ "sources": [
+  "Superkicks",
+  "VegNonVeg",
+  "Converse India",
+  "Nike",
+  "Gully Labs"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Christmas Gifts: An Air Force 1 Costs ₹3,125 Less in India Than the US",
+   "photo": "_work/2026-12-19-hourly-0756/desks/idlyhype/frame_af_a0a300/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.5,
+    1.0
+   ],
+   "zoom": 1.12
+  },
+  {
+   "type": "detail",
+   "stat": "₹449",
+   "stat_label": "Under ₹1,000: Gully Labs' Asmani Blue Socks",
+   "bullets": [
+    "Socks from Indian sneaker label Gully Labs",
+    "₹449 at Superkicks; ₹500 on Gully Labs' site"
+   ],
+   "credit_line": "Sources: Superkicks, Gully Labs (both checked 19 Dec)"
+  },
+  {
+   "type": "detail",
+   "stat": "₹4,999",
+   "stat_label": "Under ₹5,000: Converse Cherry Blossoms Chuck Taylor",
+   "bullets": [
+    "Black canvas Chuck Taylor All Star, A24134C",
+    "Cherry blossom embroidery on the side",
+    "₹4,999 MRP at Converse India and Superkicks"
+   ],
+   "credit_line": "Sources: Converse India, Superkicks (both checked 19 Dec)"
+  },
+  {
+   "type": "detail",
+   "stat": "₹7,495",
+   "stat_label": "Under ₹10,000: Nike Air Force 1 '07",
+   "bullets": [
+    "All-white CW2288-111: ₹7,495 MRP, taxes included",
+    "US price $115 before sales tax: about ₹10,620",
+    "India's tag is ₹3,125 lower, about 29%"
+   ],
+   "credit_line": "Sources: Superkicks, VegNonVeg, Nike US, Foot Locker; idly's maths at ₹92.35 per $ (18 Dec close)"
+  },
+  {
+   "type": "detail",
+   "stat": "₹11,999",
+   "stat_label": "Under ₹15,000: adidas Samba OG Night Indigo",
+   "bullets": [
+    "Night Indigo, maroon and Preloved Ink, KK2372",
+    "₹11,999 MRP at Superkicks and VegNonVeg"
+   ],
+   "credit_line": "Sources: Superkicks, VegNonVeg (both checked 19 Dec)"
+  }
+ ],
+ "allow_lower": [
+  "adidas"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "account": "idlyhype",
+ "headline": "Christmas Gifts: An Air Force 1 Costs ₹3,125 Less in India Than the US",
+ "format": "christmas",
+ "special": "Christmas Gift Guide (idlyhype 1 of 4)",
+ "idly_article": null,
+ "story_id": null,
+ "tags": [
+  "nike"
+ ],
+ "tag_evidence": "Nike is the image owner (nike.com US product page for CW2288-111). Nike's own home page https://www.nike.com/ links https://www.instagram.com/nike/ (HTML checked 19 Dec 2026, ~08:20 IST).",
+ "photo_source": {
+  "page": "https://www.nike.com/t/air-force-1-07-mens-shoes-jBrhbr/CW2288-111",
+  "image_url": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a0a300da-2e16-4483-ba64-9815cf0598ac/AIR+FORCE+1+%2707.png",
+  "licence": "Nike's own official product imagery for the Air Force 1 '07 (brand imagery, editorial use), credited Image: Nike",
+  "author": "Nike",
+  "description": "Studio product shot of a pair of all-white Nike Air Force 1 '07 (CW2288-111), three-quarter front view, on a light grey gradient background; no people, no watermark",
+  "size": "1728x2160",
+  "faces": 0,
+  "local": "_work/2026-12-19-hourly-0756/desks/idlyhype/img/af_a0a300.jpg",
+  "viewed": true,
+  "sha256": "eb78f998816920b665bad6b33ae62bae6c2d6e5cf5b6a93948065842a682ca89"
+ },
+ "framing": {
+  "tool": "python3 -m pipeline.framing",
+  "photo": "_work/2026-12-19-hourly-0756/desks/idlyhype/frame_af_a0a300/cover_source.png",
+  "photo_sha256": "8aae5e88764cdffcdc54e6c13c7c68181dfcb0269186d67a1e955e6a4539cf47",
+  "planned": {
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.62,
+   "faces": 0
+  },
+  "used": {
+   "focal": [
+    0.5,
+    1.0
+   ],
+   "zoom": 1.12,
+   "photo_scale": 0.7,
+   "note": "tighter crop anchored to the bottom so the pair is larger and sits higher; downscale only, no enlargement"
+  }
+ },
+ "credit": "Image: Nike",
+ "sources": [
+  {
+   "name": "Superkicks AF1 '07",
+   "url": "https://www.superkicks.in/products/nike-air-force-1-07-white-white-white",
+   "confirms": "Regular price ₹7,495, MRP (Inclusive of all taxes), SKU CW2288-111; in stock UK 9-12 at 08:15 IST 19 Dec"
+  },
+  {
+   "name": "VegNonVeg AF1 '07",
+   "url": "https://www.vegnonveg.com/products/air-force-1-07-whitewhite",
+   "confirms": "Nike Air Force 1 '07 CW2288-111, '₹ 7,495 ₹ 5,996', Inclusive Of All Taxes (the ₹5,996 figure is unlabelled; not used)"
+  },
+  {
+   "name": "Nike US AF1 '07",
+   "url": "https://www.nike.com/t/air-force-1-07-mens-shoes-jBrhbr/CW2288-111",
+   "confirms": "White/White CW2288-111, currentPrice 115, initialPrice 115, discount 0 (USD)"
+  },
+  {
+   "name": "Foot Locker AF1 '07 Low",
+   "url": "https://www.footlocker.com/product/model/nike-air-force-1-low-07/298353.html",
+   "confirms": "Men's Nike Air Force 1 Low '07, $115.00"
+  },
+  {
+   "name": "Superkicks Gully socks",
+   "url": "https://www.superkicks.in/products/gully-labs-gully-socks-asmani-blue",
+   "confirms": "Regular price ₹449, MRP (Inclusive of all taxes), available"
+  },
+  {
+   "name": "Gully Labs",
+   "url": "https://gullylabs.com/products/asmani-blue-socks-unisex",
+   "confirms": "Asmani Blue socks ₹500.00, Tax included, In stock"
+  },
+  {
+   "name": "The Hindu",
+   "url": "https://www.thehindu.com/business/markets/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830800.ece",
+   "confirms": "rupee closed at 92.35 per $ on 18 Dec"
+  },
+  {
+   "name": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/business/rupee-slips-to-9235-against-us-dollar-strong-greenback-costly-crude-fuel-third-straight-decline",
+   "confirms": "92.35 per $, 18 Dec"
+  },
+  {
+   "name": "Converse India Cherry Blossoms",
+   "url": "https://www.converse.in/products/converse-chuck-taylor-all-star-cherry-blossoms-a24134c",
+   "confirms": "Chuck Taylor All Star Cherry Blossoms, A24134C, BLACK/WHITE/RED, '₹ 4,999.00 ... Inclusive of all Taxes', Add to cart, 5 of 6 sizes available (19 Dec 08:27 IST)"
+  },
+  {
+   "name": "Superkicks Chuck Taylor A24134C",
+   "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-black-white-red",
+   "confirms": "CHUCK TAYLOR ALL STAR {BLACK/WHITE/RED, SKU A24134C, 'Regular price ₹4,999 ... MRP(Inclusive of all taxes)', 'Cherry blossom embroidery', all 5 sizes available"
+  },
+  {
+   "name": "Superkicks Samba OG KK2372",
+   "url": "https://www.superkicks.in/products/adidas-originals-samba-og-night-indigo-maroon-preloved-ink",
+   "confirms": "SAMBA OG {NIGHT INDIGO / MAROON / PRELOVED INK, SKU KK2372, ₹11,999, 3 of 4 sizes available"
+  },
+  {
+   "name": "VegNonVeg Samba OG KK2372",
+   "url": "https://www.vegnonveg.com/products/adidas-originals-samba-og-night-indigomaroon-preloved-ink",
+   "confirms": "KK2372 SAMBA OG NIGHT INDIGO/MAROON-PRELOVED INK '₹ 11,999 MRP Inclusive Of All Taxes'"
+  }
+ ],
+ "idly_maths": "115 x 92.35 = 10,620.25 -> ₹10,620; 10,620 - 7,495 = ₹3,125; 3,125 / 10,620 = 29.4%. Socks 500 - 449 = ₹51."
+}

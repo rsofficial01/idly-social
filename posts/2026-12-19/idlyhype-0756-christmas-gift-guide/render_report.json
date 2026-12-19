@@ -1,0 +1,102 @@
+[
+ {
+  "size": 88,
+  "lines": 3,
+  "overflow": false,
+  "top": 986,
+  "credit_line": "Image: Nike",
+  "slug": "idlyhype-0756-christmas-gift-guide",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-19/idlyhype-0756-christmas-gift-guide/01.jpg",
+  "scale": 0.7
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, Gully Labs (both checked 19 Dec)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-christmas-gift-guide",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlyhype-0756-christmas-gift-guide/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 296,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Converse India, Superkicks (both checked 19 Dec)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-christmas-gift-guide",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlyhype-0756-christmas-gift-guide/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, VegNonVeg, Nike US, Foot Locker; idly's maths at ₹92.35 per $ (18 Dec close)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-christmas-gift-guide",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlyhype-0756-christmas-gift-guide/04.jpg",
+  "scale": null
+ },
+ {
+  "stat": 276,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, VegNonVeg (both checked 19 Dec)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-christmas-gift-guide",
+  "slide": 5,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlyhype-0756-christmas-gift-guide/05.jpg",
+  "scale": null
+ }
+]
