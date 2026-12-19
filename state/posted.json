@@ -5874,5 +5874,21 @@
     "tagged": [
       "nike"
     ]
+  },
+  {
+    "story_id": null,
+    "account": "idlytech",
+    "media_id": "17932437693444596",
+    "permalink": "https://www.instagram.com/p/DhIlF8jjZE6/",
+    "posted_at": "2026-12-19T14:48:56+00:00",
+    "date": "2026-12-19",
+    "slot": "pm",
+    "images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-19/idlytech-1956-kids-app-rules/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-19/idlytech-1956-kids-app-rules/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-19/idlytech-1956-kids-app-rules/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-19/idlytech-1956-kids-app-rules/04.jpg"
+    ],
+    "score_total": 13
   }
 ]
