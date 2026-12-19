@@ -1,0 +1,34 @@
+{
+ "idly_article": null,
+ "story_id": null,
+ "tags": [],
+ "format": "christmas",
+ "special": "Christmas watchlist (nerd Christmas special 2 of 4; 1st was 18 Dec evening 'Christmas Releases')",
+ "credit": "Image: Warner Bros. Pictures, via Netflix",
+ "photo_source": {
+  "page": "https://www.netflix.com/title/70011200",
+  "image_url": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABYwRRct7huFdoXeVAZj06r_eJGF1s7LxHHJ2NlBsYHhWVyWdIh63mFx2_sD6dH0W42o-kmGAkUHljEIbz533diNez-j84tij_mJZxFzc5d8DwGM19O8ksSYPJg.jpg?r=7be",
+  "licence": "Official title artwork for The Polar Express (Warner Bros. Pictures) published by Netflix on its own title page; editorial use with credit; animated, no real people, no lettering or logo, no watermark",
+  "author": "Warner Bros. Pictures (served by Netflix)",
+  "description": "Animated key art: the Polar Express steam locomotive, headlamp lit, bell on top, stopped in falling snow at night; a boy in a blue dressing gown seen from behind looks up at it; snowy houses",
+  "size": "1920x878",
+  "faces": 0,
+  "viewed": true,
+  "sha256": "77f85495e8cafb1cd0493113436ae770045ca552db0cbfc86ae217ab877e6de9",
+  "local": "_work/2026-12-19-hourly-0756/desks/idlynerd/polar/polar-express-netflix-1920.jpg"
+ },
+ "framing": {
+  "pre_crop": "plain crop (no compositing) of the 1920x878 source to x 1014-1716, full height (702x878 = 4:5), to put the locomotive in frame and keep its bell right of the centred logo box (x 330-750)",
+  "crop_file": "_work/2026-12-19-hourly-0756/desks/idlynerd/polar/crop_1014.png",
+  "photo": "_work/2026-12-19-hourly-0756/desks/idlynerd/frame_px1014/cover_source.png",
+  "focal": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 1.54,
+  "faces": 0,
+  "note": "enlarged and sharpened (pipeline.framing ok)"
+ },
+ "tag_note": "No tag: the image owner is Warner Bros.; no verified Warner Bros. India handle confirmed today. Not tagging Netflix (not the owner)."
+}

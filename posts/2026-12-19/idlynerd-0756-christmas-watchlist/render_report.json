@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: Warner Bros. Pictures, via Netflix",
+  "slug": "idlynerd-0756-christmas-watchlist",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-19/idlynerd-0756-christmas-watchlist/01.jpg",
+  "scale": 1.0
+ },
+ {
+  "stat": 316,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Amazon, JustWatch India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-christmas-watchlist",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlynerd-0756-christmas-watchlist/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 232,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: JustWatch India, Netflix",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-christmas-watchlist",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlynerd-0756-christmas-watchlist/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 232,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: JustWatch India, Pratidin Time, India TV",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-christmas-watchlist",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlynerd-0756-christmas-watchlist/04.jpg",
+  "scale": null
+ }
+]

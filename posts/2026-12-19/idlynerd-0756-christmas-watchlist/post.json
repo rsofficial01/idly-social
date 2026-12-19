@@ -1,0 +1,59 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-0756-christmas-watchlist",
+ "date": "19 Dec 2026",
+ "story_id": null,
+ "sources": [
+  "JustWatch India",
+  "Netflix",
+  "Amazon",
+  "Pratidin Time",
+  "India TV"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Five Christmas Films to Stream in India, and the App for Each",
+   "photo": "_work/2026-12-19-hourly-0756/desks/idlynerd/frame_px1014/cover_source.png",
+   "photo_credit": "Image: Warner Bros. Pictures, via Netflix",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "2 DEC",
+   "stat_label": "The Man with the Bag, on Prime Video",
+   "bullets": [
+    "Arnold Schwarzenegger plays Santa Claus",
+    "A rogue elf steals Santa's red bag",
+    "New: streaming worldwide since 2 December 2026"
+   ],
+   "credit_line": "Sources: Amazon, JustWatch India"
+  },
+  {
+   "type": "detail",
+   "stat": "2 FILMS",
+   "stat_label": "On Netflix in India: Merry Christmas and Klaus",
+   "bullets": [
+    "Merry Christmas (2024): Sriram Raghavan's Christmas Eve thriller",
+    "Merry Christmas stars Katrina Kaif, Vijay Sethupathi",
+    "Klaus (2019): Oscar-nominated animated Santa origin story"
+   ],
+   "credit_line": "Sources: JustWatch India, Netflix"
+  },
+  {
+   "type": "detail",
+   "stat": "2 FILMS",
+   "stat_label": "On JioHotstar: Home Alone and The Polar Express",
+   "bullets": [
+    "Home Alone (1990): Kevin, 8, left behind at Christmas",
+    "Kevin takes on two burglars by himself",
+    "The Polar Express (2004): a boy's North Pole ride"
+   ],
+   "credit_line": "Sources: JustWatch India, Pratidin Time, India TV"
+  }
+ ]
+}
