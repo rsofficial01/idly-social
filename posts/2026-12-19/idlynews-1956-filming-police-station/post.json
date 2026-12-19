@@ -1,0 +1,58 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-filming-police-station",
+ "date": "19 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "LiveLaw",
+  "Bar & Bench",
+  "Free Press Journal"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Karnataka HC: No Law Bars Filming a Police Station or Cops Who Misbehave",
+   "photo": "_work/2026-12-19-hourly-1956/desks/idlynews/frame_khc/cover_source.png",
+   "photo_credit": "Photo: Kuskela / Wikimedia Commons, CC BY 3.0",
+   "focal": [
+    0.435,
+    0.44
+   ],
+   "zoom": 1.15
+  },
+  {
+   "type": "detail",
+   "stat": "8 DEC 2026",
+   "stat_label": "Case Against Bengaluru Man Who Filmed Inspector Quashed",
+   "bullets": [
+    "He went to ask why his scooter was seized",
+    "Booked under Section 353 IPC after a scuffle",
+    "Inspector couldn't cite a law for the seizure"
+   ],
+   "credit_line": "Pradeep V Roopreja v State of Karnataka · Sources: LiveLaw, Bar & Bench"
+  },
+  {
+   "type": "detail",
+   "stat": "2022",
+   "stat_label": "Bombay HC: Police Station Not a 'Prohibited Place'",
+   "bullets": [
+    "Official Secrets Act's list leaves out police stations",
+    "So recording inside one isn't an offence under it",
+    "Ravindra Upadyay v State of Maharashtra, 2022: FIR quashed"
+   ],
+   "credit_line": "Sources: Bar & Bench, SCC Online"
+  },
+  {
+   "type": "detail",
+   "stat": "2 HIGH COURTS",
+   "stat_label": "What Each Ruling Actually Covers",
+   "bullets": [
+    "Karnataka: photos, videos of a station, cops who misbehave",
+    "Bombay: recording inside a station isn't spying",
+    "Karnataka's is a single-judge order on one case"
+   ],
+   "credit_line": "Sources: LiveLaw, Bar & Bench, SCC Online"
+  }
+ ]
+}

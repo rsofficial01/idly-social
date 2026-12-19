@@ -1,0 +1,146 @@
+{
+ "account": "idlynews",
+ "headline": "Karnataka HC: No Law Bars Filming a Police Station or Cops Who Misbehave",
+ "format": "news",
+ "title": "Karnataka HC (Justice V Srishananda, single bench, order of 8 Dec 2026, Pradeep V Roopreja v State of Karnataka) quashes a Section 353 IPC case against a Bengaluru man who tried to photograph/record an inspector after his scooter was seized; says there is no restriction on photographing or video-recording a police station or officials who misbehave with the public. Context: Bombay HC (Justices Manish Pitale and Valmiki SA Menezes, 26 July 2022, Ravindra Shitalrao Upadyay v State of Maharashtra) held a police station is not a 'prohibited place' under s.2(8) of the Official Secrets Act, so recording inside one is not an offence under s.3; FIR quashed.",
+ "tags": [],
+ "tag_evidence": "No tag: the cover is a Wikimedia Commons photo by an individual photographer (Kuskela), not an institution's own image; the High Court has no image ownership here.",
+ "idly_article": false,
+ "story_id": null,
+ "baseline": "Not Tamil Nadu. checkcopy's TN baseline warning is a keyword match (court/arrest words) only; nothing in the post touches Tamil Nadu.",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:High_Court_of_Karnataka.jpg",
+  "image_url": "https://commons.wikimedia.org/w/thumb.php?f=High_Court_of_Karnataka.jpg&w=2252",
+  "original_size": [
+   2252,
+   3072
+  ],
+  "size": [
+   2252,
+   3072
+  ],
+  "licence": "CC BY 3.0 (Creative Commons Attribution 3.0 Unported)",
+  "licence_page": "https://creativecommons.org/licenses/by/3.0/",
+  "author": "Kuskela (User:Kuskela, own work)",
+  "date_taken": "2007-07-29 (Exif)",
+  "subject": "High Court of Karnataka (Attara Kacheri), Bengaluru: red facade, pediment with the state emblem, 'High Court of Karnataka' lettering in Kannada and English, Indian flag on the roof, green iron gates and the equestrian statue at the base",
+  "faces": 0,
+  "people": "none identifiable (one small seated guard at the far lower-left, back/side view, cropped out or under the headline gradient)",
+  "local": "_work/2026-12-19-hourly-1956/desks/idlynews/khc_orig.jpg",
+  "sha256": "79a61fede467f4bfdd22b79fc71fb0038c45c7779d047c61a02f65d01e8f8117",
+  "framing_photo": "_work/2026-12-19-hourly-1956/desks/idlynews/frame_khc/cover_source.png",
+  "framing_output": {
+   "ok": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.48,
+   "faces": 0
+  },
+  "focal": [
+   0.435,
+   0.44
+  ],
+  "zoom": 1.15,
+  "focal_note": "framing's 0.5/0.5 put the rooftop flag behind the idly logo; zoom 1.15 with focal x 0.435 moves the flag right of the logo and keeps the lettering clear above the headline. Crop width 0.87 x 2252 = 1959 px source for 1080 px: no enlargement.",
+  "viewed": true,
+  "credit": "Photo: Kuskela / Wikimedia Commons, CC BY 3.0",
+  "rejected": [
+   "File:Karnataka_High_Court_front_view.jpg and File:Karnataka_High_Court_-_June_2019.jpg: dl.py refused (YuNet face on the statue)",
+   "File:High_Court_of_Karntaka,_Bangalore_(01).jpg (Moheen Reeyad, CC BY-SA 4.0): landscape, lettering would sit in the headline block"
+  ]
+ },
+ "sources": [
+  {
+   "name": "LiveLaw",
+   "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-restriction-recording-police-station-cops-misbehave-with-public-563208",
+   "confirms": "18 Dec 2026; Justice V Srishananda; 'no restriction to take the photograph or the video graph of the police station' (officials misbehaving with the public); Section 353 IPC; scooter seized by inspector, 'parked not in violation of any law'; inspector didn't point to a provision; 'abuse of process of law'; proceedings quashed; Bengaluru resident"
+  },
+  {
+   "name": "Bar & Bench",
+   "url": "https://www.barandbench.com/news/litigation/no-ban-on-taking-photos-videos-of-police-station-or-misbehaving-cops-karnataka-high-court",
+   "confirms": "19 Dec 2026; Pradeep V Roopreja v State of Karnataka; December 8 order; Justice V Srishananda; Section 353 IPC; scooter unlocked but not unlawfully parked; inspector couldn't identify a provision for the seizure; 'there is no restriction to take the photograph or the video graph'; quashed as abuse of process"
+  },
+  {
+   "name": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/india/no-bar-on-filming-misbehaving-cops-at-police-stations-karnataka-high-court",
+   "confirms": "19 Dec 2026; Pradeep V Roopreja, Bengaluru resident; order 8 December; Justice V Srishananda; Section 353 IPC; scuffle after he tried to photograph/record the inspector; scooter not parked in violation of law, only unlocked; quashed"
+  },
+  {
+   "name": "LawChakra",
+   "url": "https://lawchakra.in/high-court/karnataka-high-court/karnataka-hc-police-video/",
+   "confirms": "case against man who filmed inspector quashed (search listing)"
+  },
+  {
+   "name": "Bar & Bench (2022)",
+   "url": "https://www.barandbench.com/news/litigation/videotaping-inside-police-station-not-spying-under-section-3-official-secrets-act-bombay-high-court",
+   "confirms": "2 Nov 2022; Ravindra Shitalrao Upadyay v State of Maharashtra; Justices Manish Pitale and Valmiki SA Menezes; videotaping inside a police station not 'spying' under s.3 OSA; s.2(8) 'prohibited place' doesn't include police stations; Nagpur Bench (photo caption)"
+  },
+  {
+   "name": "SCC Online",
+   "url": "https://scconline.com/blog/post/2022/11/04/police-station-not-a-prohibited-place-under-official-secrets-act-hence-video-recording-inside-police-station-not-an-offence-under-act-bombay-high-court-quashes-fir",
+   "confirms": "judgment 26 July 2022; Ravindra Shitalrao Upadyay v State of Maharashtra, 2022 SCC OnLine Bom 2015; Pitale and Menezes JJ (Division Bench); s.2(8) exhaustive, doesn't include police station; recording not an offence under s.3; FIR quashed"
+  },
+  {
+   "name": "Lokmat English (2022)",
+   "url": "https://english.lokmat.com/maharashtra/bombay-hc-says-police-station-not-a-prohibited-place-under-osa-video-recording-on-premises-not-an/",
+   "confirms": "Bombay HC: police station not a prohibited place under OSA; video recording on premises not an offence (July ruling)"
+  }
+ ],
+ "facts": [
+  {
+   "fact": "Karnataka HC: no restriction on photographing/video-recording a police station or police who misbehave with the public",
+   "sources": [
+    "LiveLaw",
+    "Bar & Bench",
+    "Free Press Journal"
+   ]
+  },
+  {
+   "fact": "Justice V Srishananda, single bench, order of 8 Dec 2026",
+   "sources": [
+    "Bar & Bench",
+    "Free Press Journal",
+    "LiveLaw (judge)"
+   ]
+  },
+  {
+   "fact": "Case name Pradeep V Roopreja v State of Karnataka",
+   "sources": [
+    "Bar & Bench",
+    "Free Press Journal"
+   ]
+  },
+  {
+   "fact": "Section 353 IPC case after a scuffle; he went to ask why his scooter was seized; quashed as abuse of process",
+   "sources": [
+    "LiveLaw",
+    "Bar & Bench",
+    "Free Press Journal"
+   ]
+  },
+  {
+   "fact": "Inspector couldn't cite a provision for the seizure; scooter unlocked, not parked in violation of law",
+   "sources": [
+    "LiveLaw",
+    "Bar & Bench",
+    "Free Press Journal"
+   ]
+  },
+  {
+   "fact": "Bombay HC 2022 (July), Pitale & Menezes JJ, Ravindra Upadyay: police station not a 'prohibited place' under OSA; recording inside not an offence under s.3; FIR quashed",
+   "sources": [
+    "Bar & Bench 2022",
+    "SCC Online",
+    "Lokmat English"
+   ]
+  }
+ ],
+ "gates": {
+  "G1": "200815-idlynews-G1: BUILD (A); B UN SG deadlock KILL; C Sonia Gandhi FIR KILL (no actual-subject image)",
+  "G23": "201815-idlynews-G23: FIX (drop 'July' from slide 3; swap #RightToRecord) -> both applied",
+  "G4": "201930-idlynews-G4: PASS 13/14"
+ }
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "size": 78,
+  "lines": 3,
+  "overflow": false,
+  "top": 1016,
+  "credit_line": "Photo: Kuskela / Wikimedia Commons, CC BY 3.0",
+  "slug": "idlynews-1956-filming-police-station",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-19/idlynews-1956-filming-police-station/01.jpg",
+  "scale": 0.551
+ },
+ {
+  "stat": 164,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Pradeep V Roopreja v State of Karnataka · Sources: LiveLaw, Bar & Bench",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-filming-police-station",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlynews-1956-filming-police-station/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Bar & Bench, SCC Online",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-filming-police-station",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlynews-1956-filming-police-station/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 112,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: LiveLaw, Bar & Bench, SCC Online",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-filming-police-station",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlynews-1956-filming-police-station/04.jpg",
+  "scale": null
+ }
+]
