@@ -1,0 +1,89 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "19 Dec 2026",
+ "story_id": null,
+ "format": "special",
+ "sources": [
+  "LiveLaw",
+  "Bar & Bench",
+  "Scroll",
+  "India Today",
+  "PTI",
+  "Times of India",
+  "NDTV",
+  "Reuters",
+  "Business Today",
+  "Outlook Business",
+  "AP",
+  "Al Jazeera",
+  "The Guardian"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Supreme Court Asks Bengal to Revisit Alleged Ration Denial to Deleted Voters",
+   "photo": "_work/2026-12-19-hourly-0756/desks/idlynews/frame_2/cover_source.png",
+   "photo_credit": "Photo: Sujay25 / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "34 YEARS",
+   "stat_label": "Bengal Voter Appeals Backlog, per Counsel Menaka Guruswamy",
+   "bullets": [
+    "Petitioners allege deleted voters cut from six schemes",
+    "SC: Bihar ruling says deletion affects only the vote",
+    "Next hearing on 4 January 2027"
+   ],
+   "credit_line": "Sources: LiveLaw, Bar & Bench, Scroll, India Today (PTI)"
+  },
+  {
+   "type": "detail",
+   "stat": "$600 BN",
+   "stat_label": "Trump's India Purchase Claim; India Says $500 Billion",
+   "bullets": [
+    "Trump also says India will charge no tariffs",
+    "India says it intends $500 billion over five years",
+    "idly: $100 bn a year; 2025-26 US imports: $53 bn"
+   ],
+   "credit_line": "idly's maths. Sources: India Today, Times of India, Reuters, Outlook Business"
+  },
+  {
+   "type": "detail",
+   "stat": "18 DEC",
+   "stat_label": "Mehul Choksi Declared Fugitive Economic Offender in Mumbai",
+   "bullets": [
+    "Case concerns the alleged PNB loan fraud",
+    "ED can now seek to confiscate Choksi's properties",
+    "Choksi's lawyers to challenge it in Bombay High Court"
+   ],
+   "credit_line": "Sources: LiveLaw, Bar & Bench"
+  },
+  {
+   "type": "detail",
+   "stat": "9 MEMBERS",
+   "stat_label": "Supreme Court Panel to Examine Vantara's Animal Acquisitions",
+   "bullets": [
+    "Led by retired SC judge Jasti Chelameswar",
+    "Covers care and alleged commercial use since Sept 2025",
+    "Vantara's counsel: new allegations lack specifics"
+   ],
+   "credit_line": "Sources: LiveLaw, Bar & Bench"
+  },
+  {
+   "type": "detail",
+   "stat": "28,500",
+   "stat_label": "US Troops Trump Says Could Leave South Korea",
+   "bullets": [
+    "Trump to Lee Jae Myung: cut the trade deficit",
+    "Otherwise US troops will leave, Trump said"
+   ],
+   "credit_line": "Sources: Times of India (AP), Al Jazeera, The Guardian, AP"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "account": "idlynews",
+ "headline": "Supreme Court Asks Bengal to Rethink Denying Rations to Voters Cut From Rolls",
+ "format": "special",
+ "title": "Morning Brief, Sat 19 Dec 2026. Lead: Supreme Court (18 Dec, CJI Surya Kant, Bagchi J, Mohana J; Mostari Banu v ECI) asks the SG to advise West Bengal to revisit its policy of denying welfare/ration to voters deleted in the SIR; 34-year appeals backlog at current pace (Guruswamy); next hearing 4 Jan 2027. Items: Trump's $600 bn / no-tariff India claim vs India's $500 bn over 5 years; Mehul Choksi declared FEO (Mumbai special court, 18 Dec); SC 9-member Vantara commission (18 Dec); Trump threatens US troop pullout from South Korea.",
+ "idly_article": null,
+ "story_id": null,
+ "tags": [],
+ "tag_evidence": "No tag: the cover is a Wikimedia Commons photo by an individual photographer (Sujay25), not an institution's own image.",
+ "baseline": "Not Tamil Nadu. checkcopy's TN baseline warning is a keyword match (court/assembly words) only; no item touches Tamil Nadu. baseline due run 19 Dec 08:0x IST: nothing due within a week (see handoff).",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:West_Bengal_State_Legislative_Assembly_House,_Kolkata.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/West_Bengal_State_Legislative_Assembly_House,_Kolkata.jpg/1920px-West_Bengal_State_Legislative_Assembly_House,_Kolkata.jpg",
+  "original_size": [
+   3697,
+   2475
+  ],
+  "size": [
+   1920,
+   1285
+  ],
+  "licence": "CC BY-SA 4.0",
+  "licence_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "author": "Sujay25 (own work)",
+  "date_taken": "2013-03-10",
+  "description": "West Bengal State Legislative Assembly House (Bidhan Sabha Bhavan), Kolkata: white colonnaded facade and copper dome against a clear sky, flower garden with the building's name in Bengali topiary in front; no people",
+  "faces": 0,
+  "local": "_work/2026-12-19-hourly-0756/desks/idlynews/wb_assembly2.jpg",
+  "sha256": "43dce763bdf146f9c708f4297235d1cfddb7939f0da5f7ba2360966096f7e11f",
+  "viewed": true,
+  "replaced": "Earlier preview used File:Bidhan_Sabha_Kolkata.jpg (Spanganguli, CC BY-SA 4.0); swapped at the reviewer's G2G3 request for headroom above the dome (logo was on the finial)."
+ },
+ "framing": {
+  "photo": "_work/2026-12-19-hourly-0756/desks/idlynews/frame_2/cover_source.png",
+  "focal": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 1.05,
+  "faces": 0,
+  "full_bleed": true
+ },
+ "credit": "Photo: Sujay25 / Wikimedia Commons, CC BY-SA 4.0"
+}
