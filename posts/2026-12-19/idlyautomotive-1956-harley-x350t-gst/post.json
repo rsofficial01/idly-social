@@ -1,0 +1,68 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-harley-x350t-gst",
+ "date": "19 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "Autocar India",
+  "Autocar Professional",
+  "Royal Enfield",
+  "BikeDekho",
+  "BikeWale",
+  "Upstox"
+ ],
+ "allow_lower": [
+  "X350T",
+  "X440",
+  "CB350",
+  "cc",
+  "s"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Harley's 350cc X350T Lands by Mid-January in the Classic 350's 18% GST Slab, Not 40%",
+   "photo": "_work/2026-12-19-hourly-1956/desks/idlyautomotive/frame_3/cover_source.png",
+   "photo_credit": "Photo: 802xr / Wikimedia Commons, CC BY 4.0",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "16%",
+   "stat_label": "Lower Sticker at 18% GST Than at 40%",
+   "bullets": [
+    "Since 22 Sep 2025: 18% to 350cc, 40% above",
+    "₹1 lakh pre-tax: ₹1.18 lakh vs ₹1.40 lakh",
+    "1.18 ÷ 1.40 = 0.84, about 16% less"
+   ],
+   "credit_line": "idly's maths on the GST slabs. Sources: Autocar India, Autocar Professional, Upstox"
+  },
+  {
+   "type": "detail",
+   "stat": "₹46,000",
+   "stat_label": "Roughly What an X440 Costs Over a Classic 350",
+   "bullets": [
+    "Royal Enfield Classic 350: from ₹1.89 lakh",
+    "Honda CB350: from ₹1.95 lakh",
+    "Harley-Davidson X440: from ₹2.35 lakh"
+   ],
+   "credit_line": "Ex-showroom starting prices, checked 19 Dec; gap: idly's maths. Sources: Royal Enfield, BikeDekho, BikeWale"
+  },
+  {
+   "type": "detail",
+   "stat": "12 JAN",
+   "stat_label": "X350T Media First Ride; Launch by Mid-January",
+   "bullets": [
+    "Price not announced; expected below X440's ₹2.35 lakh",
+    "New 350cc air-oil-cooled engine: 18% slab",
+    "Classic 350 and CB350 sit in the 18% slab too"
+   ],
+   "credit_line": "Sources: Autocar India, Autocar Professional, BikeDekho, Upstox"
+  }
+ ]
+}

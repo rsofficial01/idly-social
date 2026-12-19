@@ -1,0 +1,155 @@
+{
+ "idly_article": null,
+ "idly_article_note": "No idly.news article on the X350T (API checked 20:00 IST, 19 Dec): caption has a Sources line; checkcopy run without --idly-article",
+ "tags": [],
+ "tag_evidence": "None. The cover is a Wikimedia Commons photo by user 802xr (CC BY 4.0), not a brand image, so there is no image-owner account to tag.",
+ "facts": [
+  {
+   "fact": "X350T due in India in the first half of January 2027; media first rides 12 January",
+   "sources": [
+    "https://www.autocarindia.com/bike-news/harley-davidson-x350-t-to-be-launched-in-the-first-half-of-january-2027-441622",
+    "https://www.autocarpro.in/news/harley-davidson-x350-t-to-launch-in-january-2027-136683",
+    "https://www.rushlane.com/harley-x350t-launch-13th-jan-2027-new-350cc-engine-12563604.html (body: 12 Jan; headline 13 Jan: so no launch date printed)"
+   ]
+  },
+  {
+   "fact": "New 350cc air-oil-cooled engine; places it in the 18% GST bracket",
+   "sources": [
+    "https://www.autocarindia.com/bike-news/harley-davidson-x350-t-to-be-launched-in-the-first-half-of-january-2027-441622",
+    "https://www.autocarpro.in/news/harley-davidson-x350-t-to-launch-in-january-2027-136683",
+    "https://www.rushlane.com/harley-x350t-launch-13th-jan-2027-new-350cc-engine-12563604.html"
+   ]
+  },
+  {
+   "fact": "Sibling of the X440 T; revealed by Hero MotoCorp at EICMA (Milan), November 2026",
+   "sources": [
+    "https://www.autocarpro.in/news/hero-motocorp-unveils-flagship-xpulse-450-and-harley-davidson-x350t-at-eicma-2026-135697",
+    "https://www.evoindia.com/news/bike-news/eicma-2026-hero-motocorp-unveils-xpulse-450-harley-davidson-x350t-alongside-vida-vx2-urban-scooter-and-vida-dirte-k3-dirt-bike-for-younger-riders-587877",
+    "https://www.autocarindia.com/bike-news/harley-davidson-x350-t-to-be-launched-in-the-first-half-of-january-2027-441622 (unveiled at EICMA 2026; nearly identical to the X440 T)"
+   ]
+  },
+  {
+   "fact": "GST: bikes up to 350cc 18%, above 350cc 40%, from 22 September 2025",
+   "sources": [
+    "https://upstox.com/news/business-news/tax/gst-impact-on-motorcycle-honda-shine-splendor-classic-350-in-18-gst-slab-himalayan-450-ktm-390-to-cost-more/article-180692/",
+    "https://www.autocarindia.com/auto-features/prices-of-motorcycles-above-350cc-calculated-with-revised-gst-rates-437033",
+    "https://www.autocarpro.in/news/gst-on-350cc-plus-motorcycles-hiked-to-40-from-28-128425 (40%, from 22 Sep)"
+   ]
+  },
+  {
+   "fact": "X440 and X440 T are 440cc, so 40% slab",
+   "sources": [
+    "https://www.autocarpro.in/news/harley-davidson-x350-t-to-launch-in-january-2027-136683 (X350T's smaller engine 18%, larger bikes above 350cc pay more)",
+    "https://www.autocarindia.com/auto-features/prices-of-motorcycles-above-350cc-calculated-with-revised-gst-rates-437033 (above 350cc 40%)"
+   ]
+  },
+  {
+   "fact": "X350T price not announced; expected to sit below the X440",
+   "sources": [
+    "https://www.autocarindia.com/bike-news/harley-davidson-x350-t-to-be-launched-in-the-first-half-of-january-2027-441622",
+    "https://www.autocarpro.in/news/harley-davidson-x350-t-to-launch-in-january-2027-136683",
+    "https://www.bikedekho.com/news/breaking-upcoming-harley-davidson-x350t-showcased-at-ibw-2026-20768 (price, launch not announced)"
+   ]
+  },
+  {
+   "fact": "X440 from Rs 2.35 lakh ex-showroom (checked 19 Dec)",
+   "sources": [
+    "https://www.autocarindia.com/bike-news/harley-davidson-x350-t-to-be-launched-in-the-first-half-of-january-2027-441622 (Rs 2.35 lakh)",
+    "https://www.bikewale.com/harleydavidson-bikes/x440/ (Vivid Rs 2,35,000)",
+    "https://www.autocarpro.in/news/harley-davidson-x350-t-to-launch-in-january-2027-136683 (currently Rs 2.35 lakh)"
+   ]
+  },
+  {
+   "fact": "Classic 350 and CB350 are in the 18% slab",
+   "sources": [
+    "https://upstox.com/news/business-news/tax/gst-impact-on-motorcycle-honda-shine-splendor-classic-350-in-18-gst-slab-himalayan-450-ktm-390-to-cost-more/article-180692/ (Classic 350, H'ness CB350 and CB350 RS stay at 18%)",
+    "https://www.autocarindia.com/auto-features/prices-of-motorcycles-above-350cc-calculated-with-revised-gst-rates-437033 (under 350cc 18%; Classic 349cc, CB350 348cc)"
+   ]
+  },
+  {
+   "fact": "Royal Enfield Classic 350 from Rs 1,88,934 ex-showroom Chennai (Redditch Red), checked 19 Dec",
+   "sources": [
+    "https://www.royalenfield.com/in/en/motorcycles/classic-350/ (maker's page, 19 Dec: Redditch Red Rs 1,88,934*, 'Ex-showroom Chennai')",
+    "https://www.autocarpro.in/news/royal-enfield-classic-350-price-hiked-by-up-to-rs-2000-135079 (6 Oct 2026: 'now starting at Rs 1.89 lakh (ex-showroom, Chennai)')"
+   ]
+  },
+  {
+   "fact": "Honda CB350 from Rs 1,95,200 ex-showroom (STD), checked 19 Dec",
+   "sources": [
+    "https://www.bikedekho.com/honda/cb350 (19 Dec: CB350 STD Rs 1,95,200; 25 Nov update cites Rs 1,95,200)",
+    "https://www.autocarpro.in/news/honda-announces-pricing-for-qc3-e-scooter-cb500-and-updated-cb350-range-134847 (22 Sep 2026: refreshed CB350 range 'starting from Rs 1,95,200, ex-showroom')",
+    "https://ackodrive.com/news/2026-honda-cb-350-range-launched-prices-start-at-1-95-lakh/",
+    "note: BikeWale's average shows Rs 1,95,619; Honda's own page loads prices by script and could not be read"
+   ]
+  },
+  {
+   "fact": "Rivals include Royal Enfield Classic 350 and Honda CB350",
+   "sources": [
+    "https://www.autocarindia.com/bike-news/harley-davidson-x350-t-to-be-launched-in-the-first-half-of-january-2027-441622",
+    "https://www.bikedekho.com/news/breaking-upcoming-harley-davidson-x350t-showcased-at-ibw-2026-20768",
+    "https://www.rushlane.com/harley-x350t-launch-13th-jan-2027-new-350cc-engine-12563604.html (Classic 350)"
+   ]
+  },
+  {
+   "fact": "16% lower sticker at same pre-tax price",
+   "sources": [
+    "idly's maths: 1.18 / 1.40 = 0.843, i.e. 15.7% lower, 'about 16%'"
+   ]
+  },
+  {
+   "fact": "X440 about Rs 46,000 above a Classic 350",
+   "sources": [
+    "idly's maths: Rs 2,35,000 (X440 Vivid, BikeWale; Rs 2.35 lakh Autocar India) - Rs 1,88,934 (Classic 350, Royal Enfield) = Rs 46,066; city bases differ (Chennai vs listed), hence 'roughly/about'"
+   ]
+  }
+ ],
+ "left_out": [
+  "launch date (12 vs 13 Jan conflict; Autocar says 'first half of January')",
+  "22 hp / 30 Nm (expected only)",
+  "all outlet price guesses (Rs 1.99/2/2.20 lakh)",
+  "X440 T price (2.86 vs 2.84 conflict)",
+  "X440 re-taxed at 18% (reviewer G1: drop)"
+ ],
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_X350T.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Harley-Davidson_X350T.jpg/1280px-Harley-Davidson_X350T.jpg",
+  "original": "1416x967 (original download refused with Wikimedia HTTP 429, which asks for standard thumbnail sizes; 1280px thumbnail used)",
+  "licence": "CC BY 4.0",
+  "author": "802xr",
+  "date": "4 November 2026 (category EICMA 2026), own work",
+  "description": "Side view of the Harley-Davidson X350T on display at EICMA 2026; tank panel reads 'Harley-Davidson X 350T'. Visitors behind it are cut at the shoulders (no faces).",
+  "viewed": true,
+  "faces": 0,
+  "size": [
+   1280,
+   874
+  ],
+  "sha256": "f1c53b9ddd20fbde70138bef9172fc3ae2bec876c3fe54e6c57b93ab54a74090"
+ },
+ "framing": {
+  "precrop": {
+   "file": "_work/2026-12-19-hourly-1956/desks/idlyautomotive/x350t-crop3.jpg",
+   "box": [
+    560,
+    0,
+    1259,
+    874
+   ],
+   "why": "plain 4:5 crop shifted right (G23 FIX): tank badge, headlamp, fork and front wheel centred; the visitors' torsos shrink to the upper-left corner; nothing added",
+   "sha256": "a60f9cf831d3e1f205846baff2ffe86170db3e386c5ac4ca1029115976eaf223"
+  },
+  "tool": "python3 -m pipeline.framing x350t-crop3.jpg frame_3 -> ok, focal [0.5,0.5], zoom 1.0, upscale 1.55, faces 0, enlarged and sharpened",
+  "used": {
+   "photo": "_work/2026-12-19-hourly-1956/desks/idlyautomotive/frame_3/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "sha256": "af2fc105a5576f3c47f2dcb59c37babf57e693141bddea84ad3442d56145c918"
+  },
+  "earlier": "frame_2 (crop x 440-1139) shown at G23; reviewer asked for less torso; Commons original 1416x967 still refused with HTTP 429 at 20:25 IST (Wikimedia asks for standard thumbnail sizes), so the 1280px thumbnail stays"
+ },
+ "credit": "Photo: 802xr / Wikimedia Commons, CC BY 4.0",
+ "format": "news"
+}
