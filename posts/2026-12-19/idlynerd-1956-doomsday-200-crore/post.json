@@ -1,0 +1,57 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-1956-doomsday-200-crore",
+ "date": "19 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "Sacnilk",
+  "Koimoi",
+  "Bollywood Hungama"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Avengers: Doomsday Passes ₹200 Crore in India in Just Three Days",
+   "photo": "_work/2026-12-19-hourly-1956/desks/idlynerd/frame_g7mask/cover_source.png",
+   "photo_credit": "Image: Marvel Studios",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "3 DAYS",
+   "stat_label": "Doomsday's Time to ₹200 Crore Net in India",
+   "bullets": [
+    "Thursday and Friday: about ₹195 crore net",
+    "Saturday's shows took it past ₹200 crore",
+    "Saturday figures are still live trade estimates"
+   ],
+   "credit_line": "Sources: Sacnilk, Koimoi, Bollywood Hungama"
+  },
+  {
+   "type": "detail",
+   "stat": "₹373 CR",
+   "stat_label": "Avengers: Endgame's Whole 2019 India Run, Net",
+   "bullets": [
+    "Doomsday has passed half of it in three days",
+    "₹200 crore is 54% of ₹373 crore, idly's maths",
+    "Endgame's original run only, not its 2026 re-release"
+   ],
+   "credit_line": "Sources: Koimoi, Bollywood Hungama, Sacnilk"
+  },
+  {
+   "type": "detail",
+   "stat": "₹421",
+   "stat_label": "Average Doomsday Ticket in India, Saturday Pre-Sales",
+   "bullets": [
+    "14.85 lakh Saturday tickets pre-sold, excluding block seats",
+    "Showing in English, Hindi, Tamil and Telugu"
+   ],
+   "credit_line": "Sources: Sacnilk, Koimoi, Esquire India"
+  }
+ ]
+}

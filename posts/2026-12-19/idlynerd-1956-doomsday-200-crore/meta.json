@@ -1,0 +1,85 @@
+{
+ "account": "idlynerd",
+ "headline": "Avengers: Doomsday Passes ₹200 Crore in India in Just Three Days",
+ "format": "news carousel (cover + 3 detail slides)",
+ "story_id": null,
+ "idly_article": false,
+ "follow_up_of": [
+  "posts/2026-12-16/idlynerd-1956-doomsday-50-lakh-tickets",
+  "posts/2026-12-17/idlynerd-1956-doomsday-100-crore-day-one"
+ ],
+ "follow_up_reason": "new round milestone (₹200 crore net in India, crossed during Saturday 19 Dec shows, 2 sources) and a new cover still never used by idly (Disney gallery still 7, Doom's mask in profile)",
+ "tags": [
+  "marvel"
+ ],
+ "tag_evidence": "Marvel's own film page https://www.marvel.com/movies/avengers-doomsday links to https://www.instagram.com/marvel (6 links in the page HTML, fetched with curl 19 Dec 2026 ~20:15 IST); same link recorded by the 17 Dec desk. Marvel Studios owns the still. @marvelstudios is not linked from marvel.com, so not tagged.",
+ "photo_source": {
+  "page": "https://movies.disney.com/avengers-doomsday",
+  "image_url": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengers_doomsday_7_02a1ebff.jpeg",
+  "licence": "official studio publicity still (gallery on Disney's own Avengers: Doomsday film page), editorial use with credit 'Image: Marvel Studios'",
+  "author": "Marvel Studios",
+  "size": "1300x730 source; plain crop x 716-1300 at full height (584x730, 4:5, no compositing) to centre the mask, then pipeline.framing: focal [0.5, 0.5], zoom 1.0, upscale 1.85x, enlarged and sharpened, faces 0",
+  "subject": "Doctor Doom's metal mask in profile under a dark green hood, blurred blue background; no face, no skin, no lettering, no watermark",
+  "faces": 0,
+  "sha256_16": "774465eaa5cf34e5",
+  "local": "_work/2026-12-19-hourly-1956/desks/idlynerd/cand/g7_02a1ebff.jpg",
+  "crop": "_work/2026-12-19-hourly-1956/desks/idlynerd/cand/g7_crop_716_1300.png",
+  "framing_photo": "_work/2026-12-19-hourly-1956/desks/idlynerd/frame_g7mask/cover_source.png",
+  "never_used_before": "idly's earlier Doomsday covers: 20 Nov smokey-walk teaser poster (cdn.marvel.com), 17 Nov and 17 Dec marvel.com masthead lob_mas_mob_03 (Doom from behind), 16 Dec Disney gallery dr_doom_6cc246af (front-on). Still 7 (02a1ebff) is new.",
+  "viewed": true
+ },
+ "sources": [
+  "Sacnilk",
+  "Koimoi",
+  "Bollywood Hungama",
+  "Esquire India"
+ ],
+ "facts": [
+  {
+   "fact": "Avengers: Doomsday passed ₹200 crore net in India on Day 3 (Saturday 19 Dec), its third day (India release Thu 17 Dec)",
+   "sources": [
+    "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_3 (updated 7:03 PM IST 19 Dec: 'has officially crossed the ₹200 Crore net mark'; 3-day ₹257.54 cr net live)",
+    "https://www.bollywoodhungama.com/news/box-office-special-features/avengers-doomsday-box-office-day-3-rs-250-crores-within-striking-distance-marvel-biggie-crosses-rs-228-crores-by-saturday-afternoon/ (12:57 PM IST: ₹228.45 crore by 12:38 PM Saturday; net/gross not stated)",
+    "https://www.koimoi.com/box-office/avengers-india-box-office-day-3-advance-sales-morning-occupancy-prediction-hits-another-50-crore-day-with-pre-sales-entering-top-5-saturdays-already/ (1:37 PM IST: 2-day ₹195 crore net + Saturday pre-sales ₹53.3 crore net)"
+   ]
+  },
+  {
+   "fact": "Thursday and Friday together: about ₹195 crore net",
+   "sources": [
+    "Sacnilk Day 3 page: D1 ₹126.50 cr + D2 ₹69.15 cr = ₹195.65 cr net",
+    "Koimoi Day 3 article: 'two-day total 195 crore India net'"
+   ]
+  },
+  {
+   "fact": "Bollywood Hungama's count: ₹228.45 crore by Saturday afternoon (12:38 PM)",
+   "sources": [
+    "Bollywood Hungama URL above",
+    "https://www.flickonclick.com/avengers-doomsday-box-office-collection-day-3/ (cites BH's ₹35.23 cr by 12:38 PM Saturday)"
+   ]
+  },
+  {
+   "fact": "Avengers: Endgame's original 2019 India run: ₹373.22 crore net",
+   "sources": [
+    "https://www.koimoi.com/box-office/avengers-endgame-encore-india-box-office-closing-collection-ends-its-glorious-run-pushes-the-total-past-400-crore-net/ ('During its original run in India, Avengers: Endgame scored 373.22 crore net'; Encore re-release 37.54 crore net extra)",
+    "https://www.bollywoodhungama.com/movie/avengers-endgame-english/box-office/ (Total Collection 373.22 cr; 2026 re-release listed separately)",
+    "https://www.sacnilk.com/quicknews/Avengers_Doomsday_Box_Office_Records (Endgame India net ₹373.05 Cr)"
+   ]
+  },
+  {
+   "fact": "Showing in English, Hindi, Tamil and Telugu",
+   "sources": [
+    "Sacnilk Day 3 page language table (English, Hindi, Tamil, Telugu)",
+    "https://www.esquireindia.co.in/entertainment/at-the-movies/avengers-doomsday-advance-booking-release-date-ticket-prices-and-where-to-book-robert-downey-jr-and-chris-evans-starrer (16 Dec)"
+   ]
+  },
+  {
+   "fact": "Saturday 19 Dec pre-sales: average ticket price ₹421; 14.85 lakh tickets excluding block seats (16.42 lakh incl.), data as of 6:01 AM IST",
+   "sources": [
+    "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Third_Day_Advance_Booking_Report (updated 6:20 AM IST: 16.42 Lac [14.85 Lac] tickets, ₹69.09 Cr [₹62.88 Cr] gross, ATP ₹421)",
+    "Koimoi Day 3 article (1:37 PM IST): 14.85 lakh tickets, average ticket price Rs 421, 53.3 crore net / 62.88 crore gross pre-sales"
+   ]
+  }
+ ],
+ "idly_maths": "₹200 crore / ₹373.22 crore = 53.6% (rounded 54%): 'over half' holds on every source's total (Sacnilk ₹257.54 cr = 69%; BH ₹228.45 cr = 61%). ₹126.50 + ₹69.15 = ₹195.65 cr (Sacnilk) vs Koimoi ₹195 cr: 'about ₹195 crore net'.",
+ "notes": "Saturday totals are live trade estimates (labelled on slide 2 and in the caption). ₹257.54 cr (Sacnilk only) and the language shares are kept off the slides. No Endgame 'days to ₹200 crore' claim: Koimoi says day 5, a 2019 BH headline says day 6."
+}
