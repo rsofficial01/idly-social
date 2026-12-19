@@ -1,0 +1,15 @@
+PhonePe handled 11.1 billion of India's 24.72 billion UPI payments in November, or 44.9%, NPCI's app-wise data shows. Google Pay handled 7.76 billion, or 31.4%. Together the two apps carried 76.3% of all UPI payments.
+
+NPCI's rule says no third-party UPI app may handle more than 30% of UPI volume, measured over a rolling three months. NPCI introduced the cap in November 2020 and has pushed the compliance deadline back twice, in 2022 and in December 2024. It now falls on 31 December 2026.
+
+Business Standard and Moneycontrol have reported that NPCI is likely to extend it a third time, for less than two years. NPCI has not announced a decision, and none had appeared by the morning of 19 December. If the cap is enforced, an app above 30% would have to restrict new sign-ups; existing users could keep paying through it.
+
+idly's read: at November's volume, 30% of UPI is 7.42 billion payments a month. PhonePe is 3.68 billion above that, about 12 crore payments a day. Google Pay is 0.34 billion above, about 1.1 crore a day. Paytm (7.8%) and Navi (5.5%) are well under the line.
+
+Which UPI app did you pay with this week?
+
+Sources: NPCI, Entrackr, Inc42, MediaNama, Elets BFSI, Free Press Journal, Business Today
+
+#UPI #PhonePe #GooglePay #NPCI #idlytech
+
+Photo: Adhitya Sibikumar / Unsplash

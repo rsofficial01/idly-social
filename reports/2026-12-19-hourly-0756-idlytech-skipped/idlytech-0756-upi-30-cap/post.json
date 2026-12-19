@@ -1,0 +1,60 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-upi-30-cap",
+ "date": "19 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "NPCI",
+  "Entrackr",
+  "Inc42",
+  "MediaNama",
+  "Elets BFSI"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "PhonePe Handles 45% of UPI. NPCI's 30% Cap Is Due 31 December",
+   "photo": "_work/2026-12-19-hourly-0756/desks/idlytech/frame_1/cover_source.png",
+   "photo_credit": "Photo: Adhitya Sibikumar / Unsplash",
+   "focal": [
+    0.533,
+    1.0
+   ],
+   "zoom": 1.35
+  },
+  {
+   "type": "detail",
+   "stat": "44.9%",
+   "stat_label": "PhonePe's Share of All UPI Payments in November",
+   "bullets": [
+    "PhonePe: 11.1 bn of 24.72 bn UPI payments",
+    "Google Pay: 7.76 bn, or 31.4%",
+    "Paytm 7.8%, Navi 5.5%: both under 30%"
+   ],
+   "credit_line": "Sources: NPCI data via Entrackr, Inc42; idly's sums"
+  },
+  {
+   "type": "detail",
+   "stat": "12 crore",
+   "stat_label": "PhonePe's Payments a Day Above the 30% Cap",
+   "bullets": [
+    "At November's volume, 30% is 7.42 bn a month",
+    "PhonePe is 3.68 bn over; Google Pay 0.34 bn",
+    "NPCI measures the cap over rolling three months"
+   ],
+   "credit_line": "idly's arithmetic on NPCI data via Entrackr, Inc42"
+  },
+  {
+   "type": "detail",
+   "stat": "31 DEC",
+   "stat_label": "NPCI's Deadline for the 30% UPI Cap",
+   "bullets": [
+    "Set Nov 2020; deadline moved in 2022 and 2024",
+    "Reports: NPCI likely to extend; nothing announced yet",
+    "If enforced: new sign-ups restricted, current users keep paying"
+   ],
+   "credit_line": "Sources: MediaNama, Elets BFSI, Inc42, Business Today"
+  }
+ ]
+}

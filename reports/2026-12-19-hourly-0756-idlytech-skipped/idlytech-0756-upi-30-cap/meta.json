@@ -1,0 +1,33 @@
+{
+ "idly_article": null,
+ "tags": [],
+ "photo_source": {
+  "page": "https://unsplash.com/photos/pepsi-cooler-with-drinks-and-payment-qr-code-XQciUNJmJLk",
+  "image_url": "https://images.unsplash.com/photo-1763054757077-c5df0bdca27a?w=3000&q=90&fm=jpg",
+  "licence": "Unsplash License",
+  "author": "Adhitya Sibikumar (https://unsplash.com/@adhitya_2505)",
+  "description": "PhonePe QR standee and PhonePe QR sticker (BHIM UPI, UPI & Wallet, Google Pay, Paytm logos) on a shop counter in India, beside a drinks cooler; Unsplash, published 13 Nov 2025",
+  "viewed": true,
+  "downloaded_with": "dl.py (faces 0, 3000x2000)",
+  "sha256": "a252b52f15f5d943345aadfcc3c294a2d9b4365bb96d411e33aafb1d3481a4fe"
+ },
+ "framing": {
+  "tool": "pipeline.framing",
+  "photo": "_work/2026-12-19-hourly-0756/desks/idlytech/frame_1/cover_source.png",
+  "planned_focal": [
+   0.5,
+   0.431
+  ],
+  "planned_zoom": 1.16,
+  "used_focal": [
+   0.533,
+   1.0
+  ],
+  "zoom": 1.35,
+  "scale": 0.91,
+  "faces": 0,
+  "note": "zoomed in and moved down so the PhonePe standee sits whole between the logo zone and the headline block (y 360-735 of 1350); the cooler's Pepsi sign is cropped out"
+ },
+ "credit": "Photo: Adhitya Sibikumar / Unsplash",
+ "format": "news"
+}
