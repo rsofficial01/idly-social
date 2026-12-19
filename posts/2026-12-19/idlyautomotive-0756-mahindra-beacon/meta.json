@@ -1,0 +1,29 @@
+{
+ "idly_article": null,
+ "idly_article_note": "No idly.news article on the Beacon (API checked 08:05 IST, 19 Dec): caption uses a Sources line, checkcopy without --idly-article",
+ "tags": ["mahindraelectricsuvs"],
+ "tag_evidence": "https://www.instagram.com/mahindraelectricsuvs is linked from Mahindra Electric's own site, https://www.mahindraelectricsuv.com/ and its Beacon page",
+ "photo_source": {
+  "page": "https://www.mahindraelectricsuv.com/esuv/beacon.html",
+  "page_title": "Mahindra BEACON Electric SUV | Full Reveal on 11 Jan 2027 (Mahindra Electric Automobile Ltd)",
+  "image_url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwd324b9e4/BEACON/beacon-teaser-banner-wide.jpg",
+  "licence": "Mahindra official promotional teaser image (© Mahindra Electric Automobile Ltd), used credited for news",
+  "author": "Mahindra Electric Automobile Ltd",
+  "description": "Official teaser of the Mahindra Beacon: the rear corner and red C-shaped tail-lamp at dusk; Mahindra's own 'BEACON / Arriving 11 January 2027' lettering on the right is cropped out",
+  "viewed": true,
+  "faces": 0,
+  "size": [1921, 960],
+  "sha256": "8e96e486114fba478f3f038e38b22c7e15424f3ddf2a72acd9fb32aa67f5347c"
+ },
+ "framing": {
+  "precrop": {"file": "_work/2026-12-19-hourly-0756/desks/idlyautomotive/beacon-crop.jpg", "box": [330, 0, 1200, 960],
+              "why": "drop the maker's overlay lettering (starts x~1230); plain crop, nothing added",
+              "sha256": "ecb0f911cabe30cc4b3b88518933d1309d65aa35a27998e98cde72cec7b0270d"},
+  "tool": "python3 -m pipeline.framing beacon-crop.jpg frame_2 -> ok, focal [0.5,0.5], zoom 1.0, upscale 1.41, faces 0, enlarged and sharpened",
+  "used": {"photo": "_work/2026-12-19-hourly-0756/desks/idlyautomotive/frame_2/cover_source.png", "focal": [0.5, 0.5], "zoom": 1.0,
+           "sha256": "0e0467fd3cf3c4b1f041e08b6c2bd116f0f260542476e9c25f38f7710534bf08",
+           "note": "cover covers original x ~381-1149; tail-lamp at y ~470-570 of 1350, clear of logo and headline block"}
+ },
+ "credit": "Image: Mahindra",
+ "format": "news"
+}
