@@ -1,0 +1,80 @@
+[
+ {
+  "size": 90,
+  "lines": 3,
+  "overflow": false,
+  "top": 980,
+  "credit_line": "Photo: Jay Openiano / Unsplash",
+  "slug": "idlytech-1956-kids-app-rules",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-19/idlytech-1956-kids-app-rules/01.jpg",
+  "scale": 0.673
+ },
+ {
+  "stat": 272,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: MediaNama, The Pioneer, Outlook; idly's maths",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-kids-app-rules",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlytech-1956-kids-app-rules/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 188,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: MediaNama, Outlook, ETV Bharat, Inc42",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-kids-app-rules",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlytech-1956-kids-app-rules/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 252,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: NCPCR, Outlook, MediaNama, The Pioneer",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-kids-app-rules",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-19/idlytech-1956-kids-app-rules/04.jpg",
+  "scale": null
+ }
+]

@@ -1,0 +1,41 @@
+{
+ "story": "NCPCR draft guidelines on children's use of social media and gaming platforms (released 18 Dec 2026; comments to 20 Jan 2027)",
+ "idly_article": null,
+ "format": "news carousel: cover + 3 detail slides",
+ "facts": [
+  {"fact": "NCPCR released the draft 'Guidelines on the Responsible, Safe and Age-Appropriate Use of Social Media and Gaming Platforms by Children' on 18 Dec 2026",
+   "sources": ["https://ncpcr.gov.in/ (notice dated 18-12-2026, consultation page ncpcr.gov.in/suggestion)", "https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms", "https://www.etvbharat.com/en/technology/ncpcr-draft-ban-ai-chatbots-infinite-scroll-india-teenagers-guidelines-on-the-responsible-safe-and-age-appropriate-use-of-social-media-and-gaming-platforms-by-children-enn26121902999"]},
+  {"fact": "Public comments until 20 Jan 2027, via NCPCR's consultation page",
+   "sources": ["https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/", "https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms", "https://dailypioneer.com/india/ncpcr-proposes-disabling-addictive-social-media-features-for-children-sets-notification-curfew"]},
+  {"fact": "Under 13: account only with verifiable parental consent",
+   "sources": ["https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/", "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/", "https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms"]},
+  {"fact": "13-15: infinite scroll off by default (parent-set limit allowed); AI chatbots/companions off; video calls and live streaming off; purchases off",
+   "sources": ["https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/", "https://www.etvbharat.com/en/technology/ncpcr-draft-ban-ai-chatbots-infinite-scroll-india-teenagers-guidelines-on-the-responsible-safe-and-age-appropriate-use-of-social-media-and-gaming-platforms-by-children-enn26121902999", "https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms (infinite scroll, live streaming, video calls)", "https://dailypioneer.com/india/ncpcr-proposes-curbs-on-ai-chatbots-addictive-feeds-for-children (AI chatbots)"]},
+  {"fact": "16-17: more access allowed, subject to parental controls (chatbots with guardrails, video calls with known contacts, purchases within a parent's monthly limit)",
+   "sources": ["https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/", "https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms", "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/"]},
+  {"fact": "All child accounts: autoplay, algorithmic feeds, recommendation engines, personalised ads off; unverified age treated as 13-15",
+   "sources": ["https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms", "https://www.etvbharat.com/en/technology/ncpcr-draft-ban-ai-chatbots-infinite-scroll-india-teenagers-guidelines-on-the-responsible-safe-and-age-appropriate-use-of-social-media-and-gaming-platforms-by-children-enn26121902999", "https://dailypioneer.com/india/ncpcr-proposes-disabling-addictive-social-media-features-for-children-sets-notification-curfew (feeds/autoplay)"]},
+  {"fact": "Notifications muted 10 pm-7 am and 8 am-3 pm Monday to Saturday by default (13-15, Category A); 16-17: muted in quiet and school hours, adjustable with parental permission",
+   "sources": ["https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/", "https://dailypioneer.com/india/ncpcr-proposes-disabling-addictive-social-media-features-for-children-sets-notification-curfew (10 pm-7 am; 8 am-3 pm Mon-Sat by default)", "https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms (10 pm-7 am and school hours, unless parents change the timings)"]},
+  {"fact": "Advisory: NCPCR cannot penalise platforms; where the draft conflicts with a law, the law prevails",
+   "sources": ["https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms", "https://dailypioneer.com/india/ncpcr-proposes-disabling-addictive-social-media-features-for-children-sets-notification-curfew", "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/"]},
+  {"fact": "Phase 1 (age assurance/age checks) within three months of issue of the final guidelines",
+   "sources": ["https://www.outlookindia.com/national/what-are-ncpcrs-draft-guidelines-for-social-media-and-gaming-platforms", "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/", "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/"]},
+  {"fact": "idly's maths: 10 pm-7 am = 9 h; 8 am-3 pm = 7 h; 9 + 7 = 16 of 24 hours on a school day (Mon-Sat) for 13-15s, by default, under the draft",
+   "sources": ["idly arithmetic from the MediaNama and Pioneer hours above"]}
+ ],
+ "photo_source": {
+  "page": "https://unsplash.com/photos/smartphone-screen-with-app-notification-badges-EEow_Ps9MB0",
+  "image_url": "https://images.unsplash.com/photo-1787834564696-77d86a3dbcdc?fm=jpg&q=85&w=3000",
+  "licence": "Unsplash License",
+  "author": "Jay Openiano",
+  "description": "Smartphone home screen: Messages (617 badge), YouTube (215 badge), Instagram and Messenger (soft focus)",
+  "viewed": true,
+  "downloaded_with": "dl.py (faces 0, 3000x2005)",
+  "sha256": "17aeefaeda040ca4436418263e2bf5dab1302c26ef1859562a5891e1575db543"
+ },
+ "framing": {"tool": "pipeline.framing", "photo": "_work/2026-12-19-hourly-1956/desks/idlytech/frame_notif/cover_source.png", "planned_focal": [0.5, 0.5], "used_focal": [0.455, 0.5], "zoom": 1.0, "upscale": 0.67, "faces": 0, "note": "focal moved left so YouTube and both badges (617, 215) sit whole between the logo and the headline block; no TikTok icon in this photo (G1 fix)"},
+ "credit": "Photo: Jay Openiano / Unsplash",
+ "tag": null,
+ "tag_evidence": "none: Unsplash photo by an individual photographer; no brand/studio image owner to tag"
+}

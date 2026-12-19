@@ -1,0 +1,15 @@
+The National Commission for Protection of Child Rights (NCPCR) released draft guidelines on 18 December on how social media, gaming and other apps should treat users under 18. Public comments are open until 20 January 2027.
+
+The draft proposes that a child under 13 gets an account only with verifiable parental consent. For 13-15-year-olds, infinite scroll is off by default (a parent can set a limit), and AI chatbots, video calls, live streaming and purchases are off. For 16-17-year-olds, more is allowed with parental controls. For every child account, autoplay, algorithmic feeds and personalised ads would be off, and an account whose age isn't verified is treated as a 13-15-year-old's.
+
+idly's maths: for a 13-15-year-old, the draft's default quiet hours (10 pm to 7 am, and 8 am to 3 pm Monday to Saturday) mute app notifications for 16 of 24 hours on a school day. These are default hours, which parents can change.
+
+The guidelines are advisory: the draft says NCPCR cannot penalise platforms, and where they clash with a law, the law prevails. If adopted, age checks are due within three months.
+
+Does your child's phone get app notifications after 10 pm?
+
+Sources: NCPCR, MediaNama, Outlook, Inc42, ETV Bharat, The Pioneer
+
+#NCPCR #SocialMedia #Parenting #OnlineSafety #idlytech
+
+Photo: Jay Openiano / Unsplash

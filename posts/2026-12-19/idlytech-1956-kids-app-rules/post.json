@@ -1,0 +1,63 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1956-kids-app-rules",
+ "date": "19 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "NCPCR",
+  "MediaNama",
+  "Outlook",
+  "ETV Bharat",
+  "The Pioneer"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "NCPCR's Draft Would Mute 13-15s' App Alerts 16 Hours a School Day",
+   "photo": "_work/2026-12-19-hourly-1956/desks/idlytech/frame_notif/cover_source.png",
+   "photo_credit": "Photo: Jay Openiano / Unsplash",
+   "focal": [
+    0.455,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "16 HRS",
+   "stat_label": "Proposed Alert Curfew for 13-15s on School Days",
+   "bullets": [
+    "Night: 10 pm to 7 am, 9 hours",
+    "School: 8 am to 3 pm, Mon-Sat, 7 hours",
+    "Default hours; parents can change them"
+   ],
+   "credit_line": "Sources: MediaNama, The Pioneer, Outlook; idly's maths"
+  },
+  {
+   "type": "detail",
+   "stat": "UNDER 18",
+   "stat_label": "Proposed App Defaults by Age in NCPCR's Draft",
+   "bullets": [
+    "Under 13: account only with verifiable parental consent",
+    "13-15: infinite scroll, AI chatbots, video calls off",
+    "16-17: more allowed, with parental controls"
+   ],
+   "credit_line": "Sources: MediaNama, Outlook, ETV Bharat, Inc42"
+  },
+  {
+   "type": "detail",
+   "stat": "20 JAN",
+   "stat_label": "Last Day to Comment on NCPCR's Draft",
+   "bullets": [
+    "Comments go to NCPCR via ncpcr.gov.in",
+    "Advisory: NCPCR can't penalise platforms",
+    "If adopted, age checks due within 3 months"
+   ],
+   "credit_line": "Sources: NCPCR, Outlook, MediaNama, The Pioneer"
+  }
+ ],
+ "allow_lower": [
+  "s"
+ ]
+}
