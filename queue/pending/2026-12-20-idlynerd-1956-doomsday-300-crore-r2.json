@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore-r2",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "title": "Avengers: Doomsday passes Rs 300 crore net in India in four days, nears Endgame's 2019 India run (Sacnilk live, Koimoi)",
+  "headline": "Avengers: Doomsday Passes ₹300 Crore Net, Nears Endgame's 2019 India Run",
+  "caption": "Avengers: Doomsday has crossed ₹300 crore net at the Indian box office in four days. Sacnilk's live estimate at 7:03 PM on Sunday, 20 December, puts it at ₹347.86 crore net (₹413.32 crore gross), with ₹71.71 crore net from Sunday alone. Zee Business's live estimate is ₹343.23 crore net, and Koimoi put Thursday to Saturday at ₹272.5 crore net. Sunday's figures are live estimates, not final numbers.\n\nMost of the money has come from English shows: ₹198.87 crore net, or 57%, against ₹117.20 crore (34%) in Hindi, ₹19.45 crore in Tamil and ₹12.34 crore in Telugu, in Sacnilk's four-day split (the percentages are idly's maths).\n\nAvengers: Endgame made ₹373.22 crore net in India in its whole original 2019 run (Koimoi; Bollywood Hungama lists the same total). By idly's maths, Doomsday is about ₹25-30 crore short of that after four days.\n\nHave you watched Doomsday yet?\n\nSources: Sacnilk, Koimoi, Zee Business, Bollywood Hungama, Cinema Express\n\n#AvengersDoomsday #Marvel #BoxOffice #MCU #idlynerd",
+  "alt_text": "A still from an official Avengers: Doomsday video released by Marvel, under the headline \"Avengers: Doomsday Passes ₹300 Crore Net, Nears Endgame's 2019 India Run\".",
+  "sources": [
+    "Sacnilk",
+    "Koimoi",
+    "Zee Business",
+    "Bollywood Hungama",
+    "Cinema Express"
+  ],
+  "detail_slides": [
+    {
+      "stat": "₹340 CR+",
+      "stat_label": "Doomsday's Four-Day India Net, Live Estimates",
+      "bullets": [
+        "Sacnilk live, 7:03 PM Sunday: ₹347.86 crore",
+        "Thursday to Saturday: ₹272.5 crore net (Koimoi)",
+        "Sunday figures are live estimates, not final"
+      ],
+      "credit_line": "Sources: Sacnilk, Koimoi, Cinema Express, Zee Business"
+    },
+    {
+      "stat": "57%",
+      "stat_label": "Share of Doomsday's India Net From English Shows",
+      "bullets": [
+        "English ₹198.87 crore; Hindi ₹117.20 crore",
+        "Tamil ₹19.45 crore; Telugu ₹12.34 crore",
+        "Sacnilk's four-day split; shares are idly's maths"
+      ],
+      "credit_line": "idly's maths. Source: Sacnilk live estimate, 7:03 PM, 20 Dec"
+    },
+    {
+      "stat": "₹25-30 CR",
+      "stat_label": "Doomsday's Gap to Endgame's Whole 2019 India Run",
+      "bullets": [
+        "Endgame's original 2019 India run: ₹373.22 crore net",
+        "Doomsday after four days: ₹343-348 crore net"
+      ],
+      "credit_line": "idly's maths. Sources: Koimoi, Bollywood Hungama, Sacnilk, Zee Business"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=X1aFkAkFASk",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=ZRRGUkYaHp0"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=2kup4Hw1fwc"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=zBZMuUP32jU"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=4URxYUR3zus"
+      }
+    ]
+  },
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 1,
+      "keep": 1,
+      "reply": 2,
+      "original": 2,
+      "alone": 2,
+      "total": 12,
+      "notes": "send 1: fourth Doomsday box-office post in five days and trade trackers already ran the Rs 300 crore number, so fans may have seen it; the English-vs-Hindi split is the only fresh talking point. keep 1: box-office figures are not something readers act on; no date, price or deadline. hook 2 rests on the lane still being a clean, sharp film still (soft or lettered thumbnail would make it 1)."
+    }
+  },
+  "created_at": "2026-12-20T20:21:32+05:30"
+}
