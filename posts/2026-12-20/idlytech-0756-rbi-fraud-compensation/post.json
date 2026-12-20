@@ -1,0 +1,59 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-rbi-fraud-compensation",
+ "date": "20 Dec 2026",
+ "story_id": null,
+ "format": "news",
+ "sources": [
+  "RBI",
+  "Business Today",
+  "Inc42",
+  "The Federal"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "From 1 January, Digital Fraud Victims Can Claim Up to ₹25,000 Back",
+   "photo": "_work/2026-12-20-hourly-0756/desks/idlytech/frame_hq/cover_source.png",
+   "photo_credit": "Photo: DesiBoy101 / Wikimedia Commons, CC BY 4.0",
+   "focal": [
+    0.38,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹25,000",
+   "stat_label": "The Most RBI's Scheme Pays, Once in a Lifetime",
+   "bullets": [
+    "85% of the net loss, or ₹25,000 if lower",
+    "Only for frauds totalling up to ₹50,000",
+    "For frauds up to one year from 1 Jan 2027"
+   ],
+   "credit_line": "Sources: RBI directions of 24 June 2026, Business Today, Inc42"
+  },
+  {
+   "type": "detail",
+   "stat": "₹8,500",
+   "stat_label": "Back on a ₹10,000 Digital Fraud",
+   "bullets": [
+    "₹20,000 lost, ₹5,000 recovered: ₹12,750 back",
+    "₹40,000 lost: ₹25,000 back, the cap",
+    "₹60,000 lost: not covered, over ₹50,000"
+   ],
+   "credit_line": "idly's maths. Sources: RBI, Business Today"
+  },
+  {
+   "type": "detail",
+   "stat": "5 DAYS",
+   "stat_label": "Your Window to Report the Fraud",
+   "bullets": [
+    "Tell your bank, and 1930 or cybercrime.gov.in",
+    "Five calendar days from the day of the fraud",
+    "Report later: no claim under this scheme"
+   ],
+   "credit_line": "Sources: RBI directions of 24 June 2026, Inc42, The Federal"
+  }
+ ]
+}

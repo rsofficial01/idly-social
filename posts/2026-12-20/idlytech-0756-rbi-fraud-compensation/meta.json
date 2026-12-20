@@ -1,0 +1,90 @@
+{
+ "idly_article": false,
+ "tags": [],
+ "tag_evidence": "none: the cover is a Wikimedia Commons photo by an individual (DesiBoy101); not a brand-supplied image, so no tag",
+ "format": "news",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg/3840px-Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg",
+  "licence": "CC BY 4.0",
+  "author": "DesiBoy101",
+  "owner": "DesiBoy101 (own work, Wikimedia Commons)",
+  "description": "Reserve Bank of India, Mumbai HQ, 22 September 2024; Commons category 'Reserve Bank of India, Mumbai'",
+  "size": [
+   3840,
+   2880
+  ],
+  "original_size": [
+   4000,
+   3000
+  ],
+  "note": "Commons 3840px rendition of the 4000x3000 original (original URL rate-limited, HTTP 429); same file, author and licence",
+  "viewed": true,
+  "downloaded_with": "dl.py (faces 0)",
+  "sha256": "7c1907dd359d3e912ed18d98425277b52c7ab0cc42023f31ee9b1b1f5b366ad0"
+ },
+ "framing": {
+  "tool": "pipeline.framing",
+  "photo": "_work/2026-12-20-hourly-0756/desks/idlytech/frame_hq/cover_source.png",
+  "planned_focal": [
+   0.5,
+   0.5
+  ],
+  "used_focal": [
+   0.38,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 0.47,
+  "faces": 0,
+  "crop_source_px": [
+   307,
+   0,
+   2304,
+   2880
+  ],
+  "note": "focal x 0.38 centres the columned entrance (reviewer G2G3 r2) and drops the distant figure at the far left; no enlargement"
+ },
+ "sources": [
+  {
+   "name": "RBI press release, 24 June 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63011",
+   "confirms": "Amendment Directions on limiting customer liability in digital transactions issued 24 June 2026 for all bank categories; effective 1 January 2027; compensation mechanism for small-value fraudulent EBTs"
+  },
+  {
+   "name": "RBI (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+   "confirms": "para 3(2) applies to EBTs on or after 1 Jan 2027; para 76T: bona fide individual incl. sole proprietor, gross loss up to ₹50,000, 85% of net loss or ₹25,000 whichever is less, once in a lifetime, net loss = gross loss minus recoveries, report within five calendar days to NCRP/1930 and the bank, bank pays within five calendar days of the application; para 76U: frauds up to one year from the effective date; para 76Q: 45 days domestic / 60 cross-border"
+  },
+  {
+   "name": "RBI (Payments Banks - Responsible Business Conduct) Second Amendment Directions, 2026",
+   "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13545&Mode=0",
+   "confirms": "same compensation terms (para 33T/33U) for payments banks; five calendar days; once in a lifetime; one year"
+  },
+  {
+   "name": "Business Today, 26 June 2026",
+   "url": "https://www.businesstoday.in/personal-finance/news/story/rbis-new-digital-fraud-compensation-rules-from-january-2027-how-victims-can-recover-up-to-rs25000-539435-2026-06-26",
+   "confirms": "from 1 Jan 2027 for one year; 85% of net loss or ₹25,000 whichever lower; up to ₹50,000; once in a lifetime; customer's bank pays; banks must prove liability; example ₹20,000 - ₹5,000 = ₹15,000 -> ₹12,750; ₹40,000 -> ₹25,000"
+  },
+  {
+   "name": "Inc42, 25 June 2026",
+   "url": "https://inc42.com/buzz/rbis-digital-fraud-compensation-rules-victims-to-get-up-to-₹25000/",
+   "confirms": "effective 1 Jan 2027; net loss up to ₹50,000; 85% or ₹25,000; once in a lifetime; report within five calendar days to NCRP/helpline and bank; ₹29,412 threshold"
+  },
+  {
+   "name": "The Federal, 6 July 2026",
+   "url": "https://thefederal.com/category/personal-finance/rbi-digital-fraud-rules-2027-who-can-claim-compensation-and-who-cant-249168",
+   "confirms": "transactions on or after 1 Jan 2027; report within five calendar days to bank and NCRP or 1930; late reporting disqualifies; banks resolve in 45 days and pay within five days"
+  },
+  {
+   "name": "Angel One, 25 June 2026",
+   "url": "https://www.angelone.in/news/economy/rbi-introduces-revised-customer-protection-framework-for-digital-banking-fraud",
+   "confirms": "effective 1 Jan 2027; losses up to ₹50,000; up to ₹25,000 once in a lifetime; report within five calendar days to NCRP/1930 and bank; bank processes within five days; 45/60-day resolution"
+  }
+ ],
+ "rejected_images": [
+  "Tower_and_building_of_Reserve_Bank_of_India,_Mumbai_02.jpg (G2G3 r2 FIX: tower fills frame, name plate under headline)",
+  "Rbi_mumbai.jpg (dl.py: 3 faces)",
+  "Tower_and_building_of_Reserve_Bank_of_India,_Mumbai_04.jpg (dl.py: 1 face)"
+ ]
+}

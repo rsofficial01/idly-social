@@ -1,0 +1,15 @@
+The Reserve Bank of India's revised rules on digital fraud apply to electronic banking transactions from 1 January 2027, and they add a compensation scheme for small-value fraud.
+
+Under RBI's directions of 24 June 2026, a bona fide individual customer, including a sole proprietor, who loses up to ₹50,000 to a fraudulent electronic banking transaction can get 85% of the net loss or ₹25,000, whichever is less. The net loss is what is left after any money is recovered. The customer's bank pays within five calendar days of receiving the claim, and the benefit is available once in a lifetime. RBI's directions say it is payable for frauds occurring up to one year from 1 January 2027.
+
+The condition: report the fraud within five calendar days of it happening, both to your bank and to the National Cyber Crime Reporting Portal (cybercrime.gov.in) or helpline 1930. RBI's rules also put the burden of proving a customer was liable on the bank, and give banks 45 days to resolve a domestic fraud complaint.
+
+idly's maths: a ₹10,000 fraud gets ₹8,500 back. A ₹20,000 loss with ₹5,000 recovered leaves ₹15,000, so ₹12,750 back. From a ₹29,412 loss upwards, the ₹25,000 cap applies. A ₹60,000 fraud is outside the scheme.
+
+Has anyone in your family lost money to a digital fraud this year?
+
+Sources: RBI, Business Today, Inc42, The Federal
+
+#RBI #DigitalFraud #UPI #Banking #idlytech
+
+Photo: DesiBoy101 / Wikimedia Commons, CC BY 4.0

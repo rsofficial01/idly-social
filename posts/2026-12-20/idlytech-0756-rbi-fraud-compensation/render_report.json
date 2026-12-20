@@ -1,0 +1,80 @@
+[
+ {
+  "size": 88,
+  "lines": 3,
+  "overflow": false,
+  "top": 986,
+  "credit_line": "Photo: DesiBoy101 / Wikimedia Commons, CC BY 4.0",
+  "slug": "idlytech-0756-rbi-fraud-compensation",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-20/idlytech-0756-rbi-fraud-compensation/01.jpg",
+  "scale": 0.469
+ },
+ {
+  "stat": 240,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: RBI directions of 24 June 2026, Business Today, Inc42",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-rbi-fraud-compensation",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlytech-0756-rbi-fraud-compensation/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 288,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: RBI, Business Today",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-rbi-fraud-compensation",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlytech-0756-rbi-fraud-compensation/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: RBI directions of 24 June 2026, Inc42, The Federal",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-rbi-fraud-compensation",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlytech-0756-rbi-fraud-compensation/04.jpg",
+  "scale": null
+ }
+]
