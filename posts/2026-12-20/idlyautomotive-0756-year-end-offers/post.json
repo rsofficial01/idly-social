@@ -1,0 +1,70 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-year-end-offers",
+ "date": "20 Dec 2026",
+ "story_id": null,
+ "format": "christmas",
+ "sources": [
+  "Honda Cars India",
+  "Renault India",
+  "Jeep India",
+  "Autocar India"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Year-End Car Offers: Honda City Benefits Worth Up to 15.5% of Its Starting Price",
+   "photo": "_work/2026-12-20-hourly-0756/desks/idlyautomotive/frame_2/cover_source.png",
+   "photo_credit": "Image: Honda Automobile (Thailand)",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹1,85,900",
+   "stat_label": "Honda City Benefits of Up To ₹1.86 Lakh, Till 31 December",
+   "bullets": [
+    "New Amaze: up to ₹66,800; older Amaze: up to ₹57,600",
+    "Honda: variant, grade and location specific",
+    "City starts at ₹11,99,900 on Honda's page"
+   ],
+   "credit_line": "Honda's offers page, checked 20 Dec. Sources: Honda Cars India, Autocar India"
+  },
+  {
+   "type": "detail",
+   "stat": "1-31 DEC",
+   "stat_label": "Renault's Cash Offers, for December Bookings Only",
+   "bullets": [
+    "Duster: cash up to ₹50,000, select variants",
+    "Kiger: up to ₹35,000; Triber: ₹25,000 cash via Renault Finance",
+    "Kwid: up to ₹15,000; offer excludes 9 states"
+   ],
+   "credit_line": "Cash part only, select variants. Sources: Renault India, Autocar India"
+  },
+  {
+   "type": "detail",
+   "stat": "₹4 LAKH",
+   "stat_label": "Jeep Lists Up To ₹4 Lakh in Grand Cherokee Benefits",
+   "bullets": [
+    "Meridian: up to ₹1.65 lakh, select variants",
+    "Compass: up to ₹1.55 lakh, select variants",
+    "Jeep's page: 'this December', no end date"
+   ],
+   "credit_line": "Jeep's offers page, checked 20 Dec. Sources: Jeep India, Autocar India"
+  },
+  {
+   "type": "detail",
+   "stat": "15.5%",
+   "stat_label": "City's Benefit, at Most, as a Share of Its Price",
+   "bullets": [
+    "City: ₹1,85,900 on a ₹11,99,900 start",
+    "Compass: ₹1.55 lakh on ₹17.99 lakh, at most 8.6%",
+    "Kiger cash: ₹35,000 on ₹5.81 lakh, at most 6%"
+   ],
+   "credit_line": "idly's maths; select variants, varies by city. Sources: Honda, Jeep, Renault, Autocar India"
+  }
+ ]
+}

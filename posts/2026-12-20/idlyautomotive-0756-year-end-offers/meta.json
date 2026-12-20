@@ -1,0 +1,112 @@
+{
+ "idly_article": false,
+ "idly_article_note": "No idly.news article on December offers (API checked 08:00 IST, 20 Dec)",
+ "tags": [],
+ "tag_evidence": "None: the cover is Honda Automobile (Thailand)'s press photo, not Honda Cars India's, so no image-owner account is tagged.",
+ "format": "christmas",
+ "photo_source": {
+  "page": "https://www.honda.co.th/news/%E0%B8%B7newhondacitymediatestdrive2026",
+  "page_title": "Honda Thailand news: media test drive of the new Honda City (15 Jul 2026)",
+  "image_url": "https://assets.honda.co.th/www-assets/news-content/84e5f953-24e6-4723-a710-852a15c4e525/2026/07/15/4ZDZuqkOEFvLKzO6oodnovp4zBq0wpnQ.jpeg",
+  "licence": "Honda Automobile (Thailand) official press photo (news release), used credited for news",
+  "author": "Honda Automobile (Thailand) Co., Ltd.",
+  "owner": "Honda Automobile (Thailand) Co., Ltd.",
+  "description": "Red 2026 Honda City e:HEV sedan (same facelift generation as India's New City, launched in India 22 May 2026, Thailand after) parked by a lake; a white City Hatchback and a grey City Hatchback beside it are outside the crop.",
+  "same_generation_evidence": [
+   "https://www.hondacarindia.com/press-release/new-honda-city-marks-india-debut-of-its-global-sporty-hybrid-suv-all-new-zrv",
+   "https://paultan.org/2026/05/25/2026-honda-city-and-city-hatchback-facelift-revealed-for-the-thai-market-after-india-debut-malaysia-next/"
+  ],
+  "precrop": {
+   "file": "_work/2026-12-20-hourly-0756/desks/idlyautomotive/honda-city-th-crop.jpg",
+   "box": [
+    180,
+    760,
+    1680,
+    2635
+   ],
+   "size": [
+    1500,
+    1875
+   ],
+   "sha256": "14ee7830ec357a6c8ff9f6351a3f1738e3fbc89854216366709d7b7be3334d0f"
+  },
+  "framing": {
+   "photo": "_work/2026-12-20-hourly-0756/desks/idlyautomotive/frame_2/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.72
+  },
+  "size": [
+   4000,
+   2667
+  ],
+  "viewed": true,
+  "faces": 0,
+  "sha256": "85d379a7ae0d65935423a1654a4b4fb570b9cb0b02ee602d08df6898f429d6b4"
+ },
+ "sources": [
+  {
+   "name": "Honda Cars India offers page",
+   "url": "https://www.hondacarindia.com/shop/shop-offers",
+   "confirms": "Benefits upto ₹1,85,900* City, ₹66,800* New Amaze, ₹57,600* Amaze 2nd Gen; City from ₹11,99,900*, New Amaze from ₹7,65,400*; 'All Offers valid till 31st December 2026'; 'Offers are Variant, Grade & Location specific' (checked 20 Dec ~08:00 IST)"
+  },
+  {
+   "name": "Honda Cars India home page banner",
+   "url": "https://www.hondacarindia.com/web-data/home/banner/03122026_CITY_Rush_Dec_1440x604_new.jpeg",
+   "confirms": "'Honda December Rush: Drive the new Honda City with year-end benefits up to ₹1.86 LAKH*'; 'Range starts at ₹11.99 lakh'"
+  },
+  {
+   "name": "Autocar India, 11 Dec 2026",
+   "url": "https://www.autocarindia.com/car-news/honda-city-discounts-go-up-to-rs-186-lakh-in-december-2026-441551",
+   "confirms": "City up to Rs 1.86 lakh; Amaze up to Rs 66,800; 2nd-gen Amaze Rs 57,600; until 31 December 2026; City from Rs 12 lakh. (Says Elevate has no offer this month, while Honda's page lists ₹1,04,000: Elevate dropped.)"
+  },
+  {
+   "name": "Renault India Duster offers page",
+   "url": "https://www.renault.co.in/car-offers/duster-offers.html",
+   "confirms": "'Cash offer upto INR 50,000 on Select Variants'; bookings 1-31 Dec 2026; range from ₹10.49 lakh"
+  },
+  {
+   "name": "Renault India Kiger offers page",
+   "url": "https://www.renault.co.in/car-offers/kiger-offers.html",
+   "confirms": "'Cash offer upto INR 35,000 on Select Variants'; 'Benefits applicable for bookings between 1st Dec- 31st Dec'26 only'; from ₹5.81 lakh"
+  },
+  {
+   "name": "Renault India Triber offers page",
+   "url": "https://www.renault.co.in/car-offers/triber-offers.html",
+   "confirms": "'4.99% Rate of Interest with 25,000 Cash on Select Variants'; bookings 1-31 Dec 2026"
+  },
+  {
+   "name": "Renault India Kwid offers page",
+   "url": "https://www.renault.co.in/car-offers/kwid-offers.html",
+   "confirms": "'Benefits upto INR 15,000' cash on select variants; bookings 1-31 Dec 2026; not in Kerala, Assam, Karnataka, Odisha, Uttarakhand, Telangana, Chhattisgarh, Arunachal Pradesh, Andhra Pradesh"
+  },
+  {
+   "name": "Autocar India, 9 Dec 2026",
+   "url": "https://www.autocarindia.com/car-news/renault-duster-discounts-go-up-to-rs-210-lakh-in-december-2026-441529",
+   "confirms": "Cash: Duster Rs 50,000, Kiger up to Rs 35,000, Triber Rs 25,000, Kwid up to Rs 15,000; bookings 1-31 Dec 2026; Kwid's 9-state exclusion; Duster from Rs 10.49 lakh, Kiger from Rs 5.81 lakh"
+  },
+  {
+   "name": "Jeep India offers page",
+   "url": "https://www.jeep-india.com/jeep-india-offers.html",
+   "confirms": "'DECEMBER CONSUMER OFFERS This month get exclusive benefits of up to ₹1.55 Lakh* on the Jeep Compass and up to ₹1.65 Lakh* on the Jeep Meridian'; Grand Cherokee 'benefits up to ₹4,00,000*'; select variants; no end date"
+  },
+  {
+   "name": "Autocar India, 4 Dec 2026",
+   "url": "https://www.autocarindia.com/car-news/jeep-compass-discounts-go-up-to-rs-155-lakh-in-december-2026-441490",
+   "confirms": "Compass up to Rs 1.55 lakh, Meridian up to Rs 1.65 lakh, Grand Cherokee up to Rs 4 lakh, December 2026; Compass from Rs 17.99 lakh"
+  },
+  {
+   "name": "Times Drive",
+   "url": "https://www.timesdrive.in/features/jeep-year-end-discounts-save-up-to-rs-4-lakh-on-grand-cherokee-compass-and-meridian-this-december-article-156689324",
+   "confirms": "Jeep Grand Cherokee up to Rs 4 lakh, Meridian Rs 1.65 lakh, Compass Rs 1.55 lakh this December"
+  },
+  {
+   "name": "Jeep India Compass page",
+   "url": "https://www.jeep-india.com/new-compass.html",
+   "confirms": "Compass from ₹17.99 lakh*"
+  }
+ ]
+}
