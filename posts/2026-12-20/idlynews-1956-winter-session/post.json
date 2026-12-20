@@ -1,0 +1,60 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-winter-session",
+ "date": "20 Dec 2026",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "sources": [
+  "PRS Legislative Research",
+  "ThePrint (PTI)",
+  "Outlook",
+  "Deccan Chronicle"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Parliament Opens Monday for 7 Sittings, Down From 15 Last Winter",
+   "photo": "_work/2026-12-20-hourly-1956/desks/idlynews/frame_ls/cover_source.png",
+   "photo_credit": "Photo: Ministry of Parliamentary Affairs / PIB, GODL-India",
+   "focal": [
+    0.5,
+    1.0
+   ],
+   "zoom": 1.1
+  },
+  {
+   "type": "detail",
+   "stat": "7 SITTINGS",
+   "stat_label": "Winter Session, 21 to 30 December",
+   "bullets": [
+    "Last winter: 15 sittings, 1-19 December 2025",
+    "idly's maths: fewer than half as many",
+    "Opposition seeks debates on SIR, tribal rights"
+   ],
+   "credit_line": "idly's maths. Sources: PRS Legislative Research, The Federal, ThePrint (PTI), Outlook"
+  },
+  {
+   "type": "detail",
+   "stat": "₹5 CRORE",
+   "stat_label": "GST Council's Proposed Prosecution Threshold, From ₹1 Crore",
+   "bullets": [
+    "GST Council also advised ending arrest powers",
+    "Three GST bills listed to enact its advice",
+    "Also listed: bank governance, anti-doping, company law"
+   ],
+   "credit_line": "Sources: PRS Legislative Research, LiveLaw, Entrackr, Outlook"
+  },
+  {
+   "type": "detail",
+   "stat": "2030",
+   "stat_label": "Delhi Bill Extends Shield for Slums, Unauthorised Colonies",
+   "bullets": [
+    "Also hawkers, schools, religious institutions, godowns",
+    "2011 Act's cover now runs to 31 Dec 2026",
+    "Last extended in December 2023, by three years"
+   ],
+   "credit_line": "Sources: PRS Legislative Research, LiveLaw, Deccan Chronicle"
+  }
+ ]
+}

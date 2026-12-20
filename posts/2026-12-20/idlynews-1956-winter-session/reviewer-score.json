@@ -1,0 +1,12 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 1,
+ "keep": 2,
+ "reply": 1,
+ "original": 2,
+ "alone": 2,
+ "notes": "send 1: session preview, no specific person who must forward it today; GST change only proposed. reply 1: open question, not a one-word answer about the reader's own week.",
+ "total": 12,
+ "packet": "201757-idlynews-G4-r1"
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "size": 82,
+  "lines": 3,
+  "overflow": false,
+  "top": 1004,
+  "credit_line": "Photo: Ministry of Parliamentary Affairs / PIB, GODL-India",
+  "slug": "idlynews-1956-winter-session",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-20/idlynews-1956-winter-session/01.jpg",
+  "scale": 1.115
+ },
+ {
+  "stat": 160,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: PRS Legislative Research, The Federal, ThePrint (PTI), Outlook",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-winter-session",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlynews-1956-winter-session/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 188,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: PRS Legislative Research, LiveLaw, Entrackr, Outlook",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-winter-session",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlynews-1956-winter-session/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: PRS Legislative Research, LiveLaw, Deccan Chronicle",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-winter-session",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlynews-1956-winter-session/04.jpg",
+  "scale": null
+ }
+]

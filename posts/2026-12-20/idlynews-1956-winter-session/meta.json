@@ -1,0 +1,103 @@
+{
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Glimpses_of_the_new_Parliament_Building,_in_New_Delhi.jpg",
+  "official_page": "https://pib.gov.in/photshare/132697_3_1_photoshare.aspx",
+  "image_url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2023/May/H20230527132697.JPG",
+  "licence": "GODL-India (Government Open Data License - India)",
+  "author": "Ministry of Parliamentary Affairs, Government of India (PIB photo ID 132697, 27 May 2023)",
+  "owner": "Ministry of Parliamentary Affairs / Press Information Bureau",
+  "size": [
+   1065,
+   1600
+  ],
+  "viewed": true,
+  "sha256": "e1e39b79cc471118fc3392b4eafec9f329c6c6ae50d66c08748cee9f857d321f",
+  "shows": "Empty Lok Sabha chamber, new Parliament building: Speaker's dais, panelling, members' benches; no people",
+  "credit": "Photo: Ministry of Parliamentary Affairs / PIB, GODL-India",
+  "local": "_work/2026-12-20-hourly-1956/desks/idlynews/photos/parliament_portrait.jpg",
+  "note": "Downloaded from PIB's direct link (the Commons file page's own Source field) because upload.wikimedia.org returned 429; same file, 1065x1600."
+ },
+ "framing": {
+  "tool": "python3 -m pipeline.framing",
+  "output": "_work/2026-12-20-hourly-1956/desks/idlynews/frame_ls/cover_source.png",
+  "framing_suggested": {
+   "focal": [
+    0.5,
+    0.528
+   ],
+   "zoom": 1.0,
+   "upscale": 1.01
+  },
+  "used": {
+   "focal": [
+    0.5,
+    1.0
+   ],
+   "zoom": 1.1,
+   "render_scale": 1.115
+  },
+  "why": "bottom-aligned crop drops the Ashoka Chakra (it sat under the logo); the Speaker's dais sits at about y 115-690, clear of the logo and above the headline block"
+ },
+ "sources": [
+  {
+   "name": "PRS Legislative Research, Session Alert, Winter Session 2026 (18 Dec 2026)",
+   "url": "https://prsindia.org/files/parliament/session_track/2026/session_alert/Session_Alert-WS_2026.pdf",
+   "confirms": "21-30 Dec, seven sittings; 29 bills pending; six bills for introduction and passing + Corporate Laws (Amendment) Bill for passing; Supplementary Demands first batch; GST bills give effect to 57th GST Council (8 Oct 2026) recs incl. removal of arrest provisions and higher prosecution threshold; Delhi Act extended from 31 Dec 2026 to 31 Dec 2030, protects unauthorised developments from punitive action"
+  },
+  {
+   "name": "ThePrint (PTI), 20 Dec 2026",
+   "url": "https://theprint.in/india/all-party-meeting-underway-ahead-of-winter-session-opposition-likely-to-raise-sir-tribal-rights-banking-reforms/3131618/",
+   "confirms": "all-party meeting Sunday 20 Dec; session 21-30 Dec, seven sittings; Opposition: SIR, tribal rights, questioned short session; Kharge and Rahul Gandhi letter to PM on tribal rights and SIR; six new bills (three GST, anti-doping, banking governance, Delhi Laws extension) + Appropriation Bill for supplementary demands"
+  },
+  {
+   "name": "Outlook, 20 Dec 2026",
+   "url": "https://www.outlookindia.com/national/all-party-meet-today-ahead-of-winter-session-opposition-flags-short-duration",
+   "confirms": "21-30 Dec, only seven sittings; SIR and tribal rights; Kharge-Rahul letter; bills incl. three GST bills, anti-doping, banking governance, Corporate Laws (Amendment); Supplementary Demands"
+  },
+  {
+   "name": "Deccan Chronicle, 18 Dec 2026",
+   "url": "https://www.deccanchronicle.com/nation/politics/all-party-meeting-on-december-20-ahead-of-winter-session-2015329",
+   "confirms": "Rijiju convened all-party meeting on 20 Dec; session 21-30 Dec; six bills incl. Delhi Laws extension by four years to 31 Dec 2030; government expected to seek the Opposition's cooperation"
+  },
+  {
+   "name": "UNI, 18 Dec 2026",
+   "url": "https://www.uniindia.com/national/rijiju-calls-all-party-meeting-on-december-20-ahead-of-short-winter-session/281177",
+   "confirms": "Rijiju convened the all-party meeting to discuss the legislative agenda and seek the Opposition's cooperation"
+  },
+  {
+   "name": "PRS Legislative Research, Vital Stats Winter Session 2025",
+   "url": "https://prsindia.org/sessiontrack/winter-session-2025/vital-stats",
+   "confirms": "2025 Winter Session 1-19 Dec, 15 sittings"
+  },
+  {
+   "name": "The Federal, 21 Dec 2025",
+   "url": "https://thefederal.com/category/news/parliament-winter-session-2025-swift-passage-of-bills-limited-committee-scrutiny-221812",
+   "confirms": "Lok Sabha and Rajya Sabha completed their 15 scheduled sittings each (Winter Session 2025)"
+  },
+  {
+   "name": "LiveLaw (LiveLaw Biz), Oct 2026",
+   "url": "https://www.livelawbiz.com/amp/top-stories/57th-gst-council-meeting-recommends-removal-gst-arrest-offence-other-reforms-553781",
+   "confirms": "57th GST Council, 8 Oct 2026: drop arrest powers (omit s.69 CGST Act); prosecution threshold Rs 1 crore to Rs 5 crore; recommendations need legal instruments"
+  },
+  {
+   "name": "Entrackr, 8 Oct 2026",
+   "url": "https://entrackr.com/news/gst-council-removes-arrest-powers-raises-prosecution-threshold-to-rs-5-cr-12657994",
+   "confirms": "57th GST Council 8 Oct: removing arrest provisions; prosecution threshold Rs 1 crore to Rs 5 crore"
+  },
+  {
+   "name": "PRS Legislative Research, Bill Summary, Delhi Laws (Special Provisions) Second (Amendment) Bill 2023",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Bill_Summary-Delhi_Laws_(Special_Provisions)_Second_(Amendment)_Bill_2023.pdf",
+   "confirms": "2011 Act protects slum dwellers, hawkers, unauthorised colonies, schools, religious and cultural institutions, agricultural godowns from punitive action; 2023 bill extended validity to 31 Dec 2026"
+  },
+  {
+   "name": "LiveLaw, 19 Dec 2023",
+   "url": "https://www.livelaw.in/amp/top-stories/lok-sabha-national-capital-territory-of-delhi-laws-special-provision-second-amendment-bill-244920",
+   "confirms": "Parliament passed the 2023 extension on 19 Dec 2023, validity to 31 Dec 2026; covers slum residents, street vendors, unauthorised colonies, schools, religious and cultural institutions, agricultural godowns"
+  }
+ ],
+ "tags": [],
+ "tag_evidence": "none: cover is a government (PIB) photo; no brand/studio tag applies",
+ "format": "news",
+ "christmas_special": false,
+ "baseline": "not a Tamil Nadu story; checkcopy's TN keyword warning (Kharge/Congress items) does not apply"
+}
