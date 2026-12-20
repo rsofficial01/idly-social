@@ -1,0 +1,141 @@
+{
+ "account": "idlynews",
+ "headline": "Alleged ₹92.5 Crore Cyber Fraud at Bank of Maharashtra; BCCI Among Accounts Hit",
+ "format": "special",
+ "title": "Morning Brief, Sun 20 Dec 2026. Lead: Pune police put an alleged cyber fraud at Bank of Maharashtra at about ₹92.54 crore (14-17 Dec), including ₹88 crore from a Maharashtra CM Gram Sadak Yojana account and ₹3.5 crore from the BCCI's; FIR by Pune cyber police; bank's 19 Dec filing: no material impact expected. Items: Delhi court orders FIR over Sonia Gandhi's alleged 1980 voter-roll entry (report due 22 Dec); GRT lowest bidder at 1 paisa per coin for TN's Annan Seer gold-coin tender; India beat Sri Lanka by nine wickets to win ODI series 2-1 (Gill 172*, Kohli 107*, unbeaten 273); UN Security Council set to name a caretaker Secretary-General (Catherine Pollard expected).",
+ "idly_article": false,
+ "story_id": null,
+ "tags": [],
+ "tag_evidence": "No tag: the cover is a Wikimedia Commons photo by an individual photographer (DesiBoy101), not an institution's own image.",
+ "baseline": "Tamil Nadu item (Annan Seer tender): `python3 -m pipeline.baseline check` run 08:05 IST; used the verified promise item (order of 5 Oct, ₹812 crore, income cap ₹2.5 lakh vs manifesto ₹5 lakh, about 60,000 coins; DT Next). Single-source budget split (Business Standard) not used.",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_Pune_Main_branch.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Bank_of_Maharashtra_Pune_Main_branch.jpg",
+  "licence": "CC BY 4.0",
+  "licence_page": "https://creativecommons.org/licenses/by/4.0/",
+  "author": "DesiBoy101 (own work)",
+  "owner": "DesiBoy101",
+  "date_taken": "2023-06-02",
+  "description": "Bank of Maharashtra Pune Main branch building (Commons category 'Bank of Maharashtra, Pune Main': Lokmangal, Shivajinagar, Pune; also listed as the bank's Pune head office), seen from the road opposite; signboard in Devanagari and English; small, unidentifiable passers-by and traffic at street level",
+  "size": [
+   3998,
+   2248
+  ],
+  "faces": 0,
+  "local": "_work/2026-12-20-hourly-0756/desks/idlynews/bom_main.jpg",
+  "viewed": true,
+  "sha256": "0836941ca1a0f88146edf70b5f301c429c19a02341f7dcebd98ec4128c09d7f8"
+ },
+ "framing": {
+  "photo": "_work/2026-12-20-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+  "framing_output": {
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.6,
+   "faces": 0
+  },
+  "focal": [
+   0.56,
+   0.5
+  ],
+  "zoom": 1.0,
+  "full_bleed": true,
+  "note": "focal nudged right to 0.56 so the English signboard sits whole below the logo"
+ },
+ "credit": "Photo: DesiBoy101 / Wikimedia Commons, CC BY 4.0",
+ "sources": [
+  {
+   "name": "PTI (via The Daily Jagran)",
+   "url": "https://www.thedailyjagran.com/india/news/bank-of-maharashtra-accounts-of-bcci-cm-gram-sadak-yojna-targeted-in-cyberattack-rs-92-crore-siphoned-off-10340585",
+   "confirms": "about ₹92 crore, 14-17 Dec, ₹88 crore CM Gram Sadak Yojana account, ₹3.5 crore BCCI, FIR, bank's 'not expected to have a material impact'"
+  },
+  {
+   "name": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/bcci-maha-govt-lose-rs92-crore-in-4-days-what-bank-of-maharashtra-hacking-exposes-on-backend-security-574548-2026-12-20",
+   "confirms": "₹92.54 crore, 14-17 Dec, ₹88 crore + ₹3.5 crore split, corporate client raised alarm, Pune cyber cell FIR, 19 Dec filing"
+  },
+  {
+   "name": "Zee News (citing India Today, DSP Vivek Misal)",
+   "url": "https://english.zeenews.com/india/article-bcci-account-bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-police-investigation-3165272",
+   "confirms": "police estimate ₹92.54 crore, several corporate accounts incl. BCCI, FIR, filing wording 'A detailed assessment is currently underway'"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/india/news/story/bank-of-maharashtra-cyber-fraud-bcci-corporate-accounts-hit-rs-92-crore-stolen-ntc-vhrw-rpti-2726248-2026-12-20",
+   "confirms": "₹92.54 crore, 14-17 Dec, BCCI among accounts, customer complaint, FIR, bank filing"
+  },
+  {
+   "name": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/pune/bank-of-maharashtra-loses-rs-92-5-crore-in-cybersecurity-attack/articleshow/136884855.cms",
+   "confirms": "₹92.5 crore loss (headline; via idly.news #4159)"
+  },
+  {
+   "name": "India Today",
+   "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19",
+   "confirms": "bank's 19 Dec exchange filing, assessment under way"
+  },
+  {
+   "name": "The Pioneer",
+   "url": "https://dailypioneer.com/business-and-finance/bank-of-maharashtra-reports-cybersecurity-incident-says-operations-unlikely-to-be-affected",
+   "confirms": "19 Dec filing to BSE/NSE under Reg. 30 LODR; no loss figure disclosed"
+  },
+  {
+   "name": "Bar & Bench",
+   "url": "https://www.barandbench.com/news/delhi-court-orders-fir-on-complaint-that-sonia-gandhis-name-was-included-in-voters-roll-before-she-became-citizen",
+   "confirms": "ACJM Vinod Joshi, Rouse Avenue, orders FIR by SHO Tughlak Road; compliance report by 22 Dec; 1980 roll; citizenship 30 Apr 1983; her reply 'politically motivated'"
+  },
+  {
+   "name": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/india/congress-cries-political-vendetta-after-delhi-court-orders-fir-against-sonia-gandhi",
+   "confirms": "court ordered FIR Saturday; 1980 entry three years before citizenship; Jairam Ramesh 'sheer political vendetta of the PM-HM duo'"
+  },
+  {
+   "name": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/act-of-sheer-political-vendetta-by-pm-hm-duo-cong-after-delhi-court-orders-fir-against-sonia/3131212/",
+   "confirms": "court orders FIR; compliance report by 22 Dec; Jairam Ramesh: 'this act of sheer political vendetta'"
+  },
+  {
+   "name": "ThePrint",
+   "url": "https://theprint.in/india/grt-wins-tns-annan-seer-thittam-scheme-tender-quotes-1-paisa-per-8g-gold-coin-for-non-gold-expenses/3131300/",
+   "confirms": "GRT L1 at 1 paisa excluding gold; Titan ₹1,195.83, Malabar ₹1,878.72; IBJA rate; ₹812 crore, about 60,000 beneficiaries; 8 g 22-carat"
+  },
+  {
+   "name": "DT Next",
+   "url": "https://www.dtnext.in/news/tamilnadu/grt-jewellers-wins-top-spot-in-annan-seer-tender-with-one-paisa-quote",
+   "confirms": "GRT first at ₹0.01 excluding gold; Titan ₹1,195.83, Malabar ₹1,878.72"
+  },
+  {
+   "name": "DT Next (baseline)",
+   "url": "https://www.dtnext.in/news/tamilnadu/annan-seer-scheme-tn-invites-bids-for-60000-gold-coins-sarees",
+   "confirms": "60,000 coins; order of 5 Oct; ₹812 crore; income cap ₹2.5 lakh (manifesto ₹5 lakh)"
+  },
+  {
+   "name": "DT Next (PTI)",
+   "url": "https://www.dtnext.in/news/sports/kohli-gill-tons-steer-india-to-2-1-series-clinching-win-vs-sri-lanka",
+   "confirms": "SL 311/5, India 312/1, Gill 172*, Kohli 107*, unbeaten 273, nine wickets, 16 balls to spare, 2-1, Ahmedabad 19 Dec"
+  },
+  {
+   "name": "NDTV Sports",
+   "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/shubman-gill-breaks-world-record-surpasses-virat-kohli-babar-azam-for-historic-first-in-cricket-history-after-172-vs-sri-lanka-12488261",
+   "confirms": "Gill 172* vs Sri Lanka (via idly.news #4143)"
+  },
+  {
+   "name": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/273-run-record-stand-shubman-gill-and-virat-kohli-rewrite-indias-odi-chase-history-with-stunning-partnership/articleshow/136881061.cms",
+   "confirms": "273-run stand (via idly.news #4143)"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know",
+   "confirms": "11 polls; Pollard expected; Guterres ends 31 Dec; two months, extendable; Council meets Monday"
+  },
+  {
+   "name": "DT Next (AP)",
+   "url": "https://www.dtnext.in/news/world/un-security-council-agrees-to-senior-un-official-as-caretaker-after-failing-to-pick-new-leader",
+   "confirms": "Catherine Pollard, Guyana; 11 votes since July; about two months, extendable; Monday formalisation; GA decides; Guterres ends 31 Dec"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "20 Dec 2026",
+ "story_id": null,
+ "format": "special",
+ "sources": [
+  "PTI",
+  "Business Today",
+  "India Today",
+  "Times of India",
+  "Bar & Bench",
+  "The Tribune",
+  "ThePrint",
+  "DT Next",
+  "NDTV Sports",
+  "AP",
+  "Al Jazeera"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Alleged ₹92.5 Crore Cyber Fraud at Bank of Maharashtra; BCCI Among Accounts Hit",
+   "photo": "_work/2026-12-20-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+   "photo_credit": "Photo: DesiBoy101 / Wikimedia Commons, CC BY 4.0",
+   "focal": [
+    0.56,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹92.54 CR",
+   "stat_label": "Alleged Bank of Maharashtra Cyber Fraud, per Pune Police",
+   "bullets": [
+    "Corporate and government accounts hit 14-17 Dec, police say",
+    "Among them: ₹88 crore state roads scheme, ₹3.5 crore BCCI",
+    "Bank: \"not expected to have a material impact\""
+   ],
+   "credit_line": "Sources: PTI, Business Today, India Today, Times of India"
+  },
+  {
+   "type": "detail",
+   "stat": "1980",
+   "stat_label": "Court Orders FIR Over Sonia Gandhi's Alleged 1980 Voter Entry",
+   "bullets": [
+    "Complaint alleges entry before her April 1983 citizenship",
+    "Delhi Police to report to the court by 22 December",
+    "Congress's Jairam Ramesh: \"sheer political vendetta\""
+   ],
+   "credit_line": "Sources: Bar & Bench, ThePrint (PTI), The Tribune"
+  },
+  {
+   "type": "detail",
+   "stat": "1 PAISA",
+   "stat_label": "GRT's Lowest Bid per Gold Coin for Tamil Nadu Brides",
+   "bullets": [
+    "Fee excludes gold; the state pays the IBJA rate",
+    "Titan and Malabar quoted over ₹1,000 a coin",
+    "About 60,000 brides; idly's maths: 480 kg gold, ₹600 fee"
+   ],
+   "credit_line": "idly's maths. Sources: ThePrint, DT Next"
+  },
+  {
+   "type": "detail",
+   "stat": "273*",
+   "stat_label": "Gill-Kohli Stand as India Win Series 2-1 vs Sri Lanka",
+   "bullets": [
+    "Shubman Gill 172*, Virat Kohli 107*; Ahmedabad, 19 Dec",
+    "India chased 312: nine-wicket win, 16 balls to spare"
+   ],
+   "credit_line": "Sources: PTI, NDTV Sports, Times of India"
+  },
+  {
+   "type": "detail",
+   "stat": "11 POLLS",
+   "stat_label": "No New UN Chief Yet; a Caretaker Is Expected",
+   "bullets": [
+    "Guyana's Catherine Pollard expected as caretaker",
+    "António Guterres's term ends on 31 December",
+    "Two months at first, can be extended"
+   ],
+   "credit_line": "Sources: AP, Al Jazeera"
+  }
+ ]
+}
