@@ -1,0 +1,227 @@
+{
+  "slug": "2026-12-20-idlynerd-0756-king-bookings-v2",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-20T02:59:12+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=Z4B68Cmpcg8",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=Z4B68Cmpcg8",
+    "source_url": "https://www.youtube.com/watch?v=Z4B68Cmpcg8",
+    "image_url": "https://i.ytimg.com/vi/Z4B68Cmpcg8/maxresdefault.jpg",
+    "credit": "Image: T-Series (official video)",
+    "organisation": "T-Series",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=Z4B68Cmpcg8: author 'T-Series' https://www.youtube.com/@tseries, title 'They Call Him KING - King Theme | Shah Rukh Khan | Anirudh Ravichander, Heisenberg | Siddharth Anand'",
+      "thumbnail https://i.ytimg.com/vi/Z4B68Cmpcg8/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@tseries",
+    "video_title": "They Call Him KING - King Theme | Shah Rukh Khan | Anirudh Ravichander, Heisenberg | Siddharth Anand"
+  },
+  "faces": [],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      352.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [],
+    "logo_saliency": 0.4,
+    "notes": [
+      "0 face(s) detected"
+    ],
+    "faces_src": [],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 2 known items, 1 needing care (minister-sarathkumar-video-inquiry-2026: alleged); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: T-Series (official video)",
+      "Sources: Sacnilk, Bollywood Hungama, Esquire India",
+      "idly's maths. Sources: Bollywood Hungama, Sacnilk",
+      "idly's maths. Source: Sacnilk, 7:19 AM, 20 Dec"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 84,
+      "lines": 3,
+      "overflow": false,
+      "top": 998,
+      "credit_line": "Image: T-Series (official video)",
+      "slug": "2026-12-20-idlynerd-0756-king-bookings-v2",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 188,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk, Bollywood Hungama, Esquire India",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-0756-king-bookings-v2",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Bollywood Hungama, Sacnilk",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-0756-king-bookings-v2",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Source: Sacnilk, 7:19 AM, 20 Dec",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-0756-king-bookings-v2",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "caption_final": "Shah Rukh Khan's King opens in cinemas on Thursday, 24 December, and its opening-day bookings have climbed fast.\n\nSacnilk's tracker counted 2.12 lakh opening-day tickets sold by 7:19 AM on Sunday, 20 December, or 2.74 lakh including seats blocked by cinemas, worth ₹10.69 crore gross across 7,405 shows. Bollywood Hungama counted 1,79,169 tickets, worth ₹6.48 crore, at 7 AM on Saturday, 19 December.\n\nBollywood Hungama's count rose 71% in 19 hours, from 1,04,988 at 11:46 AM on 18 December to 1,79,169 at 7 AM on 19 December (idly's maths).\n\nSacnilk puts the average opening-day ticket at ₹391, so four tickets come to about ₹1,564. NCR, Mumbai and Bengaluru lead its city chart.\n\nBooked your King tickets for Thursday?\n\nSources: Sacnilk, Bollywood Hungama, Esquire India\n\n#KingMovie #ShahRukhKhan #BoxOffice #Bollywood #idlynerd\n\nImage: T-Series (official video)",
+  "story": {
+    "status": "rendered",
+    "framing": {
+      "mode": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0,
+      "upscale": 1.875,
+      "crop": [
+        352.0,
+        0.0,
+        576.0,
+        720.0
+      ],
+      "band_top": null,
+      "band_height": null,
+      "faces_out": [],
+      "logo_saliency": 1.85,
+      "notes": [
+        "0 face(s) detected"
+      ],
+      "faces_src": [],
+      "frame": "vertical",
+      "out_h": 1350
+    },
+    "upscale": 1.875,
+    "checks": [
+      {
+        "size": 82,
+        "lines": 3,
+        "overflow": false,
+        "text_top": 1213,
+        "fade_start": 730,
+        "solid_from": 1350,
+        "credit_bottom": 1000,
+        "credit_len": 409,
+        "collisions": [],
+        "ui_zone": [],
+        "outside": [],
+        "ui_buttons": [],
+        "orphans": [],
+        "left_edges": {
+          "kicker": 64,
+          "headline": 64,
+          "date": 64
+        },
+        "min_font_px": 30,
+        "truncated": [],
+        "page": "cover",
+        "type": "cover",
+        "zone": "story",
+        "safe": [
+          220,
+          1600
+        ],
+        "scale": 1.0,
+        "photo_h": 1350,
+        "crop": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "credit_line": "Image: T-Series (official video)",
+        "problems": []
+      }
+    ],
+    "file": "story.jpg"
+  }
+}
