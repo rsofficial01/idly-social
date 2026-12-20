@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 2,
+  "overflow": false,
+  "top": 1050,
+  "credit_line": "Image: Maruti Suzuki",
+  "slug": "idlyautomotive-1956-creta-victoris-gap",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-20/idlyautomotive-1956-creta-victoris-gap/01.jpg",
+  "scale": 0.75
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Rushlane, Autopunditz, Cartoq",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-creta-victoris-gap",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlyautomotive-1956-creta-victoris-gap/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Rushlane, Autopunditz, CarDekho",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-creta-victoris-gap",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlyautomotive-1956-creta-victoris-gap/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 164,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Hyundai, CarWale, CarDekho, Rushlane, MotorBeam",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-creta-victoris-gap",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlyautomotive-1956-creta-victoris-gap/04.jpg",
+  "scale": null
+ }
+]

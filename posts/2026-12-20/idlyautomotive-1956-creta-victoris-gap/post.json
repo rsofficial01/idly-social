@@ -1,0 +1,59 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-creta-victoris-gap",
+ "date": "20 Dec 2026",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "sources": [
+  "Rushlane",
+  "Autopunditz",
+  "Cartoq"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Victoris Now Just 862 Behind the Creta",
+   "photo": "_work/2026-12-20-hourly-1956/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Image: Maruti Suzuki",
+   "focal": [
+    0.5,
+    0.55
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "862",
+   "stat_label": "Creta's Lead Over the Victoris, November Dispatches",
+   "bullets": [
+    "Hyundai Creta: 13,875, including the Creta Electric",
+    "Maruti Victoris: 13,013, on sale since September 2025",
+    "Creta still No. 1 among 4.2-4.5 m SUVs"
+   ],
+   "credit_line": "Sources: Rushlane, Autopunditz, Cartoq"
+  },
+  {
+   "type": "detail",
+   "stat": "83%",
+   "stat_label": "Fall in the Creta's Lead Since November 2025",
+   "bullets": [
+    "Nov 2025: 17,344 v 12,300, a 5,044 lead",
+    "Creta down 20% in a year; Victoris up 6%",
+    "Maruti's three midsize SUVs: 25,284 together"
+   ],
+   "credit_line": "idly's maths. Sources: Rushlane, Autopunditz, CarDekho"
+  },
+  {
+   "type": "detail",
+   "stat": "₹10.6 LAKH",
+   "stat_label": "Victoris Starting Price; Creta From ₹10.9 Lakh",
+   "bullets": [
+    "Base Victoris LXi and Creta E, ex-showroom",
+    "Maruti, Hyundai: up to ₹30,000 more from January",
+    "Prices as listed on 20 December 2026"
+   ],
+   "credit_line": "Sources: Hyundai, CarWale, CarDekho, Rushlane, MotorBeam"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "idly_article": false,
+ "idly_article_note": "No idly.news article on this story (API checked 20:05 IST, 20 Dec: automotive list is all global); caption uses a Sources line",
+ "format": "news",
+ "christmas_special": false,
+ "tags": [],
+ "tag_evidence": "No tag: Maruti Suzuki's Instagram handle could not be confirmed on its own site in this run (footer links load by script).",
+ "photo_source": {
+  "page": "https://www.marutisuzuki.com/arena/victoris",
+  "page_title": "Maruti Suzuki Victoris (Maruti Suzuki Arena, official product page), 'Wrap-around design' gallery tile, mobile version",
+  "image_url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:eeb41749-421e-4070-a7ba-490797efc460/as/Mobile-Wrap-around-design.jpg",
+  "licence": "Maruti Suzuki official product image (c) Maruti Suzuki India Ltd, used credited for news",
+  "author": "Maruti Suzuki India Ltd",
+  "owner": "Maruti Suzuki India Ltd",
+  "description": "Studio render/photo: overhead rear three-quarter view of a blue Victoris with black roof, VICTORIS badges on the tailgate, plain light-grey background; no people, no plate, no watermark",
+  "viewed": true,
+  "faces": 0,
+  "size": [
+   1440,
+   2560
+  ],
+  "sha256": "8d2c39afeaedaa23f536121f4902477698cf59e7fb380ee61177ef94d431aa8a"
+ },
+ "framing": {
+  "tool": "python3 -m pipeline.framing ms-arena-11.jpg frame -> ok, focal [0.5,0.5], zoom 1.0, upscale 0.75 (downscaled, no enlargement), faces 0",
+  "used": {
+   "photo": "_work/2026-12-20-hourly-1956/desks/idlyautomotive/frame/cover_source.png",
+   "focal": [
+    0.5,
+    0.55
+   ],
+   "zoom": 1.0,
+   "crop": [
+    0,
+    508,
+    1440,
+    1800
+   ],
+   "sha256": "6c124fd318ce4e6a77a6d2088a56c0fd8110b79f006a971eee246f76b40bfa60",
+   "note": "focal y set by hand (cardkit_crop maths): car bbox (source 62-1313 x 689-1810) maps to x 46-985, y 136-976 of 1350; logo is y ~50-115 at x ~490-590; 2-line 100 px headline top at y 1050"
+  }
+ },
+ "credit": "Image: Maruti Suzuki",
+ "sources": [
+  {
+   "name": "Rushlane",
+   "url": "https://www.rushlane.com/amp/4-2m-to-4-5m-suv-sales-nov-2026-creta-victoris-seltos-vitara-sierra-12563680.html",
+   "confirms": "19 Dec 2026: Nov 2026 Creta/EV 13,875 (Nov 2025 17,344), Victoris 13,013 (12,300), Grand Vitara 10,252, e Vitara 2,019; Creta leads Victoris by 862, was 5,044"
+  },
+  {
+   "name": "Autopunditz",
+   "url": "https://www.autopunditz.com/post/maruti-suzuki-sales-november-2026-1-89-lakh-units-dispatched-dzire-and-swift-lead",
+   "confirms": "Victoris 13,013 (Nov 2025 12,300, +6%), Grand Vitara 10,252, eVitara 2,019, Nov 2026 dispatches"
+  },
+  {
+   "name": "Cartoq",
+   "url": "https://www.cartoq.com/car-news/hyundai-top-10-selling-cars-november/",
+   "confirms": "Creta 13,875 units in November 2026 (11th overall)"
+  },
+  {
+   "name": "Cartoq",
+   "url": "https://www.cartoq.com/car-news/mahindra-scorpio-outsells-hyundai-creta-november-2026",
+   "confirms": "Creta 13,875 in Nov 2026; Creta 17,344 in Nov 2025"
+  },
+  {
+   "name": "Rushlane (Nov 2025)",
+   "url": "https://www.rushlane.com/suv-sales-4-2m-4-4m-nov-2025-creta-victoris-vitara-hyryder-seltos-12536377.html",
+   "confirms": "Nov 2025: Creta 17,344, Victoris 12,300"
+  },
+  {
+   "name": "CarDekho (Nov 2025)",
+   "url": "https://www.cardekho.com/india-car-news/hyundai-creta-remains-the-bestselling-compact-suv-in-november-2025-followed-by-the-maruti-victoris-and-maruti-grand-vitara-35450.htm",
+   "confirms": "Nov 2025: Creta led, Victoris second"
+  },
+  {
+   "name": "Maruti Suzuki",
+   "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2025/september/maruti-suzuki-launches-the-all-new-victoris",
+   "confirms": "Victoris launched 3 Sept 2025; sales from 22 Sept 2025 (prices release)"
+  },
+  {
+   "name": "Hyundai",
+   "url": "https://www.hyundai.com/in/en/find-a-car/creta/price",
+   "confirms": "Creta from Rs 10.90 lakh (page text Rs 10,90,700; variant table E petrol MT Rs 10,95,700), ex-showroom"
+  },
+  {
+   "name": "CarWale",
+   "url": "https://www.carwale.com/hyundai-cars/creta/price-in-chennai/",
+   "confirms": "Creta E petrol MT ex-showroom Rs 10,95,700"
+  },
+  {
+   "name": "CarWale",
+   "url": "https://www.carwale.com/maruti-suzuki-cars/victoris/",
+   "confirms": "Victoris LXi from Rs 10.60 lakh ex-showroom, as of December 2026"
+  },
+  {
+   "name": "CarDekho",
+   "url": "https://www.cardekho.com/maruti/victoris",
+   "confirms": "Victoris LXI from Rs 10.60 lakh ex-showroom, as of December 2026"
+  },
+  {
+   "name": "Autocar India",
+   "url": "https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626",
+   "confirms": "Maruti: select models up to Rs 30,000 from Jan 2027; Hyundai: entire line-up up to Rs 30,000 from Jan 2027"
+  },
+  {
+   "name": "MotorBeam",
+   "url": "https://www.motorbeam.com/hyundai-car-price-hike-january-2027/",
+   "confirms": "Hyundai up to Rs 30,000 from January 2027"
+  },
+  {
+   "name": "CarWale",
+   "url": "https://www.carwale.com/news/maruti-suzuki-to-raise-prices-by-up-to-rs-30000-from-january/",
+   "confirms": "Maruti up to Rs 30,000 from January"
+  }
+ ],
+ "idly_maths": {
+  "lead_nov_2026": "13,875 - 13,013 = 862",
+  "lead_nov_2025": "17,344 - 12,300 = 5,044",
+  "lead_shrink": "(5,044 - 862) / 5,044 = 82.9% -> 83%",
+  "creta_yoy": "(13,875 - 17,344) / 17,344 = -20.0%",
+  "victoris_yoy": "(13,013 - 12,300) / 12,300 = +5.8% -> 6%",
+  "maruti_three": "13,013 + 10,252 + 2,019 = 25,284"
+ }
+}
