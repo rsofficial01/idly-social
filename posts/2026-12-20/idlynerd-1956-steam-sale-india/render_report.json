@@ -1,0 +1,80 @@
+[
+ {
+  "size": 90,
+  "lines": 3,
+  "overflow": false,
+  "top": 980,
+  "credit_line": "Image: Electronic Arts",
+  "slug": "idlynerd-1956-steam-sale-india",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-20/idlynerd-1956-steam-sale-india/01.jpg",
+  "scale": 1.0
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Steam India prices, 20 Dec. Sources: Steam, Gamingnation",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-steam-sale-india",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlynerd-1956-steam-sale-india/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Steam India prices, 20 Dec. Sources: Steam, Gamingnation",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-steam-sale-india",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlynerd-1956-steam-sale-india/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 316,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Steam, Gamingnation, PC Gamer",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-steam-sale-india",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlynerd-1956-steam-sale-india/04.jpg",
+  "scale": null
+ }
+]

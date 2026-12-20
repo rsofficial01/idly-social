@@ -1,0 +1,83 @@
+{
+ "idly_article": false,
+ "story_id": null,
+ "format": "list",
+ "christmas_special": false,
+ "credit": "Image: Electronic Arts",
+ "photo_source": {
+  "page": "https://store.steampowered.com/app/1328670/",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_9e91250917cdf701007d623387a65c1119b038fe.1920x1080.jpg",
+  "licence": "Official in-game screenshot of Mass Effect Legendary Edition, published by Electronic Arts as store media on its own Steam store page; editorial use with credit 'Image: Electronic Arts'. In-game render: no real people, no lettering or logo, no watermark.",
+  "author": "Electronic Arts (BioWare)",
+  "owner": "Electronic Arts",
+  "size": "1920x1080",
+  "faces": 0,
+  "viewed": true,
+  "sha256": "d76c9fd946b07fa41fc1bce742ec55b526b1399612bbb57db515c10ca18fabf6",
+  "local": "_work/2026-12-20-hourly-1956/desks/idlynerd/photos/me6.jpg",
+  "description": "A Reaper, the series' giant squid-like alien machine, firing a red beam over a glowing pink grid; a second alien ship and debris in a pink-purple sky"
+ },
+ "framing": {
+  "pre_crop": "plain crop (no compositing) of the 1920x1080 source to x 800-1664, full height (864x1080 = 4:5), so the Reaper's spire sits left of the centred logo box (x 330-750) and the logo sits on clear pink sky",
+  "crop_file": "_work/2026-12-20-hourly-1956/desks/idlynerd/photos/me6_crop_800.png",
+  "photo": "_work/2026-12-20-hourly-1956/desks/idlynerd/frame_me6_800/cover_source.png",
+  "focal": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 1.25,
+  "faces": 0,
+  "note": "enlarged and sharpened (pipeline.framing ok)"
+ },
+ "sources": [
+  {
+   "name": "Steam (India store, cc=in), checked 20:36-20:41 IST 20 Dec",
+   "url": "https://store.steampowered.com/app/1328670/",
+   "confirms": "Mass Effect LE ₹2,999 -> ₹299 (90%)"
+  },
+  {
+   "name": "Steam",
+   "url": "https://store.steampowered.com/app/1693980/",
+   "confirms": "Dead Space ₹2,999 -> ₹299 (90%)"
+  },
+  {
+   "name": "Steam",
+   "url": "https://store.steampowered.com/app/397540/",
+   "confirms": "Borderlands 3 ₹2,990 -> ₹299 (90%)"
+  },
+  {
+   "name": "Steam",
+   "url": "https://store.steampowered.com/app/1238840/",
+   "confirms": "Battlefield 1 ₹2,499 -> ₹124 (95%)"
+  },
+  {
+   "name": "Steam",
+   "url": "https://store.steampowered.com/app/1145360/",
+   "confirms": "Hades ₹1,100 -> ₹275 (75%)"
+  },
+  {
+   "name": "Steam",
+   "url": "https://store.steampowered.com/app/620/",
+   "confirms": "Portal 2 ₹509 -> ₹102 (80%)"
+  },
+  {
+   "name": "Gamingnation (Steam India read, 18 Dec 5:22-5:29 PM IST)",
+   "url": "https://gamingnation.in/steam-winter-sale-games-under-500/",
+   "confirms": "all six prices, same figures; offers end 4 January 2027"
+  },
+  {
+   "name": "Gamingnation",
+   "url": "https://gamingnation.in/next-steam-sale-india/",
+   "confirms": "sale ends 10 AM Pacific 4 Jan = 11:30 PM IST"
+  },
+  {
+   "name": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
+   "confirms": "Steam Winter Sale 17 Dec 2026 to 4 Jan 2027"
+  }
+ ],
+ "tags": [],
+ "tag_evidence": "No tag: EA's India handle not confirmed on EA's own site tonight; never tag people.",
+ "maths": "299+299+299+124+275+102 = 1,398; 2,999+2,999+2,990+2,499+1,100+509 = 13,096; saving 11,698 = 89.3%"
+}

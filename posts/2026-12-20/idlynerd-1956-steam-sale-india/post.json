@@ -1,0 +1,59 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-1956-steam-sale-india",
+ "date": "20 Dec 2026",
+ "story_id": null,
+ "idly_article": false,
+ "format": "list",
+ "sources": [
+  "Steam",
+  "Gamingnation",
+  "PC Gamer"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Mass Effect, Dead Space and Borderlands 3 Drop to ₹299, 90% Off",
+   "photo": "_work/2026-12-20-hourly-1956/desks/idlynerd/frame_me6_800/cover_source.png",
+   "photo_credit": "Image: Electronic Arts",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "90%",
+   "stat_label": "Off Mass Effect, Dead Space and Borderlands 3",
+   "bullets": [
+    "Mass Effect Legendary Edition: ₹2,999 to ₹299",
+    "Dead Space: ₹2,999 to ₹299",
+    "Borderlands 3: ₹2,990 to ₹299"
+   ],
+   "credit_line": "Steam India prices, 20 Dec. Sources: Steam, Gamingnation"
+  },
+  {
+   "type": "detail",
+   "stat": "₹124",
+   "stat_label": "Battlefield 1: 95% Off, Deepest of the Six",
+   "bullets": [
+    "Battlefield 1: ₹2,499 to ₹124",
+    "Hades: ₹1,100 to ₹275, 75% off",
+    "Portal 2: ₹509 to ₹102, 80% off"
+   ],
+   "credit_line": "Steam India prices, 20 Dec. Sources: Steam, Gamingnation"
+  },
+  {
+   "type": "detail",
+   "stat": "₹1,398",
+   "stat_label": "All Six Games Together, Against ₹13,096 Full Price",
+   "bullets": [
+    "A saving of ₹11,698, or 89%",
+    "Sale ends 4 Jan, 10 AM PT (11:30 PM IST)",
+    "Prices as listed on Steam India, 20 Dec"
+   ],
+   "credit_line": "idly's maths. Sources: Steam, Gamingnation, PC Gamer"
+  }
+ ]
+}
