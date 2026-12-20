@@ -1,0 +1,227 @@
+{
+  "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore-r2",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-20T14:52:24+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=X1aFkAkFASk",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=X1aFkAkFASk",
+    "source_url": "https://www.youtube.com/watch?v=X1aFkAkFASk",
+    "image_url": "https://i.ytimg.com/vi/X1aFkAkFASk/maxresdefault.jpg",
+    "credit": "Image: Marvel Entertainment (official video)",
+    "organisation": "Marvel Entertainment",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=X1aFkAkFASk: author 'Marvel Entertainment' https://www.youtube.com/@marvel, title 'Avengers: Doomsday | Special Look | In Theaters December 18'",
+      "thumbnail https://i.ytimg.com/vi/X1aFkAkFASk/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@marvel",
+    "video_title": "Avengers: Doomsday | Special Look | In Theaters December 18"
+  },
+  "faces": [],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      352.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [],
+    "logo_saliency": 0.56,
+    "notes": [
+      "0 face(s) detected"
+    ],
+    "faces_src": [],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 6 known items, 3 needing care (gim-2019-committed: disputed, gim-2019-realised: single_source, minister-sarathkumar-video-inquiry-2026: alleged); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Marvel Entertainment (official video)",
+      "Sources: Sacnilk, Koimoi, Cinema Express, Zee Business",
+      "idly's maths. Source: Sacnilk live estimate, 7:03 PM, 20 Dec",
+      "idly's maths. Sources: Koimoi, Bollywood Hungama, Sacnilk, Zee Business"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 74,
+      "lines": 3,
+      "overflow": false,
+      "top": 1028,
+      "credit_line": "Image: Marvel Entertainment (official video)",
+      "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore-r2",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 204,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk, Koimoi, Cinema Express, Zee Business",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore-r2",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Source: Sacnilk live estimate, 7:03 PM, 20 Dec",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore-r2",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 188,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Koimoi, Bollywood Hungama, Sacnilk, Zee Business",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore-r2",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "caption_final": "Avengers: Doomsday has crossed ₹300 crore net at the Indian box office in four days. Sacnilk's live estimate at 7:03 PM on Sunday, 20 December, puts it at ₹347.86 crore net (₹413.32 crore gross), with ₹71.71 crore net from Sunday alone. Zee Business's live estimate is ₹343.23 crore net, and Koimoi put Thursday to Saturday at ₹272.5 crore net. Sunday's figures are live estimates, not final numbers.\n\nMost of the money has come from English shows: ₹198.87 crore net, or 57%, against ₹117.20 crore (34%) in Hindi, ₹19.45 crore in Tamil and ₹12.34 crore in Telugu, in Sacnilk's four-day split (the percentages are idly's maths).\n\nAvengers: Endgame made ₹373.22 crore net in India in its whole original 2019 run (Koimoi; Bollywood Hungama lists the same total). By idly's maths, Doomsday is about ₹25-30 crore short of that after four days.\n\nHave you watched Doomsday yet?\n\nSources: Sacnilk, Koimoi, Zee Business, Bollywood Hungama, Cinema Express\n\n#AvengersDoomsday #Marvel #BoxOffice #MCU #idlynerd\n\nImage: Marvel Entertainment (official video)",
+  "story": {
+    "status": "rendered",
+    "framing": {
+      "mode": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0,
+      "upscale": 1.875,
+      "crop": [
+        352.0,
+        0.0,
+        576.0,
+        720.0
+      ],
+      "band_top": null,
+      "band_height": null,
+      "faces_out": [],
+      "logo_saliency": 0.48,
+      "notes": [
+        "0 face(s) detected"
+      ],
+      "faces_src": [],
+      "frame": "vertical",
+      "out_h": 1350
+    },
+    "upscale": 1.875,
+    "checks": [
+      {
+        "size": 72,
+        "lines": 3,
+        "overflow": false,
+        "text_top": 1244,
+        "fade_start": 730,
+        "solid_from": 1350,
+        "credit_bottom": 1000,
+        "credit_len": 586,
+        "collisions": [],
+        "ui_zone": [],
+        "outside": [],
+        "ui_buttons": [],
+        "orphans": [],
+        "left_edges": {
+          "kicker": 64,
+          "headline": 64,
+          "date": 64
+        },
+        "min_font_px": 30,
+        "truncated": [],
+        "page": "cover",
+        "type": "cover",
+        "zone": "story",
+        "safe": [
+          220,
+          1600
+        ],
+        "scale": 1.0,
+        "photo_h": 1350,
+        "crop": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "credit_line": "Image: Marvel Entertainment (official video)",
+        "problems": []
+      }
+    ],
+    "file": "story.jpg"
+  }
+}
