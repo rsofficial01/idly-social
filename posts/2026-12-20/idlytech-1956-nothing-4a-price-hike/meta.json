@@ -1,0 +1,74 @@
+{
+ "photo_source": {
+  "page": "https://in.nothing.tech/products/phone-4a",
+  "page_note": "Nothing's own Phone (4a) product page (maker's official imagery, served from Nothing's Sanity CDN). Label on the phone back reads 'phone (4a) MODEL: A069 NOTHING TECHNOLOGY LIMITED'.",
+  "image_url": "https://cdn.sanity.io/images/gtd4w1cq/production/ad45e998979b96c2851122dcc79af33dafebd26f-4096x2305.jpg",
+  "licence": "Maker's own official product image, credited 'Image: Nothing'",
+  "author": "Nothing",
+  "owner": "Nothing Technology Limited",
+  "size": [
+   4096,
+   2305
+  ],
+  "viewed": true,
+  "downloaded_with": "dl.py (faces 0, 4096x2305)",
+  "sha256": "3bd9a71e84e85071546ea7da3596c0ef597c325208421a14cdb4946fe651189b",
+  "what_it_shows": "Back of a pink Phone (4a), angled, on a plain light-grey background; no people, no lettering, no watermark.",
+  "alternatives_rejected": "PR Newswire key art (G2G3 FIX: dot-matrix wordmark under the logo, 1.84x soft); Wikimedia Commons File:Nothing_Phone_4a.jpg (CC0; white phone fills the frame, headline on white back, other brands' boxes behind)."
+ },
+ "framing": {
+  "tool": "pipeline.framing",
+  "photo": "_work/2026-12-20-hourly-1956/desks/idlytech/frame_ad45e998/cover_source.png",
+  "planned_focal": [
+   0.5,
+   0.5
+  ],
+  "used_focal": [
+   0.49,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 0.586,
+  "faces": 0,
+  "note": "focal x 0.49 centres the phone in the 4:5 crop; no enlargement"
+ },
+ "sources": [
+  {
+   "name": "Inc42",
+   "url": "https://inc42.com/buzz/nothing-joins-smartphone-price-hike-wave-raises-rates-by-%E2%82%B92000/",
+   "confirms": "₹2,000 hike on all (4a)/(4a) Pro variants from 23 Dec; new prices; base old prices ₹44,999/₹54,999; notice to retail partners; new stock only; memory-cost context; Samsung M/F and Redmi Pad 2 Pro hikes in December"
+  },
+  {
+   "name": "PTI (The Hans India)",
+   "url": "https://www.thehansindia.com/amp/tech/nothing-phone-4a-4a-pro-prices-hiked-by-rs-2000-in-india-from-december-23-find-details-1152600",
+   "confirms": "full six-variant old/new table; MOP applies to new stock from 23 Dec; existing stock may stay at old price; Samsung M/F (7 Dec) and Redmi Pad 2 Pro (16 Dec) hikes"
+  },
+  {
+   "name": "Gizbot",
+   "url": "https://www.gizbot.com/mobile/news/nothing-phone-4a-4a-pro-price-hike-india-december-23-new-prices-130479.html",
+   "confirms": "full six-variant table; not announced publicly; launch prices ₹31,999/₹39,999 in March; memory-chip cost explanation"
+  },
+  {
+   "name": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/nothing-phone-4a-phone-4a-pro-launched-in-india-price-starts-at-just-rs-31999-519280-2026-03-05",
+   "confirms": "5 Mar 2026 India launch; (4a) 8+128 from ₹31,999, (4a) Pro 8+128 from ₹39,999 (list prices, bank offers separate)"
+  },
+  {
+   "name": "91mobiles",
+   "url": "https://www.91mobiles.com/hub/nothing-phone-4a-series-launched-india-price-specifications/",
+   "confirms": "launch prices ₹31,999 (8+128) for (4a)"
+  },
+  {
+   "name": "Flipkart",
+   "url": "https://www.flipkart.com/search?q=nothing%20phone%204a%208gb%20128gb",
+   "confirms": "Phone (4a) 8GB/128GB listed at ₹44,999 on 20 Dec 2026 (not linked in the post)"
+  }
+ ],
+ "tags": [],
+ "tag_evidence": "No tag. Nothing's Instagram is https://www.instagram.com/nothing (linked in the footer of https://in.nothing.tech/), but its verified badge could not be checked (instagram.com returned 429), so no tag is added.",
+ "format": "news",
+ "price_went_up_post": true,
+ "christmas_special": false,
+ "idly_article": false,
+ "story_id": null
+}

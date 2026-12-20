@@ -1,0 +1,59 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1956-nothing-4a-price-hike",
+ "date": "20 Dec 2026",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "sources": [
+  "Inc42",
+  "PTI",
+  "Gizbot"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "From 23 Dec, Base Nothing Phone (4a) Costs ₹15,000 More Than at Launch",
+   "photo": "_work/2026-12-20-hourly-1956/desks/idlytech/frame_ad45e998/cover_source.png",
+   "photo_credit": "Image: Nothing",
+   "focal": [
+    0.49,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹46,999",
+   "stat_label": "Phone (4a) 8GB+128GB From Wednesday, 23 Dec",
+   "bullets": [
+    "Before 23 Dec: ₹44,999 on Flipkart (20 Dec)",
+    "Every (4a) and (4a) Pro variant: ₹2,000 more",
+    "(4a) Pro 8GB+128GB: ₹54,999 to ₹56,999"
+   ],
+   "credit_line": "Sources: Inc42, PTI, Gizbot, Flipkart"
+  },
+  {
+   "type": "detail",
+   "stat": "+47%",
+   "stat_label": "Phone (4a) Price Since Its March Launch",
+   "bullets": [
+    "5 March launch: ₹31,999 for 8GB+128GB",
+    "From 23 December: ₹46,999, up ₹15,000",
+    "(4a) Pro: ₹39,999 to ₹56,999, up 42.5%"
+   ],
+   "credit_line": "idly's maths. Sources: Business Today, 91mobiles, Inc42, PTI"
+  },
+  {
+   "type": "detail",
+   "stat": "23 DEC",
+   "stat_label": "When Nothing's New Prices Start",
+   "bullets": [
+    "Set in Nothing's notice to retailers, not announced publicly",
+    "Only for stock shops buy from 23 December",
+    "Nothing gave no reason; reports cite memory-chip costs"
+   ],
+   "credit_line": "Sources: Inc42, PTI, Gizbot"
+  }
+ ]
+}

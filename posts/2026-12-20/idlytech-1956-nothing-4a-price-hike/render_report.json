@@ -1,0 +1,80 @@
+[
+ {
+  "size": 80,
+  "lines": 3,
+  "overflow": false,
+  "top": 1010,
+  "credit_line": "Image: Nothing",
+  "slug": "idlytech-1956-nothing-4a-price-hike",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-20/idlytech-1956-nothing-4a-price-hike/01.jpg",
+  "scale": 0.586
+ },
+ {
+  "stat": 248,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Inc42, PTI, Gizbot, Flipkart",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-nothing-4a-price-hike",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlytech-1956-nothing-4a-price-hike/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Business Today, 91mobiles, Inc42, PTI",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-nothing-4a-price-hike",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlytech-1956-nothing-4a-price-hike/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Inc42, PTI, Gizbot",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-nothing-4a-price-hike",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlytech-1956-nothing-4a-price-hike/04.jpg",
+  "scale": null
+ }
+]
