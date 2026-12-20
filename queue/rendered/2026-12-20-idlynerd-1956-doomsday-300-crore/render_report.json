@@ -1,0 +1,201 @@
+{
+  "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-20T14:48:44+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=Grd_L0JjeOk",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=qfp8ZMglYvQ",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=Fg0jyss_YnU",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "source_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "image_url": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/maxresdefault.jpg",
+    "credit": "Image: Marvel Entertainment (official trailer)",
+    "organisation": "Marvel Entertainment",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=Wb8Tq_HD4E8: author 'Marvel Entertainment' https://www.youtube.com/@marvel, title 'Avengers: Doomsday | Final Trailer | In Theaters December 18'",
+      "thumbnail https://i.ytimg.com/vi/Wb8Tq_HD4E8/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@marvel",
+    "video_title": "Avengers: Doomsday | Final Trailer | In Theaters December 18"
+  },
+  "faces": [
+    [
+      559.8,
+      125.9,
+      144.0,
+      172.2,
+      0.775
+    ]
+  ],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.4936,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      344.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [
+      [
+        372,
+        197,
+        707,
+        598
+      ]
+    ],
+    "logo_saliency": 0.73,
+    "notes": [
+      "1 face(s) detected"
+    ],
+    "faces_src": [
+      [
+        559.8,
+        125.9,
+        144.0,
+        172.2,
+        0.775
+      ]
+    ],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 5 known items, 2 needing care (gim-2019-committed: disputed, gim-2019-realised: single_source); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Marvel Entertainment (official trailer)",
+      "Sources: Sacnilk, Koimoi, Cinema Express, Zee Business",
+      "idly's maths. Source: Sacnilk live estimate, 7:03 PM, 20 Dec",
+      "idly's maths. Sources: Koimoi, Bollywood Hungama, Sacnilk, Zee Business"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 92,
+      "lines": 3,
+      "overflow": false,
+      "top": 974,
+      "credit_line": "Image: Marvel Entertainment (official trailer)",
+      "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 204,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk, Koimoi, Cinema Express, Zee Business",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Source: Sacnilk live estimate, 7:03 PM, 20 Dec",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 188,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Koimoi, Bollywood Hungama, Sacnilk, Zee Business",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-20-idlynerd-1956-doomsday-300-crore",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "caption_final": "Avengers: Doomsday has crossed ₹300 crore net at the Indian box office in four days. Sacnilk's live estimate at 7:03 PM on Sunday, 20 December, puts it at ₹347.86 crore net (₹413.32 crore gross), with ₹71.71 crore net from Sunday alone. Zee Business's live estimate is ₹343.23 crore net, and Koimoi put Thursday to Saturday at ₹272.5 crore net. Sunday's figures are live estimates, not final numbers.\n\nMost of the money has come from English shows: ₹198.87 crore net, or 57%, against ₹117.20 crore (34%) in Hindi, ₹19.45 crore in Tamil and ₹12.34 crore in Telugu, in Sacnilk's four-day split (the percentages are idly's maths).\n\nAvengers: Endgame made ₹373.22 crore net in India in its whole original 2019 run (Koimoi; Bollywood Hungama lists the same total). By idly's maths, Doomsday is about ₹25-30 crore short of that after four days.\n\nHave you watched Doomsday yet?\n\nSources: Sacnilk, Koimoi, Zee Business, Bollywood Hungama, Cinema Express\n\n#AvengersDoomsday #Marvel #BoxOffice #MCU #idlynerd\n\nImage: Marvel Entertainment (official trailer)",
+  "story": {
+    "status": "skipped",
+    "reasons": [
+      "framing: vertical: no crop keeps every face inside y 380-880 and clear of the edges"
+    ],
+    "file": null
+  }
+}
