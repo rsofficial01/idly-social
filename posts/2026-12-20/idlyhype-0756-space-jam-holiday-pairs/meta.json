@@ -1,0 +1,137 @@
+{
+ "idly_article": false,
+ "account": "idlyhype",
+ "format": "christmas",
+ "special": "Christmas special: holiday releases at Indian retail (idlyhype 2 of 4)",
+ "tags": [],
+ "tag_evidence": "No tag: no Jordan/Nike Instagram handle is linked on the Nike newsroom release or the Nike launch page checked today, so none is confirmed on the brand's own page.",
+ "photo_source": {
+  "page": "https://www.nike.com/gb/launch/t/air-jordan-11-retro-og-space-jam-black-and-varsity-royal",
+  "image_url": "https://static.nike.com/a/images/w_2880,c_limit,q_100,f_jpg,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/1ef86e86-54a9-4aa5-bb2f-41bc982b5256/air-jordan-11-retro-og-space-jam-black-and-varsity-royal-ct8012-900-release-date.jpg",
+  "licence": "Nike's own official product imagery for the Air Jordan 11 Retro OG 'Space Jam' (brand imagery, editorial use), credited Image: Nike",
+  "author": "Nike",
+  "owner": "Nike (Jordan Brand)",
+  "size": [
+   2880,
+   3600
+  ],
+  "viewed": true,
+  "faces": 0,
+  "description": "Studio product shot of a pair of Air Jordan 11 Retro OG 'Space Jam' (CT8012-900), three-quarter front view, on Nike's own light grey product background (Nike CDN underlay, same as nike.com product pages); native resolution 2880x3600; no people, no watermark",
+  "local": "_work/2026-12-20-hourly-0756/desks/idlyhype/spacejam_pair_grey.jpg",
+  "sha256": "30f7f64e71b772f3d21548d4eab83a3a7559683c6d2cec4a4588c547a4e2fcfa"
+ },
+ "framing": {
+  "tool": "python3 -m pipeline.framing",
+  "photo": "_work/2026-12-20-hourly-0756/desks/idlyhype/frame_grey/cover_source.png",
+  "planned": {
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.38,
+   "faces": 0
+  },
+  "used": {
+   "focal": [
+    0.5085,
+    1.0
+   ],
+   "zoom": 1.08
+  },
+  "why": "lifts the pair to about y 426-967 of 1350, clear of the logo and of the headline text, sides kept whole"
+ },
+ "sources": [
+  {
+   "name": "Nike newsroom",
+   "url": "https://about.nike.com/en/newsroom/releases/jordan-brand-celebrates-30-years-of-space-jam-inspiring-a-new-generation-to-reach-for-greatness",
+   "confirms": "Jordan Brand celebrates 30 years of Space Jam with a collection including the AJ11 Retro OG"
+  },
+  {
+   "name": "Complex",
+   "url": "https://www.complex.com/sneakers/a/victor-deng/air-jordan-11-space-jam-2026-retro-everything-you-need-to-know",
+   "confirms": "30th anniversary of Space Jam; return of Michael Jordan's AJ11 colourway from the 1996 film; style CT8012-900"
+  },
+  {
+   "name": "Nike launch page",
+   "url": "https://www.nike.com/gb/launch/t/air-jordan-11-retro-og-space-jam-black-and-varsity-royal",
+   "confirms": "AJ11 Retro OG 'Space Jam', black and varsity royal, CT8012-900"
+  },
+  {
+   "name": "Superkicks",
+   "url": "https://www.superkicks.in/products/jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
+   "confirms": "AJ11 'Space Jam' CT8012-900 ₹20,295 MRP, inclusive of all taxes (checked 20 Dec 08:17 IST)"
+  },
+  {
+   "name": "VegNonVeg",
+   "url": "https://www.vegnonveg.com/products/jordan-air-jordan-11-retro-multi-colorvarsity-royal-white-black",
+   "confirms": "AJ11 'Space Jam' ₹20,295, 'MRP Inclusive Of All Taxes' (checked 20 Dec 08:17 IST)"
+  },
+  {
+   "name": "Superkicks",
+   "url": "https://www.superkicks.in/products/jordan-air-jordan-3-retro-not-nice-list-black-black-challenge-red-off-noir",
+   "confirms": "AJ3 'Not Nice List' IF4396-001 ₹19,295 MRP incl. taxes"
+  },
+  {
+   "name": "VegNonVeg",
+   "url": "https://www.vegnonveg.com/products/jordan-air-jordan-3-retro-og-blackchallenge-red-off-noir",
+   "confirms": "AJ3 Retro OG 'Not Nice List' ₹19,295 MRP incl. all taxes; listed on its Christmas 2026 page"
+  },
+  {
+   "name": "Sneaker Freaker",
+   "url": "https://www.sneakerfreaker.com/releases/air-jordan-3-not-nice-IF4396-001-price-buy-release-date",
+   "confirms": "AJ3 'Not Nice' is for 'the people who end up on the wrong side of St Nick's list'; Christmas-themed releases"
+  },
+  {
+   "name": "Sneaker News",
+   "url": "https://sneakernews.com/2026/07/21/air-jordan-3-not-nice-if4396-001/",
+   "confirms": "AJ3 'Not Nice' IF4396-001 is one of Jordan's seasonal holiday retros alongside the AJ3 'Santa'"
+  },
+  {
+   "name": "Superkicks",
+   "url": "https://www.superkicks.in/products/adidas-pw-adistar-jellyfish-auburn-timber-yellow",
+   "confirms": "Pharrell x adidas Adistar Jellyfish ₹29,999 MRP incl. taxes"
+  },
+  {
+   "name": "VegNonVeg",
+   "url": "https://www.vegnonveg.com/products/adidas-originals-x-pharrell-williams-adistar-jellyfish-auburntimber-yellow_1",
+   "confirms": "adidas Originals x Pharrell Williams Adistar Jellyfish ₹29,999 MRP incl. all taxes"
+  },
+  {
+   "name": "Superkicks",
+   "url": "https://www.superkicks.in/products/puma-x-represent-deviate-nitro-elite-4-alpine-snow-puma-black",
+   "confirms": "Puma x Represent Deviate Nitro Elite 4 ₹21,999 MRP incl. taxes"
+  },
+  {
+   "name": "VegNonVeg",
+   "url": "https://www.vegnonveg.com/products/puma-x-represent-deviate-nitro-elite-4-alpine-snowpuma-black",
+   "confirms": "Puma x Represent Deviate Nitro Elite 4 ₹21,999 MRP incl. all taxes"
+  },
+  {
+   "name": "Dawntown",
+   "url": "https://www.dawntown.co.in/products/nike-air-jordan-3-retro-not-nice",
+   "confirms": "AJ3 Retro 'Not Nice' IF4396-001, UK 9 ₹22,299 (price varies by size, ₹19,199-₹28,799); checked 20 Dec 08:27 IST"
+  },
+  {
+   "name": "Hype Elixir",
+   "url": "https://hypeelixir.com/products/nike-air-jordan-3-retro-not-nice",
+   "confirms": "AJ3 Retro 'Not Nice' IF4396-001, UK 9 ₹22,790 (₹22,590-₹29,690 by size); checked 20 Dec 08:27 IST"
+  },
+  {
+   "name": "Hype Elixir about page",
+   "url": "https://hypeelixir.com/pages/about-us",
+   "confirms": "'Hype Elixir source pairs & apparels from the secondary resell market'"
+  },
+  {
+   "name": "Superkicks product data",
+   "url": "https://www.superkicks.in/products/jordan-air-jordan-3-retro-not-nice-list-black-black-challenge-red-off-noir.js",
+   "confirms": "UK sizes 7-11 all available at ₹19,295 (Size (UK)), checked 20 Dec 08:22 IST"
+  },
+  {
+   "name": "Dawntown / Hype Elixir search",
+   "url": "https://www.dawntown.co.in/products/air-jordan-11-retro-space-jam-2016",
+   "confirms": "Dawntown lists only the 2016 Space Jam 11 (₹49,999); Hype Elixir lists only the 'Magic Ball' Space Jam 11; neither lists CT8012-900 (search checked 08:27 IST)"
+  }
+ ]
+}

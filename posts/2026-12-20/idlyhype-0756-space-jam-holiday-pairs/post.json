@@ -1,0 +1,74 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-space-jam-holiday-pairs",
+ "date": "20 Dec 2026",
+ "story_id": null,
+ "format": "christmas",
+ "sources": [
+  "Nike",
+  "Complex",
+  "Superkicks",
+  "VegNonVeg",
+  "Dawntown",
+  "Hype Elixir",
+  "Sneaker News",
+  "Sneaker Freaker"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "The Space Jam Jordan 11 Turns 30, and Indian Stores Still List It at ₹20,295",
+   "photo": "_work/2026-12-20-hourly-0756/desks/idlyhype/frame_grey/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.5085,
+    1.0
+   ],
+   "zoom": 1.08
+  },
+  {
+   "type": "detail",
+   "stat": "₹20,295",
+   "stat_label": "Air Jordan 11 'Space Jam' at Two Indian Stores",
+   "bullets": [
+    "Black and varsity royal, style CT8012-900",
+    "Colourway from the 1996 film, now 30 years old",
+    "₹20,295 MRP, incl. all taxes, at both stores"
+   ],
+   "credit_line": "Sources: Superkicks, VegNonVeg (checked 20 Dec, 08:17 IST), Nike, Complex"
+  },
+  {
+   "type": "detail",
+   "stat": "₹19,295",
+   "stat_label": "Air Jordan 3 'Not Nice List': Jordan's Christmas-Season Pair",
+   "bullets": [
+    "Black and challenge red, style IF4396-001",
+    "Named for Santa's naughty list",
+    "₹19,295 MRP, incl. all taxes, at both stores"
+   ],
+   "credit_line": "Sources: Superkicks, VegNonVeg (checked 20 Dec, 08:17 IST), Sneaker News, Sneaker Freaker"
+  },
+  {
+   "type": "detail",
+   "stat": "₹29,999",
+   "stat_label": "Two Collabs: Pharrell's Adistar Jellyfish and Represent's Nitro Elite 4",
+   "bullets": [
+    "adidas x Pharrell Adistar Jellyfish: ₹29,999",
+    "Puma x Represent Deviate Nitro Elite 4: ₹21,999",
+    "MRP incl. taxes, same at both stores"
+   ],
+   "credit_line": "Sources: Superkicks, VegNonVeg (checked 20 Dec, 08:17 IST)"
+  },
+  {
+   "type": "detail",
+   "stat": "+₹3,004",
+   "stat_label": "Resale Over Retail: Air Jordan 3 'Not Nice List', UK 9",
+   "bullets": [
+    "Retail ₹19,295; Dawntown ₹22,299; Hype Elixir ₹22,790",
+    "That is ₹3,004 to ₹3,495 over retail at UK 9",
+    "Neither lists the 2026 Space Jam 11"
+   ],
+   "credit_line": "idly's maths. Sources: Superkicks, VegNonVeg, Dawntown, Hype Elixir (checked 20 Dec, 08:27 IST)"
+  }
+ ]
+}

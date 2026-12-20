@@ -1,0 +1,12 @@
+{
+ "hook": 1,
+ "read": 2,
+ "send": 1,
+ "keep": 2,
+ "reply": 2,
+ "original": 2,
+ "alone": 2,
+ "total": 12,
+ "notes": "G4-r1. Hook 1: the cover is an anniversary peg plus a plain price ('still list it at ₹20,295'). Iconic shoe, but there is no surprising number or sharp stake on the cover; the resale gap that gives the stake is on slide 5. Read 2: AJ11 → AJ3 → collabs → resale, each slide adds something. Send 1: buyers of ₹19,000-30,000 pairs are a narrow group (a gift-buyer for a sneakerhead, at most); not a broad forward. Keep 2: MRP, two stores and check times on every slide. Reply 2: one-word, about the reader's own Christmas week. Original 2: idly's same-morning two-store check plus the resale-over-retail maths (22,299 − 19,295 = 3,004; 22,790 − 19,295 = 3,495; verified on the product JSON per size). Alone 2: every slide names its shoe. Slides at full size: 01 is a full-bleed Nike product shot (downscale, sharp); the pair is whole (toe and heel clear of both edges, checked by crop), clear of the logo and of the 3-line white headline; the plain backdrop in the top third matches the accepted 19 Dec AF1 cover; the credit 'Image: Nike' is clear. 02-05: the stat-to-label gaps are 15-25 px (checked by crop), labels are white Title Case, bullets share one left edge, there are no more than 3 bullets, source lines are present, and slide 5 carries 'idly's maths'. Caption: one '?', Sources line, 5 hashtags, last line = cover credit, no links or bait. Alt text matches.",
+ "gate": "082911-idlyhype-G4-r1"
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "size": 80,
+  "lines": 3,
+  "overflow": false,
+  "top": 1010,
+  "credit_line": "Image: Nike",
+  "slug": "idlyhype-0756-space-jam-holiday-pairs",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-20/idlyhype-0756-space-jam-holiday-pairs/01.jpg",
+  "scale": 0.405
+ },
+ {
+  "stat": 252,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, VegNonVeg (checked 20 Dec, 08:17 IST), Nike, Complex",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-space-jam-holiday-pairs",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlyhype-0756-space-jam-holiday-pairs/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 272,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, VegNonVeg (checked 20 Dec, 08:17 IST), Sneaker News, Sneaker Freaker",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-space-jam-holiday-pairs",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlyhype-0756-space-jam-holiday-pairs/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 248,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, VegNonVeg (checked 20 Dec, 08:17 IST)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-space-jam-holiday-pairs",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlyhype-0756-space-jam-holiday-pairs/04.jpg",
+  "scale": null
+ },
+ {
+  "stat": 244,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Superkicks, VegNonVeg, Dawntown, Hype Elixir (checked 20 Dec, 08:27 IST)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-space-jam-holiday-pairs",
+  "slide": 5,
+  "type": "detail",
+  "jpg": "posts/2026-12-20/idlyhype-0756-space-jam-holiday-pairs/05.jpg",
+  "scale": null
+ }
+]
