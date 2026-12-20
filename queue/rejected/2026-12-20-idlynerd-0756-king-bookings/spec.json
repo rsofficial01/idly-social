@@ -1,0 +1,74 @@
+{
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "title": "King opening-day bookings pass 1.75 lakh tickets four days before release (Sacnilk, Bollywood Hungama)",
+  "headline": "King Sells Over 1.75 Lakh Opening-Day Tickets, Four Days Before Release",
+  "caption": "Shah Rukh Khan's King opens in cinemas on Thursday, 24 December, and its opening-day bookings have climbed fast.\n\nSacnilk's tracker counted 2.12 lakh opening-day tickets sold by 6:48 AM on Sunday, 20 December, or 2.74 lakh including seats blocked by cinemas, worth ₹10.70 crore gross across 7,405 shows. Bollywood Hungama counted 1,79,169 tickets, worth ₹6.48 crore, at 7 AM on Saturday, 19 December.\n\nBollywood Hungama's count rose 71% in 19 hours, from 1,04,988 at 11:46 AM on 18 December to 1,79,169 at 7 AM on 19 December (idly's maths).\n\nSacnilk puts the average opening-day ticket at ₹391, so four tickets come to about ₹1,564. NCR, Mumbai and Bengaluru lead its city chart.\n\nBooked your King tickets for Thursday?\n\nSources: Sacnilk, Bollywood Hungama, Esquire India\n\n#KingMovie #ShahRukhKhan #BoxOffice #Bollywood #idlynerd",
+  "alt_text": "A still from an official song video of Shah Rukh Khan's film King, released by T-Series, under the headline \"King Sells Over 1.75 Lakh Opening-Day Tickets, Four Days Before Release\".",
+  "sources": [
+    "Sacnilk",
+    "Bollywood Hungama",
+    "Esquire India"
+  ],
+  "detail_slides": [
+    {
+      "stat": "2.12 LAKH",
+      "stat_label": "King's Opening-Day Tickets Sold, per Sacnilk",
+      "bullets": [
+        "Sacnilk, 6:48 AM 20 Dec: 2.74 lakh with blocked seats",
+        "Bollywood Hungama at 7 AM, 19 Dec: 1,79,169 tickets",
+        "In cinemas Thursday, 24 December"
+      ],
+      "credit_line": "Sources: Sacnilk, Bollywood Hungama, Esquire India"
+    },
+    {
+      "stat": "+71%",
+      "stat_label": "Bollywood Hungama's King Count Rose 71% in 19 Hours",
+      "bullets": [
+        "1,04,988 tickets at 11:46 AM, 18 Dec",
+        "1,79,169 tickets at 7 AM, 19 Dec",
+        "Gross: ₹3.88 crore to ₹6.48 crore"
+      ],
+      "credit_line": "idly's maths. Sources: Bollywood Hungama, Sacnilk"
+    },
+    {
+      "stat": "₹391",
+      "stat_label": "Sacnilk's Average Ticket for King's Opening Day",
+      "bullets": [
+        "Four tickets at that average: about ₹1,564",
+        "₹10.70 crore gross, blocked seats included, 7,405 shows",
+        "Top cities: NCR, Mumbai, Bengaluru"
+      ],
+      "credit_line": "idly's maths. Source: Sacnilk, 6:48 AM, 20 Dec"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=BPZkZpGMpXA",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=2pIRdpQhvpU"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=qdV_1phO8S4"
+      }
+    ]
+  },
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 2,
+      "original": 1,
+      "alone": 2,
+      "total": 13,
+      "notes": "original 1: idly's maths is light (+71% on Bollywood Hungama's two counts, four tickets at Rs 391) on top of two trackers' numbers. hook 2 rests on the lane still: a soft (~1.9x) or text-baked thumbnail would make it 1. send 2: SRK fans and friend groups planning Thursday 24 Dec. keep 2: release date, average ticket and four-ticket cost on slides. reply 2: one-word answer about the reader's week."
+    }
+  },
+  "created_at": "2026-12-20T08:17:10+05:30"
+}
