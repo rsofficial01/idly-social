@@ -1,0 +1,105 @@
+{
+ "idly_article": false,
+ "idly_article_note": "No idly.news article on this story (API checked 08:05 IST, 21 Dec: automotive list is all global); caption uses a Sources line",
+ "story_id": null,
+ "format": "news",
+ "christmas_special": false,
+ "monday_special": false,
+ "tags": [],
+ "tag_evidence": "No tag: the cover is an Unsplash photo by an individual photographer, not a brand image.",
+ "case_exceptions": [],
+ "photo_source": {
+  "page": "https://unsplash.com/photos/tp9K1aZdREo",
+  "image_url": "https://images.unsplash.com/photo-1716574400004-ba794161f8cd?fm=jpg&q=85&w=2400&ixlib=rb-4.1.0",
+  "licence": "Unsplash License (free, not Unsplash+)",
+  "author": "Ratul Pal (@adventurelife24)",
+  "owner": "Ratul Pal",
+  "size": [
+   2400,
+   3000
+  ],
+  "viewed": true,
+  "faces": 0,
+  "sha256": "3de9781e9fa3f69c01d1bae0b82abe29b0a49041f51ab566ecb6273d20944f23",
+  "what_it_shows": "A blue Honda Activa 4G (badge 'Activa 4G' on the side panel, 'Combi Brake' on the front fender) parked on its side stand on a gravel village road under a flowering gulmohar tree; no people; front plate only a sliver seen edge-on, not readable; published on Unsplash 24 May 2024, tags include 'honda', 'scooty'"
+ },
+ "framing": {
+  "tool": "python3 -m pipeline.framing unsplash_scooter_village.jpg frame_2 -> ok, focal [0.5,0.5], zoom 1.0, upscale 0.45 (downscaled), faces 0",
+  "used": {
+   "photo": "_work/2026-12-21-hourly-0756/desks/idlyautomotive/frame_2/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  }
+ },
+ "credit": "Photo: Ratul Pal / Unsplash",
+ "sources": [
+  {
+   "name": "Rushlane",
+   "url": "https://www.rushlane.com/top-10-two-wheelers-nov-2026-splendor-activa-shine-jupiter-pulsar-12563504.html",
+   "confirms": "15 Dec 2026: Nov 2026 top 10 v Nov 2025 (Splendor 3,34,801 v 3,48,569; Activa 2,92,186 v 2,62,689; Shine 1,60,460 v 1,84,490; Jupiter 1,30,814 v 1,24,782; Pulsar 80,761 v 1,13,802; HF Deluxe 80,383 v 91,082; Access 64,352 v 67,477; Chetak 56,688 v 38,022; Apache 51,366 v 48,764; TVS XL 44,416 v 44,971); gap 42,615 from 85,880; motorcycles 10,52,964 (-9.52%), scooters 8,51,377 (+14.21%), scooter share 43.69% from 38.15%; motorcycles' lead over scooters 2,01,587 from 4,18,334"
+  },
+  {
+   "name": "Autopunditz",
+   "url": "https://www.autopunditz.com/post/top-10-best-selling-two-wheelers-in-november-2026-splendor-leads-activa-closes-the-gap-chetak-sur",
+   "confirms": "Same Nov 2026 v Nov 2025 top-10 table with YoY % (Splendor -3.95%, Activa +11.23%, Shine -13.03%, Jupiter +4.83%, Pulsar -29.03%, HF Deluxe -11.75%, Access -4.63%, Chetak +49.09%, Apache +5.34%, XL -1.23%); 'gap more than halved'"
+  },
+  {
+   "name": "CarHP",
+   "url": "https://carhp.in/bike-news/top-10-best-selling-two-wheelers-in-november-2026-scooters-gain-as-motorcycle-sales-fall",
+   "confirms": "17 Dec 2026: same top-10 table, wholesale dispatches; gap 42,615 v 85,880; scooter dispatches +14.21% to 8,51,377"
+  },
+  {
+   "name": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/business/autos/car-sales-cross-436-lakh-three-wheelers-log-record-high-in-november-siam-2013828",
+   "confirms": "14 Dec 2026, SIAM: motorcycles 10,52,964 (Nov 2025 11,63,751, -9.5%); scooters 8,51,377 (7,45,417, +14.2%); two-wheelers 19.49 lakh v 19.54 lakh"
+  },
+  {
+   "name": "Rushlane (TVS breakup)",
+   "url": "https://www.rushlane.com/tvs-sales-breakup-nov-2026-jupiter-apache-xl-iqube-raider-ntorq-radeon-ronin-12563702.html",
+   "confirms": "20 Dec 2026: Jupiter 1,30,814 (+4.83%), Apache 51,366 (+5.34%), XL 44,416 (-1.23%)"
+  },
+  {
+   "name": "Rushlane (top 10 scooters)",
+   "url": "https://www.rushlane.com/top-10-scooters-nov-2026-activa-jupiter-access-chetak-iqube-ntorq-burgman-12563600.html",
+   "confirms": "17 Dec 2026: Activa 2,92,186 (+11.23%), Jupiter 1,30,814, Access 64,352 (-4.63%), Chetak 56,688 (+49.09%)"
+  },
+  {
+   "name": "BikeWale",
+   "url": "https://www.bikewale.com/honda-bikes/activa-6g/price-in-delhi/",
+   "confirms": "Checked 21 Dec 2026: Activa Standard ex-showroom Delhi Rs 76,358 (on-road Rs 89,276); page titled December 2026"
+  },
+  {
+   "name": "ZigWheels (Activa)",
+   "url": "https://www.zigwheels.com/newbikes/Honda/activa",
+   "confirms": "Checked 21 Dec 2026: Activa (109.51cc) Rs 76,358 ex-showroom New Delhi; page updated December 2026"
+  },
+  {
+   "name": "Autocar India (Splendor+)",
+   "url": "https://www.autocarindia.com/bikes/hero-motocorp/splendor-plus/price-in-delhi",
+   "confirms": "Checked 21 Dec 2026: Splendor+ Drum Brake OBD2B ex-showroom Delhi Rs 78,912; page updated 15 Dec 2026"
+  },
+  {
+   "name": "ZigWheels (Splendor+)",
+   "url": "https://www.zigwheels.com/newbikes/Hero/splendor-plus",
+   "confirms": "Checked 21 Dec 2026: Splendor+ Standard Rs 78,912 ex-showroom, Delhi variant table; updated December 2026"
+  },
+  {
+   "name": "Autocar India (Activa, differing figure)",
+   "url": "https://www.autocarindia.com/bikes/honda-bikes/activa-6g/price-in-delhi",
+   "confirms": "Checked 21 Dec 2026: lists Activa 110 STD at Rs 75,958 ex-showroom Delhi (updated 15 Dec); disclosed in the caption"
+  }
+ ],
+ "idly_maths": {
+  "splendor_lead_nov_2026": "3,34,801 - 2,92,186 = 42,615",
+  "splendor_lead_nov_2025": "3,48,569 - 2,62,689 = 85,880",
+  "lead_change": "42,615 / 85,880 = 49.6% of last year's lead (down 50.4%): 'halved'",
+  "scooter_share": "8,51,377 / 19,48,757 = 43.69% -> 44%; Nov 2025 7,45,417 / 19,54,139 = 38.15% -> 38%",
+  "moto_lead_over_scooters": "10,52,964 - 8,51,377 = 2,01,587 (2.02 lakh); 11,63,751 - 7,45,417 = 4,18,334 (4.18 lakh)",
+  "check_total": "10,52,964 + 8,51,377 + 44,416 (mopeds) = 19,48,757 (Rushlane total)",
+  "price_gap": "78,912 - 76,358 = 2,554 (with Autocar India's Rs 75,958 it would be 2,954; the Activa is cheaper on every listing)"
+ },
+ "price_note": "Makers' own pages give no readable price to our fetch: Honda's Activa 110 page loads its 'Ex-Showroom Delhi' figure from an API that needs a token; Hero's Splendor+ page shows only unlabelled numbers (74152.0, 76437.0) beside 'Showing default pricing and offers for Delhi'."
+}

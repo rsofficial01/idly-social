@@ -1,0 +1,71 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-activa-splendor-gap",
+ "date": "21 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Rushlane",
+  "Autopunditz",
+  "CarHP",
+  "Deccan Chronicle"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "The Activa Has Halved the Splendor's Lead in a Year",
+   "photo": "_work/2026-12-21-hourly-0756/desks/idlyautomotive/frame_2/cover_source.png",
+   "photo_credit": "Photo: Ratul Pal / Unsplash",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "42,615",
+   "stat_label": "Splendor's Lead Over the Activa, November Dispatches",
+   "bullets": [
+    "Hero Splendor: 3,34,801, down 4% on November 2025",
+    "Honda Activa: 2,92,186, up 11%",
+    "A year earlier the lead was 85,880"
+   ],
+   "credit_line": "Factory dispatches, Nov 2026 v Nov 2025. Sources: Rushlane, Autopunditz, CarHP"
+  },
+  {
+   "type": "detail",
+   "stat": "44%",
+   "stat_label": "Of Dispatched Two-Wheelers Were Scooters, Up From 38%",
+   "bullets": [
+    "Scooters: 8,51,377 in November, up 14.2%",
+    "Motorcycles: 10,52,964, down 9.5%",
+    "Motorcycles' lead fell from 4.18 lakh to 2.02 lakh"
+   ],
+   "credit_line": "idly's maths. Factory dispatches (SIAM) via Rushlane, Deccan Chronicle"
+  },
+  {
+   "type": "detail",
+   "stat": "TOP 10",
+   "stat_label": "Rest of November's Top 10, Change on 2025",
+   "bullets": [
+    "Shine 1,60,460 (−13%) · Jupiter 1,30,814 (+5%) · Pulsar 80,761 (−29%)",
+    "HF Deluxe 80,383 (−12%) · Access 64,352 (−5%) · Chetak 56,688 (+49%)",
+    "Apache 51,366 (+5%) · TVS XL 44,416 (−1%)"
+   ],
+   "credit_line": "Factory dispatches, Nov 2026 v Nov 2025. Sources: Rushlane, Autopunditz, CarHP"
+  },
+  {
+   "type": "detail",
+   "stat": "₹2,554",
+   "stat_label": "Less for a Base Activa 110 Than a Splendor+",
+   "bullets": [
+    "Honda Activa 110 STD: from ₹76,358",
+    "Hero Splendor+ Drum: from ₹78,912",
+    "Ex-showroom Delhi, checked 21 Dec; varies by city"
+   ],
+   "credit_line": "idly's maths. Sources: BikeWale, ZigWheels, Autocar India"
+  }
+ ]
+}
