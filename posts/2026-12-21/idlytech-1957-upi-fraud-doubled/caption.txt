@@ -1,0 +1,15 @@
+UPI fraud cases reported in the first eight months of 2026-27 have already overtaken the whole of last year. In a written reply in the Lok Sabha on Monday, 21 December, Minister of State for Finance Pankaj Chaudhary said 19.45 lakh UPI fraud cases involving ₹1,701.29 crore were reported between April and November 2026. All of 2025-26 had 17.25 lakh cases involving ₹1,300.43 crore, and 2024-25 had 12.64 lakh cases and ₹980.92 crore.
+
+For the same eight months a year earlier, April to November 2025, the ministry had told the Lok Sabha in December 2025 of 10.64 lakh cases involving ₹805 crore.
+
+idly's maths: for the same months, that is 83% more cases and 2.1 times the money. It works out to about 7,970 reported cases a day, or around 330 an hour, and an average of ₹8,747 per case, up from ₹7,539 across 2025-26. These are reported cases only.
+
+The ministry listed the safeguards already in place: device binding, two-factor authentication with a PIN, daily transaction limits, and NPCI's AI-based fraud monitoring that flags and declines suspicious payments. Victims of financial cyber fraud can call the national helpline 1930, which runs round the clock, or report on cybercrime.gov.in. Under RBI's rules that apply from 1 January 2027, a claim for small-value digital fraud compensation needs the fraud reported within five calendar days.
+
+Did you get a suspicious UPI request or call this week?
+
+Sources: Ministry of Finance reply in the Lok Sabha via Inc42 and Free Press Journal (IANS), Madhyamam (IANS), cybercrime.gov.in, Mumbai Police, Kerala Police, RBI
+
+#UPI #UPIFraud #CyberFraud #DigitalPayments #idlytech
+
+Photo: Suyash.dwivedi / Wikimedia Commons, CC BY-SA 4.0

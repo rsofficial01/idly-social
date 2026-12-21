@@ -1,0 +1,100 @@
+{
+ "idly_article": false,
+ "idly_article_note": "No idly.news article on the Lok Sabha UPI-fraud figures (candidates.json has none; api search 'UPI fraud' returns 0).",
+ "story_id": null,
+ "format": "news",
+ "christmas_special": false,
+ "monday_special": false,
+ "tags": [],
+ "tag_evidence": "Cover is a Wikimedia Commons user photo, not a brand's own image: no tag.",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Bhim_upi_ID_to_accept_entrance_fee_at_Shaurya_Smarak_Bhopal.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Bhim_upi_ID_to_accept_entrance_fee_at_Shaurya_Smarak_Bhopal.jpg/1920px-Bhim_upi_ID_to_accept_entrance_fee_at_Shaurya_Smarak_Bhopal.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Suyash.dwivedi",
+  "viewed": true,
+  "faces": 0,
+  "what_it_shows": "An Indian Bank (ex-Allahabad Bank) 'BHIM / UPI Accepted Here' QR board for the entrance fee at Shaurya Smarak, Bhopal, propped against a tree. No people, no hands. The crop keeps the BHIM/UPI header and the top of the QR, and cuts off the bottom finder pattern, the Virtual ID and 'Pay To' lines.",
+  "note": "Same Commons file was the @idlytech cover on 12 Nov 2026 (UPI 0.4% fee post); disclosed to the reviewer at G2G3. Commons search/API was rate-limited (429/'too busy') throughout; no other Commons/Unsplash UPI photo without a person, a single app brand or a readable merchant QR was found (see rejected_images).",
+  "local": "_work/2026-12-21-hourly-1957/desks/idlytech/dl9/bhim_upi_bhopal.jpg",
+  "size": [
+   1920,
+   2561
+  ]
+ },
+ "framing": {
+  "tool": "pipeline.framing: ok, focal [0.5,0.5], zoom 1.0, upscale 0.56, faces 0 (frame2/cover_source.png 1920x2561)",
+  "used": {
+   "photo": "_work/2026-12-21-hourly-1957/desks/idlytech/frame2/cover_source.png",
+   "focal": [
+    0.5,
+    0.366
+   ],
+   "zoom": 1.4
+  },
+  "why": "zoom 1.4 crop = 1371x1714 source px at y 80-1794: BHIM/UPI header (y 627-883) sits in the upper half below the logo zone; crop ends above the bottom-left QR finder (y 1818+) and the Virtual ID / Pay To lines (y 2022+). Downscaled 0.79, no upscale."
+ },
+ "credit": "Photo: Suyash.dwivedi / Wikimedia Commons, CC BY-SA 4.0",
+ "sources": [
+  {
+   "name": "Inc42, 21 Dec 2026",
+   "url": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/",
+   "confirms": "MoS Finance Pankaj Chaudhary, Lok Sabha written reply 21 Dec: Apr-Nov 2026 19.45 lakh UPI fraud cases, Rs 1,701.29 crore; FY26 17.25 lakh / Rs 1,300.4 crore; FY25 12.6 lakh / Rs 980.9 crore; safeguards (device binding, 2FA PIN, daily limits, NPCI AI/ML monitoring)"
+  },
+  {
+   "name": "Free Press Journal (IANS), 21 Dec 2026",
+   "url": "https://www.freepressjournal.in/tech/upi-fraud-cases-surge-eightfold-to-1945-lakh-amount-involved-crosses-1700-crore-in-fy27",
+   "confirms": "same Lok Sabha reply: FY27 Apr-Nov 19.45 lakh / Rs 1,701.29 crore; FY26 17.25 lakh / Rs 1,300.43 crore; FY25 12.64 lakh / Rs 980.92 crore; Pankaj Chaudhary, Lok Sabha, Monday 21 Dec"
+  },
+  {
+   "name": "Free Press Journal, 16 Dec 2025",
+   "url": "https://www.freepressjournal.in/tech/india-reports-805-crore-upi-fraud-till-nov-fy26-amid-rising-digital-payments",
+   "confirms": "Apr-Nov 2025 (FY26 till November): 10.64 lakh UPI fraud incidents, Rs 805 crore; Pankaj Chaudhary in Lok Sabha"
+  },
+  {
+   "name": "Madhyamam (IANS), 15 Dec 2025",
+   "url": "https://madhyamamonline.com/india/upi-linked-frauds-amount-to-rs-805-crore-far-fy26-govt-1477281",
+   "confirms": "same: 10.64 lakh cases, Rs 805 crore in FY26 up to November; Lok Sabha"
+  },
+  {
+   "name": "cybercrime.gov.in (National Cyber Crime Reporting Portal, MHA), checked 21 Dec 2026 20:13 IST",
+   "url": "https://www.cybercrime.gov.in/",
+   "confirms": "'Any victim of financial cyber fraud can dial helpline number 1930'; 'report immediately at https://www.cybercrime.gov.in/ or 1930 National Helpline Number'"
+  },
+  {
+   "name": "Mumbai Police, 1930 Cyber Helpline page, checked 21 Dec 2026",
+   "url": "https://mumbaipolice.gov.in/initiatives_blog?id=174",
+   "confirms": "1930 helpline linked to I4C, complaints 24x7; main objective to immediately freeze defrauded money in bank accounts"
+  },
+  {
+   "name": "Kerala Police (Ernakulam Rural Cyber PS), checked 21 Dec 2026",
+   "url": "https://ps.keralapolice.gov.in/ernakulamruralcyber-ps/notifications/National-Cyber-Crime-Reporting-Helpline-No-1930-3338",
+   "confirms": "cybercrime.gov.in for reporting financial frauds; helpline 1930 available 24 hours a day; prompt reporting is crucial"
+  },
+  {
+   "name": "RBI Third Amendment Directions 2026 (24 June 2026)",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+   "confirms": "from 1 Jan 2027: small-value fraud compensation (85% of net loss or Rs 25,000, whichever is less) needs a report within five calendar days to NCRP/1930 and the bank"
+  },
+  {
+   "name": "Inc42, 25 June 2026",
+   "url": "https://inc42.com/buzz/rbis-digital-fraud-compensation-rules-victims-to-get-up-to-₹25000/",
+   "confirms": "effective 1 Jan 2027; up to Rs 25,000; report within five calendar days"
+  }
+ ],
+ "idly_maths": {
+  "per_day": "19,45,000 cases / 244 days (1 Apr-30 Nov 2026) = 7,971 a day (~7,970); / 24 = 332 an hour (~330)",
+  "money_vs_same_months": "Rs 1,701.29 cr / Rs 805 cr = 2.11x ('2.1x', 'twice', 'more than double')",
+  "cases_vs_same_months": "19.45 / 10.64 = 1.828 -> up 83%",
+  "avg_case_fy27": "Rs 1,701.29 cr / 19.45 lakh = Rs 8,747",
+  "avg_case_fy26": "Rs 1,300.43 cr / 17.25 lakh = Rs 7,539",
+  "vs_full_fy26": "8 months already 2.2 lakh cases and Rs 400.9 crore above all of FY26",
+  "not_used": "Inc42's +12.8%/+30.8% 'same period' labels (they are vs full-year FY26); FPJ 'eightfold' (FY23 base); FY24 figure"
+ },
+ "rejected_images": [
+  "Unsplash, Adhitya Sibikumar 'Pepsi cooler with drinks and payment qr code' (dl4, 2400x1600, faces 0): PhonePe brand dominates (standee + sticker), Pepsi signage, scannable sticker QR in the headline zone; failed G3 on 19 Dec for the same reasons",
+  "Commons 'Public transport in Delhi during the COVID-19 pandemic IMG_20210403_130019' (dl8, 1920x2560, faces 0): a bus-ticket app QR, no UPI/BHIM mark",
+  "Commons 'Local Sweet Shop - North 24 Parganas': upload 429 here; refused by dl.py for faces on 19 Dec",
+  "Unsplash/Commons searches for UPI, BHIM, PhonePe, Paytm, GPay, QR shop India: nothing else of the actual subject without people"
+ ]
+}

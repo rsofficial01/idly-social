@@ -1,0 +1,64 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1957-upi-fraud-doubled",
+ "date": "21 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Ministry of Finance (Lok Sabha reply)",
+  "Inc42",
+  "Free Press Journal (IANS)",
+  "Madhyamam (IANS)",
+  "cybercrime.gov.in",
+  "Mumbai Police",
+  "Kerala Police",
+  "RBI"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "UPI Fraud Hits ₹1,701 Crore in 8 Months, Twice Last Year's Pace",
+   "photo": "_work/2026-12-21-hourly-1957/desks/idlytech/frame2/cover_source.png",
+   "photo_credit": "Photo: Suyash.dwivedi / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.5,
+    0.366
+   ],
+   "zoom": 1.4
+  },
+  {
+   "type": "detail",
+   "stat": "19.45 LAKH",
+   "stat_label": "UPI Fraud Cases Reported, April to November 2026",
+   "bullets": [
+    "₹1,701.29 crore involved, Finance Ministry told Lok Sabha",
+    "Same months of 2025: 10.64 lakh cases, ₹805 crore",
+    "Already more than all of 2025-26: 17.25 lakh"
+   ],
+   "credit_line": "Sources: Finance Ministry in Lok Sabha, via Inc42, Free Press Journal (IANS), Madhyamam"
+  },
+  {
+   "type": "detail",
+   "stat": "7,970 A DAY",
+   "stat_label": "UPI Fraud Cases Reported Each Day Since April",
+   "bullets": [
+    "About 330 an hour, round the clock",
+    "Money involved: 2.1x April-November 2025; cases up 83%",
+    "Average case ₹8,747, up from ₹7,539 in 2025-26"
+   ],
+   "credit_line": "idly's maths. Sources: Inc42, Free Press Journal (IANS)"
+  },
+  {
+   "type": "detail",
+   "stat": "1930",
+   "stat_label": "The Number to Call After a UPI Fraud",
+   "bullets": [
+    "Helpline runs 24x7; or report on cybercrime.gov.in",
+    "Report fast: police and banks can hold the money",
+    "From 1 Jan: RBI payout up to ₹25,000 needs a 5-day report"
+   ],
+   "credit_line": "Sources: cybercrime.gov.in, Mumbai Police, Kerala Police, RBI"
+  }
+ ]
+}
