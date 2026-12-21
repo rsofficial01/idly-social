@@ -1,0 +1,57 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-astrology-apps",
+ "date": "21 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Sensor Tower",
+  "TechCrunch"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "India's Astrology App Downloads Doubled to 19 Crore This Year",
+   "photo": "_work/2026-12-21-hourly-0756/desks/idlytech/frame_st/cover_source.png",
+   "photo_credit": "Image: Sensor Tower",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "19 Crore+",
+   "stat_label": "Astrology App Downloads in India, January to November",
+   "bullets": [
+    "Up 107% on the same months of 2025",
+    "About 5.7 lakh downloads a day, on average",
+    "Two in three astrology app downloads worldwide are Indian"
+   ],
+   "credit_line": "idly's maths. Sources: Sensor Tower, TechCrunch"
+  },
+  {
+   "type": "detail",
+   "stat": "17.1 Crore",
+   "stat_label": "Dating App Downloads in India, Down 15%",
+   "bullets": [
+    "Same months: January to November 2026",
+    "Astrology apps: over 19 crore in that time",
+    "Astrology moved ahead of dating apps in June"
+   ],
+   "credit_line": "Source: Sensor Tower data via TechCrunch"
+  },
+  {
+   "type": "detail",
+   "stat": "5 of 10",
+   "stat_label": "Top Astrology Apps Launched in 2025 or Later",
+   "bullets": [
+    "AI apps Astro99, Reva: over half of July-September growth",
+    "Astrotalk and AstroSage Kundli are still the top two"
+   ],
+   "credit_line": "Sources: Sensor Tower, TechCrunch"
+  }
+ ]
+}

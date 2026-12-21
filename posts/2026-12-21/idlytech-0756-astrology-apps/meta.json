@@ -1,0 +1,53 @@
+{
+ "idly_article": false,
+ "story_id": null,
+ "format": "news",
+ "christmas_special": false,
+ "monday_special": false,
+ "tags": [],
+ "tag_evidence": "none: Sensor Tower's Instagram handle not confirmed on its own site or in two sources in this run, so no tag",
+ "case_exceptions": [],
+ "photo_source": {
+  "page": "https://sensortower.com/blog/india-astrology-app-market-2026",
+  "image_url": "https://images.ctfassets.net/vfkpgemp7ek3/6gCObSfKQUGSFOgcaUafs0/158fa080c469e6b20ea34e6aa41e46a8/Blog_-_India_Astrology_App_Market.webp?w=1920&fm=jpg&q=92",
+  "licence": "Official image of the data publisher: Sensor Tower's own header image for this report on its own blog; credited Image: Sensor Tower",
+  "author": "Sensor Tower",
+  "owner": "Sensor Tower",
+  "size": [
+   1920,
+   1110
+  ],
+  "viewed": true,
+  "downloaded_with": "dl.py (faces 0)",
+  "sha256": "10850b31364f22ac2a8ace8d5d0c3e03849106d4a6db387d4bf9b789fc93abb6",
+  "what_it_shows": "Two hands holding a phone whose screen shows a grid of the 12 zodiac signs (an astrology app screen) against a purple star-chart background; no faces; Sensor Tower's 'Blog' badge at top left is outside the crop"
+ },
+ "framing": {
+  "tool": "pipeline.framing",
+  "photo": "_work/2026-12-21-hourly-0756/desks/idlytech/frame_st/cover_source.png",
+  "planned_focal": [
+   0.5,
+   0.5
+  ],
+  "used_focal": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 1.22,
+  "faces": 0,
+  "note": "framing pre-cropped and enlarged 1.22x with sharpening; source x ~516-1404 of 1920, full height"
+ },
+ "sources": [
+  {
+   "name": "Sensor Tower blog: India astrology app market 2026 (Eve Chen, Dec 2026)",
+   "url": "https://sensortower.com/blog/india-astrology-app-market-2026",
+   "confirms": "190M+ astrology app downloads in India Jan-Nov 2026, +107% YoY; India 67% of global astrology downloads; Astro99 (37%) and Reva (18%) drove over half of Q3 growth; top apps Astrotalk, AstroSage Kundli, Astro99; five of top 10 launched 2025 or later"
+  },
+  {
+   "name": "TechCrunch (Jagmeet Singh, 20 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "confirms": "190M+ astrology downloads Jan-Nov, up over 100%; dating apps 171M, down 15%; astrology passed dating in June; India 67% of worldwide astrology downloads; Astro99 and Reva over 50% of Q3 growth; half of top 10 launched 2025 or later; Astrotalk and AstroSage top two by MAU"
+  }
+ ]
+}

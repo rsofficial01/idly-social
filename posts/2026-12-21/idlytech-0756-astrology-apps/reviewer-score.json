@@ -1,0 +1,11 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 1,
+ "reply": 1,
+ "original": 2,
+ "alone": 2,
+ "total": 12,
+ "notes": "keep 1: data story, no date, price, deadline or where/when on any slide. reply 1: the question is genuine with a one-word answer, but it asks about the reader's year, not their week. send 2 is held on the astrology-vs-dating slide (a specific friend on a horoscope app, today's fresh Sensor Tower data). original 2 rests on the per-day arithmetic slide ('idly's maths'); without it, original would be 1."
+}
