@@ -1,0 +1,163 @@
+{
+  "slug": "2026-12-21-idlyhype-1957-mi-nike-kits",
+  "account": "idlyhype",
+  "rendered_at": "2026-12-21T15:07:55+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=18Ar-c71lYk",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=18Ar-c71lYk",
+    "source_url": "https://www.youtube.com/watch?v=18Ar-c71lYk",
+    "image_url": "https://i.ytimg.com/vi/18Ar-c71lYk/maxresdefault.jpg",
+    "credit": "Image: Mumbai Indians (official video)",
+    "organisation": "Mumbai Indians",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=18Ar-c71lYk: author 'Mumbai Indians' https://www.youtube.com/@MumbaiIndians, title 'Presenting the new @nike 2027 MumbaiIndians kit. Iconic Blue and Gold - Made Kadak.'",
+      "thumbnail https://i.ytimg.com/vi/18Ar-c71lYk/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@MumbaiIndians",
+    "video_title": "Presenting the new @nike 2027 MumbaiIndians kit. Iconic Blue and Gold - Made Kadak."
+  },
+  "faces": [],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      352.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [],
+    "logo_saliency": 1.13,
+    "notes": [
+      "0 face(s) detected"
+    ],
+    "faces_src": [],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 9 known items, 5 needing care (minister-sarathkumar-video-inquiry-2026: alleged, qol-anaemia-women: single_source, tvk-nagapattinam-office-bearer-meth-arrest-2026: alleged, vettri-payanam: single_source, tvk-anti-narcotics-task-force-v-functionary-arrest: alleged); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Mumbai Indians (official video)",
+      "Sources: Mumbai Indians, Nike India",
+      "idly's maths. Sources: Business Today, SportsCafe, Mumbai Indians",
+      "Source: Mumbai Indians"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 78,
+      "lines": 3,
+      "overflow": false,
+      "top": 1016,
+      "credit_line": "Image: Mumbai Indians (official video)",
+      "slug": "2026-12-21-idlyhype-1957-mi-nike-kits",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 276,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Mumbai Indians, Nike India",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-21-idlyhype-1957-mi-nike-kits",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Business Today, SportsCafe, Mumbai Indians",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-21-idlyhype-1957-mi-nike-kits",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 280,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Source: Mumbai Indians",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-21-idlyhype-1957-mi-nike-kits",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "caption_final": "Mumbai Indians unveiled their first Nike kits today, for the women's and men's teams. The women's jersey goes on sale first: in limited quantities on Nike India's and Mumbai Indians' online stores from 14 January 2027, with wider availability in the following weeks, MI says. Nike India's website also lists the kit as launching on 14 January. The men's kit launches in India in March 2027, according to MI. Prices have not been announced.\n\nAccording to MI, the women's jersey is blue with wave graphics for Mumbai's coastline, contrasting pink sleeves and side panels, and gold foil. The men's has a dark-blue central stripe with zigzags taken from the Sudarshan Chakra in the club's crest, and an \"MI20\" mark: 2027 is the club's 20th IPL season. Both are Nike Dri-FIT, with raglan sleeves and mesh panels for ventilation.\n\nIt is Nike's first IPL team deal since 2008, when it was associated with Deccan Chargers for one season, Business Today and SportsCafe report. idly's maths: that leaves 18 IPL seasons, 2009 to 2026, without Nike on an IPL team.\n\nWhich one would you wear to a match, the women's jersey or the men's?\n\nSources: Mumbai Indians, Nike India, Business Today, SportsCafe\n\n#MumbaiIndians #Nike #WPL #IPL #idlyhype\n\nImage: Mumbai Indians (official video)",
+  "story": {
+    "status": "off",
+    "reasons": [
+      "the spec says \"story\": false"
+    ],
+    "file": null
+  }
+}

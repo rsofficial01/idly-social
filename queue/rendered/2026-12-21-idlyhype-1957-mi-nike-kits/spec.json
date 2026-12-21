@@ -1,0 +1,81 @@
+{
+  "account": "idlyhype",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "Nike x Mumbai Indians first kits unveiled: women's kit on sale 14 Jan 2027, men's March 2027",
+  "headline": "Nike's First Mumbai Indians Kits Are Out, Women's Jersey on Sale First",
+  "caption": "Mumbai Indians unveiled their first Nike kits today, for the women's and men's teams. The women's jersey goes on sale first: in limited quantities on Nike India's and Mumbai Indians' online stores from 14 January 2027, with wider availability in the following weeks, MI says. Nike India's website also lists the kit as launching on 14 January. The men's kit launches in India in March 2027, according to MI. Prices have not been announced.\n\nAccording to MI, the women's jersey is blue with wave graphics for Mumbai's coastline, contrasting pink sleeves and side panels, and gold foil. The men's has a dark-blue central stripe with zigzags taken from the Sudarshan Chakra in the club's crest, and an \"MI20\" mark: 2027 is the club's 20th IPL season. Both are Nike Dri-FIT, with raglan sleeves and mesh panels for ventilation.\n\nIt is Nike's first IPL team deal since 2008, when it was associated with Deccan Chargers for one season, Business Today and SportsCafe report. idly's maths: that leaves 18 IPL seasons, 2009 to 2026, without Nike on an IPL team.\n\nWhich one would you wear to a match, the women's jersey or the men's?\n\nSources: Mumbai Indians, Nike India, Business Today, SportsCafe\n\n#MumbaiIndians #Nike #WPL #IPL #idlyhype",
+  "alt_text": "A still from Mumbai Indians' official video revealing the team's new Nike kits, under the headline \"Nike's First Mumbai Indians Kits Are Out, Women's Jersey on Sale First\".",
+  "sources": [
+    "Mumbai Indians",
+    "Nike India",
+    "Business Today",
+    "SportsCafe"
+  ],
+  "detail_slides": [
+    {
+      "stat": "14 JAN",
+      "stat_label": "Women's Kit Goes on Sale First",
+      "bullets": [
+        "Limited stock on Nike India's and MI's online stores",
+        "More stock in the following weeks, MI says",
+        "MI says men's kit launches in India in March 2027"
+      ],
+      "credit_line": "Sources: Mumbai Indians, Nike India"
+    },
+    {
+      "stat": "2008",
+      "stat_label": "Nike's Last IPL Team Before Mumbai Indians",
+      "bullets": [
+        "Deccan Chargers, for one season",
+        "idly's maths: 18 IPL seasons since without Nike",
+        "2027 is MI's 20th season: an 'MI20' mark"
+      ],
+      "credit_line": "idly's maths. Sources: Business Today, SportsCafe, Mumbai Indians"
+    },
+    {
+      "stat": "2 KITS",
+      "stat_label": "What MI Says Is on Its New Nike Jerseys",
+      "bullets": [
+        "Women's: blue waves, pink sleeves, gold foil",
+        "Men's: zigzags from the crest's Sudarshan Chakra",
+        "Prices not announced yet"
+      ],
+      "credit_line": "Source: Mumbai Indians"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=18Ar-c71lYk"
+  },
+  "tags": [
+    "mumbaiindians"
+  ],
+  "story": false,
+  "notes": "tag evidence: mumbaiindians.com links https://www.instagram.com/mumbaiindians; image owner is MI (official kit-reveal video). Allowlist: Mumbai Indians YouTube channel (main commits).",
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 1,
+      "original": 1,
+      "alone": 2,
+      "total": 12,
+      "notes": "reply 1: open question, not a one-word answer about the reader's week. original 1: the 18-season gap is idly's arithmetic but the core is MI's own announcement. Image depends on the lane thumbnail."
+    }
+  },
+  "created_at": "2026-12-21T20:26:00+05:30",
+  "slug": "2026-12-21-idlyhype-1957-mi-nike-kits",
+  "caption_final": "Mumbai Indians unveiled their first Nike kits today, for the women's and men's teams. The women's jersey goes on sale first: in limited quantities on Nike India's and Mumbai Indians' online stores from 14 January 2027, with wider availability in the following weeks, MI says. Nike India's website also lists the kit as launching on 14 January. The men's kit launches in India in March 2027, according to MI. Prices have not been announced.\n\nAccording to MI, the women's jersey is blue with wave graphics for Mumbai's coastline, contrasting pink sleeves and side panels, and gold foil. The men's has a dark-blue central stripe with zigzags taken from the Sudarshan Chakra in the club's crest, and an \"MI20\" mark: 2027 is the club's 20th IPL season. Both are Nike Dri-FIT, with raglan sleeves and mesh panels for ventilation.\n\nIt is Nike's first IPL team deal since 2008, when it was associated with Deccan Chargers for one season, Business Today and SportsCafe report. idly's maths: that leaves 18 IPL seasons, 2009 to 2026, without Nike on an IPL team.\n\nWhich one would you wear to a match, the women's jersey or the men's?\n\nSources: Mumbai Indians, Nike India, Business Today, SportsCafe\n\n#MumbaiIndians #Nike #WPL #IPL #idlyhype\n\nImage: Mumbai Indians (official video)",
+  "image_credit": "Image: Mumbai Indians (official video)",
+  "lane": {
+    "spec_sha256": "766b6772dd68d698277a526c07db604c1dcb858ae6ff45ea5cf71aa46bc47786",
+    "rendered_at": "2026-12-21T15:07:55+00:00",
+    "resolver": "youtube_official",
+    "source_url": "https://www.youtube.com/watch?v=18Ar-c71lYk",
+    "image_url": "https://i.ytimg.com/vi/18Ar-c71lYk/maxresdefault.jpg"
+  }
+}
