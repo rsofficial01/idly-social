@@ -99,5 +99,14 @@
     }
   },
   "notes": "v2 of 2026-12-21-idlynerd-0756-weekend-box-office (LANE 083100 REJECT: Wb8Tq_HD4E8 baked lettering); supersedes it, so v1 should be rejected. Same copy (G2G3 082341 PASS). Attempts: the only untried non-Short @marvel Doomsday uploads (Shorts checked via youtube.com/shorts/<id>: y8vFyRJViVQ, lqBdGDi3akg, cP49gfyqa3k and others are Shorts, dropped). Tag @marvel. story false. No idly article.",
-  "created_at": "2026-12-21T08:33:18+05:30"
+  "created_at": "2026-12-21T08:33:18+05:30",
+  "caption_final": "Weekend Box Office, Thursday 17 to Sunday 20 December. All figures are trade-tracker estimates, not the producers' numbers, and the trackers differ.\n\nAvengers: Doomsday made ₹358.65 crore net in India in its first four days by Sacnilk's count; Bollywood Hungama has ₹353.47 crore, with Sunday still being counted. It opened on Thursday 17 December with about ₹125 crore, and Sunday's takings were higher than Saturday's on both trackers.\n\nAvengers: Endgame made ₹373.22 crore net in India in its original 2019 run (Koimoi, Bollywood Hungama). By idly's maths, Doomsday ended its first weekend ₹15-20 crore short of that, depending on the tracker. Endgame's 2026 re-release is not counted.\n\nDune: Part Three made about ₹24 crore in India over the same weekend: ₹24.25 crore net by Sacnilk's count, including Thursday previews, and ₹24.11 crore by Bollywood Hungama's. Doomsday made nearly 15 times as much (idly's maths).\n\nShraddha Kapoor's Eetha added about ₹16 crore in its third weekend (Sacnilk ₹16.25 crore net, Bollywood Hungama ₹15.58 crore) and has made over ₹118 crore in India in 17 days.\n\nOn Thursday 24 December, Shah Rukh Khan's King, directed by Siddharth Anand, and Balakrishna's Telugu film Dada, directed by Gopichand Malineni, open in cinemas.\n\nWhich film did you watch in a cinema this weekend?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, The Hans India\n\n#AvengersDoomsday #DunePartThree #Eetha #BoxOffice #idlynerd\n\nImage: Marvel Entertainment (official video)",
+  "image_credit": "Image: Marvel Entertainment (official video)",
+  "lane": {
+    "spec_sha256": "a582e1cd0a5e640f30fc335da583ba5751aa5cd8ca169bc4bf53406027195493",
+    "rendered_at": "2026-12-21T03:03:57+00:00",
+    "resolver": "youtube_official",
+    "source_url": "https://www.youtube.com/watch?v=aZXBFirj6b4",
+    "image_url": "https://i.ytimg.com/vi/aZXBFirj6b4/maxresdefault.jpg"
+  }
 }
