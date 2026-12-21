@@ -1,0 +1,63 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-1957-xbox-ps5-preorders",
+ "date": "21 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Alinea Analytics",
+  "Eurogamer",
+  "Forza.net",
+  "GamingBolt",
+  "Gematsu",
+  "RPG Site",
+  "Push Square"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Two of the Top Five PS5 Pre-Orders for 2027 Are Xbox Games",
+   "photo": "_work/2026-12-21-hourly-1957/desks/idlynerd/frame2/cover_source.png",
+   "photo_credit": "Image: Playground Games / Xbox",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "2 OF 5",
+   "stat_label": "Analyst Estimate: Top 2027 PS5 Pre-Orders by Revenue",
+   "bullets": [
+    "No. 1: God of War Laufey, about $20 million",
+    "No. 2: Forza Horizon 6; No. 5: Fable",
+    "Alinea Analytics estimates, not Sony's figures"
+   ],
+   "credit_line": "Sources: Alinea Analytics, Eurogamer"
+  },
+  {
+   "type": "detail",
+   "stat": "26 JAN",
+   "stat_label": "Forza Horizon 6 Reaches PS5",
+   "bullets": [
+    "Premium Edition early access from 21 January",
+    "On Xbox and PC since 19 May 2026",
+    "PS5 players will have waited 252 days"
+   ],
+   "credit_line": "idly's maths. Sources: Forza.net, GamingBolt, Gematsu"
+  },
+  {
+   "type": "detail",
+   "stat": "23 FEB",
+   "stat_label": "Fable Launches on PS5, Xbox and PC Together",
+   "bullets": [
+    "Premium Edition early access from 18 February",
+    "28 days after Forza Horizon 6 on PS5",
+    "God of War Laufey follows in May"
+   ],
+   "credit_line": "idly's maths. Sources: RPG Site, Push Square, Alinea Analytics"
+  }
+ ]
+}

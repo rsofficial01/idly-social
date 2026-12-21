@@ -1,0 +1,89 @@
+{
+ "idly_article": false,
+ "idly_article_note": "No idly.news article on this story in the 24 h candidates (idlynerd list checked: 4333, 4284, 4310, 4330, 4316, 4315, 4312, 4272).",
+ "story_id": null,
+ "format": "news",
+ "christmas_special": false,
+ "monday_special": false,
+ "tags": [
+  "forzahorizonofficial"
+ ],
+ "tag_evidence": "forza.net (Playground Games / Xbox's own Forza site, which publishes the cover image) links https://www.instagram.com/forzahorizonofficial in its page HTML (fetched with curl 21 Dec 2026 ~20:30 IST).",
+ "photo_source": {
+  "page": "https://forza.net/news/forza-horizon-6-pre-order-ps5",
+  "image_url": "https://cdn.forza.net/strapi-uploads/assets/FH_6_Play_Station_Announce_02_Tokyo_Neon_16x9_WM_4c97565282.jpg",
+  "licence": "Official Forza Horizon 6 PS5-announcement key art, og:image of Playground Games' own forza.net news page (8 Oct 2026); editorial use with credit 'Image: Playground Games / Xbox'. In-game render: no real people.",
+  "author": "Playground Games (Xbox Game Studios)",
+  "viewed": true,
+  "faces": 0,
+  "size": "3840x2160",
+  "sha256": "c6a4d3a317ab2388e3dc3c3817f4e8cef3f1b5cd2cf1e6625baeefd211be03a7",
+  "local": "_work/2026-12-21-hourly-1957/desks/idlynerd/dl60/fh6_tokyo_neon.jpg",
+  "what_it_shows": "A silver Nissan Skyline GT-R R34 V-spec II from behind and side (round tail lights, V-spec II badge, flank and wheels) on a wet, neon-lit Tokyo street at night. The source's Forza Horizon 6 logo (top right, x 2880-3745) is cropped out; no people, no watermark, never used on idly before."
+ },
+ "framing": {
+  "pre_crop": "plain crop (no compositing) of the 3840x2160 source to x 1100-2828, full height (1728x2160 = 4:5), per the reviewer's G2G3 recommendation; the baked Forza Horizon 6 logo (x >= 2880) is fully out of frame",
+  "crop_file": "_work/2026-12-21-hourly-1957/desks/idlynerd/crop2/fh6_crop_1100_2828.png",
+  "tool": "pipeline.framing: ok, focal [0.5, 0.5], zoom 1.0, upscale 0.62 (downscale, no enlargement), faces 0",
+  "used": {
+   "photo": "_work/2026-12-21-hourly-1957/desks/idlynerd/frame2/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  }
+ },
+ "credit": "Image: Playground Games / Xbox",
+ "sources": [
+  {
+   "name": "Alinea Analytics (Rhys Elliott, head of market analysis, post on X, 18 Dec 2026 21:05 UTC; text read via X oEmbed and fxtwitter)",
+   "url": "https://x.com/superhys/status/2134032265399185650",
+   "confirms": "'The most preordered 2027 games on PS5 (@alineaanalytics estimates)': God of War Laufey #1 with around $20M in pre-orders ahead of its May launch (delayed from February); 'two of the top five are Xbox-owned games, with Forza Horizon 6 at #2 and Fable at #5 on PS5'"
+  },
+  {
+   "name": "Eurogamer, 21 Dec 2026",
+   "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+   "confirms": "Alinea Analytics estimates; FH6 no. 2, Fable no. 5; list ranked by estimated pre-order revenue, not copies; God of War Laufey top, about $20M, five months before release"
+  },
+  {
+   "name": "Forza.net (Playground Games), 8 Oct 2026",
+   "url": "https://forza.net/news/forza-horizon-6-pre-order-ps5",
+   "confirms": "FH6 Standard/Deluxe on PS5 26 Jan 2027; Premium Edition early access from 21 Jan; 'Discover Japan with Forza Horizon 6'"
+  },
+  {
+   "name": "GamingBolt",
+   "url": "https://gamingbolt.com/forza-horizon-6-launches-on-january-26th-2027-for-ps5-pre-orders-now-available",
+   "confirms": "FH6 PS5 launch 26 Jan 2027, Premium early access 21 Jan"
+  },
+  {
+   "name": "Gematsu",
+   "url": "https://www.gematsu.com/2026/01/forza-horizon-6-launches-may-19-for-xbox-series-and-pc-later-in-2026-for-ps5",
+   "confirms": "FH6 launched 19 May 2026 on Xbox Series and PC (headline)"
+  },
+  {
+   "name": "Gizbot",
+   "url": "https://www.gizbot.com/gaming/forza-horizon-6-arrives-may-19-with-a-japan-map-550-cars-and-more-011-122569.html",
+   "confirms": "FH6 arrives 19 May with a Japan map"
+  },
+  {
+   "name": "RPG Site, 7 Jun 2026",
+   "url": "https://www.rpgsite.net/news/20582-fable-release-date-february-23-2027-xbox-ps5-pc",
+   "confirms": "Fable launches 23 Feb 2027 on Xbox Series, PS5 and PC; Premium Edition 5 days early access from 18 Feb"
+  },
+  {
+   "name": "Push Square, 7 Jun 2026",
+   "url": "https://pushsquare.com/news/2026/06/fable-gets-ps5-release-date-and-hayley-atwell-in-latest-gameplay-trailer",
+   "confirms": "Fable comes to PS5 on 23 Feb 2027"
+  },
+  {
+   "name": "MakeTechEasier",
+   "url": "https://maketecheasier.com/fable-launches-on-february-23-2027-on-xbox-ps5-and-pc-and-the-premium-edition-lets-you-play-five-days-early/",
+   "confirms": "Fable 23 Feb 2027 on Xbox, PS5 and PC; Premium Edition plays five days early (headline)"
+  }
+ ],
+ "idly_maths": {
+  "fh6_wait_days": "19 May 2026 (Xbox/PC launch) to 26 Jan 2027 (PS5) = 252 days",
+  "fh6_to_fable_days": "26 Jan 2027 to 23 Feb 2027 = 28 days"
+ }
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "size": 96,
+  "lines": 3,
+  "overflow": false,
+  "top": 962,
+  "credit_line": "Image: Playground Games / Xbox",
+  "slug": "idlynerd-1957-xbox-ps5-preorders",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-21/idlynerd-1957-xbox-ps5-preorders/01.jpg",
+  "scale": 0.625
+ },
+ {
+  "stat": 316,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Alinea Analytics, Eurogamer",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1957-xbox-ps5-preorders",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-21/idlynerd-1957-xbox-ps5-preorders/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 256,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Forza.net, GamingBolt, Gematsu",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1957-xbox-ps5-preorders",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-21/idlynerd-1957-xbox-ps5-preorders/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 284,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: RPG Site, Push Square, Alinea Analytics",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1957-xbox-ps5-preorders",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-21/idlynerd-1957-xbox-ps5-preorders/04.jpg",
+  "scale": null
+ }
+]
