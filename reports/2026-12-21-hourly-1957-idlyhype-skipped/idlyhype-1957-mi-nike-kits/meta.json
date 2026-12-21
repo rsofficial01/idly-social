@@ -1,0 +1,18 @@
+{"idly_article": false, "idly_article_note": "No idly.news article on the Nike x MI kits in candidates.json (hype candidates: 4308, 4254, 4230).",
+ "story_id": null, "format": "news", "christmas_special": false, "monday_special": false,
+ "tags": ["mumbaiindians"], "tag_evidence": "Image owner is Mumbai Indians (its official YouTube video). mumbaiindians.com (the club's own site) links https://www.instagram.com/mumbaiindians.",
+ "photo_source": {"page": "https://www.youtube.com/watch?v=18Ar-c71lYk", "image_url": "lane: youtube_official thumbnail (maxresdefault) of 18Ar-c71lYk",
+   "licence": "official publicity video (Mumbai Indians' own YouTube channel), via the official image lane", "author": "Mumbai Indians",
+   "viewed": false, "faces": "players in kit expected; lane frames faces, desk never downloads it",
+   "what_it_shows": "Thumbnail of MI's official kit-reveal video 'Presenting the new @nike 2027 MumbaiIndians kit. Iconic Blue and Gold - Made Kadak.'"},
+ "framing": {"tool": "lane (pipeline.framing inside lane-render)", "used": {"photo": "lane", "focal": null, "zoom": null}},
+ "credit": "Image: Mumbai Indians (official video)",
+ "lane": {"slug": "2026-12-21-idlyhype-1957-mi-nike-kits", "allowlist_needed": {"youtube_channels": {"name": "Mumbai Indians", "author_url": "https://www.youtube.com/@MumbaiIndians", "channel_id": "UCl23mvQ3321L7zO6JyzhVmg"}}},
+ "sources": [
+  {"name": "Mumbai Indians", "url": "https://www.mumbaiindians.com/news/nike-and-mumbai-indians-unveil-their-first-kits-bringing-their-exciting-new-partnership-to-life-with-signature-designs", "confirms": "first Nike kits unveiled 21 Dec 2026 (article:published_time 2026-12-21T05:29); women's kit limited quantities at Nike.in and shop.mumbaiindians.com from 14 Jan 2027, broader availability in following weeks; men's kit launches in India March 2027; designs (pink sleeves/side panels, waves, gold foil; Sudarshan Chakra zigzags, MI20, 20th season); Dri-FIT, raglan, mesh; 'made kadak'; no prices"},
+  {"name": "Nike India (nike.in homepage banner)", "url": "https://www.nike.in/", "confirms": "'MUMBAI INDIANS KIT - Launching 14 January' and 'The iconic blue. The accented gold. Made kadak.'; no price"},
+  {"name": "Mumbai Indians official YouTube", "url": "https://www.youtube.com/watch?v=18Ar-c71lYk", "confirms": "official reveal: 'Presenting the new @nike 2027 MumbaiIndians kit. Iconic Blue and Gold - Made Kadak.'"},
+  {"name": "Business Today, 25 Oct 2026", "url": "https://www.businesstoday.in/sports/story/after-18-years-nike-returns-to-ipl-through-multi-year-partnership-with-mumbai-indians-563480-2026-10-25", "confirms": "Nike associated with Deccan Chargers in 2008, lasted one season; returns to IPL after 18 years via MI"},
+  {"name": "SportsCafe, 22 Oct 2026", "url": "https://sportscafe.in/cricket/articles/2026/oct/22/nike-set-for-ipl-comeback-after-nearly-two-decades", "confirms": "Nike returns to the IPL for the first time since 2008"},
+  {"name": "Nike newsroom, 21 Oct 2026", "url": "https://about.nike.com/newsroom/releases/nike-and-mumbai-indians-announce-a-multi-year-kit-partnership", "confirms": "multi-year kit partnership for MI women's and men's teams from the 2027 season"}],
+ "idly_maths": {"seasons_without_nike": "IPL seasons 2009..2026 inclusive = 18 (Nike's last IPL team deal was 2008, Deccan Chargers; next is MI from 2027)", "mi_20th_season": "IPL began 2008; 2027 is the 20th season (MI says 20th season, MI20 mark)"}}

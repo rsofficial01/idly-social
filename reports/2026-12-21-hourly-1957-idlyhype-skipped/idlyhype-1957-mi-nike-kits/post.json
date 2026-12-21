@@ -1,0 +1,55 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-1957-mi-nike-kits",
+ "date": "21 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Mumbai Indians",
+  "Nike India",
+  "Business Today",
+  "SportsCafe"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Nike's First Mumbai Indians Kits Are Out, Women's Jersey on Sale First",
+   "photo": "LANE: youtube_official 18Ar-c71lYk (Mumbai Indians)",
+   "photo_credit": "Image: Mumbai Indians (official video)"
+  },
+  {
+   "type": "detail",
+   "stat": "14 JAN",
+   "stat_label": "Women's Kit Goes on Sale First",
+   "bullets": [
+    "Limited stock on Nike India's and MI's online stores",
+    "More stock in the following weeks, MI says",
+    "MI says men's kit launches in India in March 2027"
+   ],
+   "credit_line": "Sources: Mumbai Indians, Nike India"
+  },
+  {
+   "type": "detail",
+   "stat": "2008",
+   "stat_label": "Nike's Last IPL Team Before Mumbai Indians",
+   "bullets": [
+    "Deccan Chargers, for one season",
+    "idly's maths: 18 IPL seasons since without Nike",
+    "2027 is MI's 20th season: an 'MI20' mark"
+   ],
+   "credit_line": "idly's maths. Sources: Business Today, SportsCafe, Mumbai Indians"
+  },
+  {
+   "type": "detail",
+   "stat": "2 KITS",
+   "stat_label": "What MI Says Is on Its New Nike Jerseys",
+   "bullets": [
+    "Women's: blue waves, pink sleeves, gold foil",
+    "Men's: zigzags from the crest's Sudarshan Chakra",
+    "Prices not announced yet"
+   ],
+   "credit_line": "Source: Mumbai Indians"
+  }
+ ]
+}
