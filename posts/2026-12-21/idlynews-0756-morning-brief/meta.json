@@ -1,0 +1,143 @@
+{
+ "account": "idlynews",
+ "headline": "Karnataka Meets Today to Oppose Law Allowing 307 More Lok Sabha Seats",
+ "format": "special",
+ "title": "Morning Brief, Mon 21 Dec 2026. Lead: Karnataka Legislature's two-day special session from 11 am today at Vidhana Soudha to move a resolution against linking women's reservation to delimitation; state BJP wants the House to back the law; law raises Lok Sabha cap 550 to 850 (idly's maths: 307 more seats than 543); SC hearing 6 Jan. Items: Patna schools up to Class 8 shut till 22 Dec, cold day in 19 Bihar districts, fog till 26 Dec; India win U-19 Women's Asia Cup by 65 runs, players did not take trophy from Mohsin Naqvi; Surat sofa godown fire kills nine UP workers; two ships struck and caught fire in Strait of Hormuz.",
+ "idly_article": false,
+ "story_id": null,
+ "christmas_special": false,
+ "monday_special": false,
+ "tags": [],
+ "tag_evidence": "No tag: the cover is an Unsplash photo by an individual photographer (Arif Khan), not a brand or institution's own image.",
+ "case_exceptions": [],
+ "baseline": "No Tamil Nadu item. `python3 -m pipeline.baseline due` run at 08:05 IST (nothing due this week with a new development found). checkcopy's tn keyword warning (delimitation/assent matches) reviewed: no TN claim in the caption; baseline check printed no STOP.",
+ "photo_source": {
+  "page": "https://unsplash.com/photos/qI97C620KMg",
+  "image_url": "https://images.unsplash.com/photo-1588416936097-41850ab3d86d?w=3000&q=90",
+  "licence": "Unsplash License (free to use, not Unsplash+)",
+  "author": "Arif Khan (@passiondroid)",
+  "owner": "Arif Khan",
+  "size": [
+   3000,
+   2250
+  ],
+  "faces": 0,
+  "local": "_work/2026-12-21-hourly-0756/desks/idlynews/vs_unsplash_arif.jpg",
+  "viewed": true,
+  "sha256": "2fdcbdb92d1093d870fc7924ec684c12a79926ce31ab2da52134319d12ae6ea3",
+  "what_it_shows": "Vidhana Soudha, Bengaluru (seat of the Karnataka Legislature): central dome with the Lion Capital, portico, flag and the long colonnaded wing, lawn and railings in front; blue sky; no people visible. Unsplash page title 'Vidhana Soudha building in Bengaluru', location tag Vidhana Soudha Layout, Bengaluru.",
+  "note": "Commons original (iMahesh, CC BY-SA 4.0, centred facade) was first choice but upload.wikimedia.org returned HTTP 429 on every try, so the Unsplash photo of the same building is used."
+ },
+ "framing": {
+  "photo": "_work/2026-12-21-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+  "framing_output": {
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.6,
+   "faces": 0
+  },
+  "focal": [
+   0.55,
+   0.5
+  ],
+  "zoom": 1.0,
+  "full_bleed": true,
+  "note": "focal moved right to 0.55 so the right corner turret is not sliced by the frame edge (at 0.53 its right edge met the crop edge); dome stays centred-left, clear of the logo"
+ },
+ "credit": "Photo: Arif Khan / Unsplash",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+   "confirms": "two-day special session from Mon 21 Dec; resolution: women's reservation historic but should not be linked to delimitation that would 'punish states that have done well in population control'; Central law already has President's assent; continuation of 11th session"
+  },
+  {
+   "name": "New Indian Express",
+   "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/21/two-day-special-session-of-karnataka-legislature-from-today-likely-to-be-stormy",
+   "confirms": "resumes at Vidhana Soudha 11 am Monday, Mon-Tue; govt to place opposition to delimitation on record via resolution; resolution supports women's reservation but says it should not be linked to delimitation"
+  },
+  {
+   "name": "PTI (Deccan Chronicle)",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/karnataka-to-convene-special-legislature-session-on-delimitation-asmite-bill-2013160",
+   "confirms": "BJP members demanded the state ratify the delimitation Bill (12 Dec); Shivakumar: ready to accept women's reservation within existing 543 seats"
+  },
+  {
+   "name": "IANS (Hans India)",
+   "url": "https://www.thehansindia.com/karnataka/congress-committed-to-womens-reservation-opposes-delimitation-karnataka-cm-shivakumar-clarifies-stand-on-resolution-1148115",
+   "confirms": "LoP R. Ashoka sought a resolution / Motion of Thanks backing the bills; BJP state president Vijayendra demanded a Motion of Thanks"
+  },
+  {
+   "name": "Bar & Bench",
+   "url": "https://www.barandbench.com/amp/story/news/lok-sabha-passes-delimitation-bill-constitutional-amendment-to-raise-lok-sabha-strength-to-850",
+   "confirms": "Lok Sabha maximum 550 to 850 (815 states, 35 UTs); govt links expansion 'to give immediate effect to one-third reservation for women'"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications",
+   "confirms": "543 seats now; cap about 850 (815 states, 35 UTs); about one-third of seats for women"
+  },
+  {
+   "name": "LiveLaw",
+   "url": "https://www.livelaw.in/top-stories/plea-in-supreme-court-challenges-constitution-107th-amendment-delimitation-acts-alleges-bills-passed-through-defections-coercion-562859",
+   "confirms": "laws raise Lok Sabha max 550 to 850; assent 12 Dec; challenge in SC"
+  },
+  {
+   "name": "Bar & Bench (SC)",
+   "url": "https://www.barandbench.com/news/supreme-court-agrees-to-hear-delimitation-law-challenge-on-jan-6-but-says-its-role-is-limited",
+   "confirms": "SC to hear the delimitation law challenge on 6 January"
+  },
+  {
+   "name": "AIR",
+   "url": "https://newsonair.gov.in/severe-cold-and-dense-fog-affect-normal-life-in-bihar/",
+   "confirms": "classes up to 8 suspended in Patna and 26 other districts; cold day in 19 districts; dense fog till 26 Dec; Dehri 6.2C"
+  },
+  {
+   "name": "Live Hindustan",
+   "url": "https://www.livehindustan.com/bihar/patna/patna-schools-up-to-class-8-closed-on-december-21-and-22-due-to-cold-201797772745189.html",
+   "confirms": "Patna schools up to Class 8 shut till Tuesday (22 Dec); also https://www.livehindustan.com/bihar/bihar-weather-21-december-dence-fog-for-next-five-days-cold-day-in-19-districts-201797813625596.html (19 districts cold day), https://www.livehindustan.com/bihar/bihar-weather-news-severe-cold-grips-20-districts-dense-fog-expected-till-december-26-201797790140094.html (fog till 26 Dec), https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-shuts-schools-up-to-class-8-until-december-22-amid-cold-201797797403699.html (Muzaffarpur too)"
+  },
+  {
+   "name": "The Hindu (cricket)",
+   "url": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece",
+   "confirms": "beat Sri Lanka by 65 runs in final in Dubai, 20 Dec; refused trophy from Naqvi, ACC president, PCB chair, Pakistan Interior Minister"
+  },
+  {
+   "name": "PTI (The Tribune)",
+   "url": "https://www.tribuneindia.com/news/cricket/u-19-womens-asia-cup-india-colts-beat-sri-lanka-by-65-runs-to-win-title/",
+   "confirms": "172/4, Sri Lanka 107/9; refused trophy from Naqvi"
+  },
+  {
+   "name": "AIR (cricket)",
+   "url": "https://newsonair.gov.in/india-clinch-maiden-acc-under-19-womens-t20-asia-cup-title-defeat-sri-lanka-by-65-runs-in-final/",
+   "confirms": "won by 65 runs in Dubai; 172/4 v 107/9"
+  },
+  {
+   "name": "AIR (Surat)",
+   "url": "https://newsonair.gov.in/gujarat-government-assures-strict-action-against-those-responsible-for-surat-textile-park-fire-tragedy/",
+   "confirms": "fire at sofa/furniture factory-warehouse in RJD Textile Park, Surat, Sunday morning; nine died of suffocation; bodies sent to UP; minister Jitu Vaghani: strict action"
+  },
+  {
+   "name": "PTI (The Tribune)",
+   "url": "https://www.tribuneindia.com/news/india/we-shouted-but-nobody-woke-up-neighbours-desperate-attempts-to-alert-workers-fail-as-surat-fire-kills-9/",
+   "confirms": "nine killed; RJD Textile Park, Ichhapore; call 7.58 am; victims asleep on second floor, died of suffocation from smoke, officials said"
+  },
+  {
+   "name": "DeshGujarat",
+   "url": "https://deshgujarat.com/2026/12/20/9-workers-die-of-suffocation-in-surat-ichhapore-sofa-godown-fire/",
+   "confirms": "nine died of suffocation, sofa godown, RJD Textile Park Ichhapore; all nine from UP; CM ordered strict action; two inquiry committees"
+  },
+  {
+   "name": "The Hindu (Reuters)",
+   "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
+   "confirms": "UKMTO: a bulk carrier and a tanker struck by unknown projectiles, fires on both, no casualties; war since US-Israeli attacks began 28 Feb"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+   "confirms": "Iranian forces said two more tankers hit mines and caught fire in the Strait of Hormuz on Sunday; Iran war live"
+  }
+ ]
+}

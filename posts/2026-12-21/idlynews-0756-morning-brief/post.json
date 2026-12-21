@@ -1,0 +1,90 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "21 Dec 2026",
+ "format": "special",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "The Hindu",
+  "New Indian Express",
+  "Bar & Bench",
+  "LiveLaw",
+  "PTI",
+  "IANS",
+  "Al Jazeera",
+  "AIR",
+  "Live Hindustan",
+  "The Tribune",
+  "DeshGujarat",
+  "Reuters"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Karnataka Meets Today to Oppose Law Allowing 307 More Lok Sabha Seats",
+   "photo": "_work/2026-12-21-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+   "photo_credit": "Photo: Arif Khan / Unsplash",
+   "focal": [
+    0.55,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "307",
+   "stat_label": "Extra Lok Sabha Seats the 850 Cap Allows",
+   "bullets": [
+    "Karnataka House meets 11 am to oppose delimitation",
+    "Its resolution: women's quota yes, delimitation link no",
+    "State BJP wants the House to back the law"
+   ],
+   "credit_line": "idly's maths: 850 minus 543. Sources: The Hindu, New Indian Express, Bar & Bench, PTI, IANS"
+  },
+  {
+   "type": "detail",
+   "stat": "22 DEC",
+   "stat_label": "Patna Shuts Schools Up to Class 8 Amid Cold",
+   "bullets": [
+    "Other Bihar districts also suspend junior classes",
+    "Cold-day conditions in 19 Bihar districts today",
+    "Dense fog forecast till 26 December"
+   ],
+   "credit_line": "Sources: AIR, Live Hindustan"
+  },
+  {
+   "type": "detail",
+   "stat": "65 RUNS",
+   "stat_label": "India Win the U-19 Women's Asia Cup Final",
+   "bullets": [
+    "Beat Sri Lanka in Dubai: 172/4 to 107/9",
+    "Players did not take the trophy from Mohsin Naqvi",
+    "Naqvi heads the ACC, is Pakistan's Interior Minister"
+   ],
+   "credit_line": "Sources: The Hindu, PTI (The Tribune), AIR"
+  },
+  {
+   "type": "detail",
+   "stat": "9 DEAD",
+   "stat_label": "Surat Warehouse Fire Kills Workers From UP",
+   "bullets": [
+    "Sofa godown, RJD Textile Park, Ichhapore, Sunday morning",
+    "Asleep upstairs, they died of smoke, officials say",
+    "Gujarat government promises strict action"
+   ],
+   "credit_line": "Sources: AIR, PTI (The Tribune), DeshGujarat"
+  },
+  {
+   "type": "detail",
+   "stat": "2 SHIPS",
+   "stat_label": "Hit in the Strait of Hormuz; Both Caught Fire",
+   "bullets": [
+    "UK agency UKMTO: unknown projectiles hit carrier, tanker",
+    "Iran's forces say the ships hit mines",
+    "War between the US, Israel and Iran goes on"
+   ],
+   "credit_line": "Sources: The Hindu (Reuters), Al Jazeera"
+  }
+ ]
+}
