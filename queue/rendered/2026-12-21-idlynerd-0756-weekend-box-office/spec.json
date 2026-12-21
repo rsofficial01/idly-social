@@ -103,5 +103,14 @@
     }
   },
   "notes": "Monday special. G1 081909 BUILD (A) with 5 copy fixes, all applied; G2G3 082341 PASS. Image: lane only per G1 (desk-cropped Disney UK still refused). Attempts are @marvel uploads not tried last night; irVNGjRFZGk left out (baked OFFICIAL TRAILER lettering, viewed). Tag @marvel: marvel.com film page links instagram.com/marvel. story false (Stories paused). No idly article: Sources line, no idly.news link.",
-  "created_at": "2026-12-21T08:24:33+05:30"
+  "created_at": "2026-12-21T08:24:33+05:30",
+  "caption_final": "Weekend Box Office, Thursday 17 to Sunday 20 December. All figures are trade-tracker estimates, not the producers' numbers, and the trackers differ.\n\nAvengers: Doomsday made ₹358.65 crore net in India in its first four days by Sacnilk's count; Bollywood Hungama has ₹353.47 crore, with Sunday still being counted. It opened on Thursday 17 December with about ₹125 crore, and Sunday's takings were higher than Saturday's on both trackers.\n\nAvengers: Endgame made ₹373.22 crore net in India in its original 2019 run (Koimoi, Bollywood Hungama). By idly's maths, Doomsday ended its first weekend ₹15-20 crore short of that, depending on the tracker. Endgame's 2026 re-release is not counted.\n\nDune: Part Three made about ₹24 crore in India over the same weekend: ₹24.25 crore net by Sacnilk's count, including Thursday previews, and ₹24.11 crore by Bollywood Hungama's. Doomsday made nearly 15 times as much (idly's maths).\n\nShraddha Kapoor's Eetha added about ₹16 crore in its third weekend (Sacnilk ₹16.25 crore net, Bollywood Hungama ₹15.58 crore) and has made over ₹118 crore in India in 17 days.\n\nOn Thursday 24 December, Shah Rukh Khan's King, directed by Siddharth Anand, and Balakrishna's Telugu film Dada, directed by Gopichand Malineni, open in cinemas.\n\nWhich film did you watch in a cinema this weekend?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, The Hans India\n\n#AvengersDoomsday #DunePartThree #Eetha #BoxOffice #idlynerd\n\nImage: Marvel Entertainment (official trailer)",
+  "image_credit": "Image: Marvel Entertainment (official trailer)",
+  "lane": {
+    "spec_sha256": "44d6080f7129494ce9296f476928aff81c3eb5855596ff7262b7284375a32b8f",
+    "rendered_at": "2026-12-21T02:55:32+00:00",
+    "resolver": "youtube_official",
+    "source_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "image_url": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/maxresdefault.jpg"
+  }
 }

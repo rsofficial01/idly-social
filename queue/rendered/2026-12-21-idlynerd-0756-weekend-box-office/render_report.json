@@ -1,0 +1,237 @@
+{
+  "slug": "2026-12-21-idlynerd-0756-weekend-box-office",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-21T02:55:32+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=Fg0jyss_YnU",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "source_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "image_url": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/maxresdefault.jpg",
+    "credit": "Image: Marvel Entertainment (official trailer)",
+    "organisation": "Marvel Entertainment",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=Wb8Tq_HD4E8: author 'Marvel Entertainment' https://www.youtube.com/@marvel, title 'Avengers: Doomsday | Final Trailer | In Theaters December 18'",
+      "thumbnail https://i.ytimg.com/vi/Wb8Tq_HD4E8/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@marvel",
+    "video_title": "Avengers: Doomsday | Final Trailer | In Theaters December 18"
+  },
+  "faces": [
+    [
+      559.8,
+      125.9,
+      144.0,
+      172.2,
+      0.775
+    ]
+  ],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.4936,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      344.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [
+      [
+        372,
+        197,
+        707,
+        598
+      ]
+    ],
+    "logo_saliency": 0.73,
+    "notes": [
+      "1 face(s) detected"
+    ],
+    "faces_src": [
+      [
+        559.8,
+        125.9,
+        144.0,
+        172.2,
+        0.775
+      ]
+    ],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 8 known items, 4 needing care (gim-2019-committed: disputed, gim-2019-realised: single_source, tvk-seats-2026: single_source, tvk-strength-after-bypolls: disputed); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Marvel Entertainment (official trailer)",
+      "Sources: Sacnilk, Bollywood Hungama",
+      "idly's maths. Sources: Sacnilk, Bollywood Hungama, Koimoi",
+      "idly's maths. Sources: Sacnilk, Bollywood Hungama",
+      "Sources: Sacnilk, Bollywood Hungama",
+      "Sources: Sacnilk, Koimoi, The Hans India"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 82,
+      "lines": 3,
+      "overflow": false,
+      "top": 1004,
+      "credit_line": "Image: Marvel Entertainment (official trailer)",
+      "slug": "2026-12-21-idlynerd-0756-weekend-box-office",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 208,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-21-idlynerd-0756-weekend-box-office",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 192,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Sacnilk, Bollywood Hungama, Koimoi",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-21-idlynerd-0756-weekend-box-office",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 276,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-21-idlynerd-0756-weekend-box-office",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 220,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-21-idlynerd-0756-weekend-box-office",
+      "slide": 5,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 268,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk, Koimoi, The Hans India",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-21-idlynerd-0756-weekend-box-office",
+      "slide": 6,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "caption_final": "Weekend Box Office, Thursday 17 to Sunday 20 December. All figures are trade-tracker estimates, not the producers' numbers, and the trackers differ.\n\nAvengers: Doomsday made ₹358.65 crore net in India in its first four days by Sacnilk's count; Bollywood Hungama has ₹353.47 crore, with Sunday still being counted. It opened on Thursday 17 December with about ₹125 crore, and Sunday's takings were higher than Saturday's on both trackers.\n\nAvengers: Endgame made ₹373.22 crore net in India in its original 2019 run (Koimoi, Bollywood Hungama). By idly's maths, Doomsday ended its first weekend ₹15-20 crore short of that, depending on the tracker. Endgame's 2026 re-release is not counted.\n\nDune: Part Three made about ₹24 crore in India over the same weekend: ₹24.25 crore net by Sacnilk's count, including Thursday previews, and ₹24.11 crore by Bollywood Hungama's. Doomsday made nearly 15 times as much (idly's maths).\n\nShraddha Kapoor's Eetha added about ₹16 crore in its third weekend (Sacnilk ₹16.25 crore net, Bollywood Hungama ₹15.58 crore) and has made over ₹118 crore in India in 17 days.\n\nOn Thursday 24 December, Shah Rukh Khan's King, directed by Siddharth Anand, and Balakrishna's Telugu film Dada, directed by Gopichand Malineni, open in cinemas.\n\nWhich film did you watch in a cinema this weekend?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, The Hans India\n\n#AvengersDoomsday #DunePartThree #Eetha #BoxOffice #idlynerd\n\nImage: Marvel Entertainment (official trailer)",
+  "story": {
+    "status": "off",
+    "reasons": [
+      "the spec says \"story\": false"
+    ],
+    "file": null
+  }
+}
