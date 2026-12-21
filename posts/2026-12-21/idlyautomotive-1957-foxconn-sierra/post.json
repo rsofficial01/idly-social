@@ -1,0 +1,61 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1957-foxconn-sierra",
+ "date": "21 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Autocar Professional",
+  "LawChakra",
+  "Rushlane",
+  "Autocar India",
+  "Tata Motors"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Court Halts iPhone Assembler Foxconn's SUV Over Tata Sierra Copy Claim",
+   "photo": "_work/2026-12-21-hourly-1957/desks/idlyautomotive/frame1/cover_source.png",
+   "photo_credit": "Image: Tata Motors",
+   "focal": [
+    0.449,
+    0.9
+   ],
+   "zoom": 1.4
+  },
+  {
+   "type": "detail",
+   "stat": "16 DEC",
+   "stat_label": "A Temporary Ban, Ordered Before Foxconn Was Heard",
+   "bullets": [
+    "Madras High Court, Justice P.B. Balaji",
+    "No making, selling or advertising Foxconn's SUV",
+    "Covers parent Hon Hai and four other Foxconn firms"
+   ],
+   "credit_line": "Sources: Autocar Professional, LawChakra, Rushlane"
+  },
+  {
+   "type": "detail",
+   "stat": "323 DAYS",
+   "stat_label": "From the New Sierra's Launch to Foxconn's Design Filing",
+   "bullets": [
+    "New Sierra launched 25 Nov 2025; Foxconn filed 14 Oct 2026",
+    "Tata cites roofline, glasshouse, grille, headlamps, dashboard",
+    "Court saw a prima facie 'striking similarity'"
+   ],
+   "credit_line": "idly's maths. Sources: Tata Motors, Autocar India, Autocar Professional"
+  },
+  {
+   "type": "detail",
+   "stat": "12 JAN",
+   "stat_label": "Next Hearing, When Foxconn Can Contest the Ban",
+   "bullets": [
+    "14 Oct: Foxconn files its SUV design in India",
+    "30 Oct: shows it in Taipei; no India launch set",
+    "Nov 2026: Foxconn design registered; Tata seeks cancellation"
+   ],
+   "credit_line": "idly's timeline. Sources: Autocar India, Autocar Professional, LawChakra"
+  }
+ ]
+}

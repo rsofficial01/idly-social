@@ -1,0 +1,86 @@
+{
+ "idly_article": false,
+ "idly_article_note": "No idly.news article on this story: not in candidates.json (no 'Foxconn' or 'Sierra' entry in any account's 24 h list) and the API search for Foxconn returned nothing; caption uses a Sources line.",
+ "story_id": null,
+ "format": "news",
+ "christmas_special": false,
+ "monday_special": false,
+ "tags": [
+  "tata.cars.official"
+ ],
+ "tag_evidence": "The cover is Tata Motors' own press image. Tata's own site links its Instagram as https://www.instagram.com/tata.cars.official in the footer of the Sierra page (https://cars.tatamotors.com/sierra/ice.html -> tata.cars) and of both Sierra press releases (25 Nov 2025 launch; Dec 2025 bookings), checked 21 Dec 2026.",
+ "photo_source": {
+  "page": "https://cars.tatamotors.com/article/press-release/tata-sierra-storms-the-market-with-over-70000-order-confirmations-on-day-1-of-bookings-opening.html (redirects to tata.cars)",
+  "image_url": "https://tata.cars/content/dam/tml/pv/news/press-release/december/image-1-tata-sierra.jpg",
+  "licence": "Tata Motors press release image (maker's own media; editorial use, credited)",
+  "author": "Tata Motors Passenger Vehicles",
+  "owner": "Tata Motors",
+  "size": [
+   4134,
+   2753
+  ],
+  "viewed": true,
+  "faces": 0,
+  "sha256": "e0498fee2d48febd8f011577e217618a7a0cec10e9cf94d1eebdcc7ab52e1f88",
+  "what_it_shows": "The new Tata Sierra (yellow, black roof, SIERRA lettering on the bonnet strip and Tata logo on the nose) parked on a grassy plain with mountains behind, front three-quarter view showing the roofline and the Sierra's wraparound rear glasshouse that the case is about; a dead tree trunk in the foreground; no people, no number plate text, no watermark or text overlay."
+ },
+ "framing": {
+  "tool": "python3 -m pipeline.framing dl51/img.jpg frame1 -> ok, focal [0.5,0.5], zoom 1.0, upscale 0.49 (downscaled), faces 0. At zoom 1.0 the car sits at 50-72% of the frame height (under the headline), so I used focal [0.449, 0.9], zoom 1.4 (crop 1573x1966 from x 1070, y 787; still a downscale, 0.69x): car whole at roughly x 39-1040, y 402-824 of 1080x1350; roofline/glasshouse above the headline block, lower wheels under the gradient.",
+  "used": {
+   "photo": "_work/2026-12-21-hourly-1957/desks/idlyautomotive/frame1/cover_source.png",
+   "focal": [
+    0.449,
+    0.9
+   ],
+   "zoom": 1.4
+  }
+ },
+ "credit": "Image: Tata Motors",
+ "sources": [
+  {
+   "name": "Autocar Professional",
+   "url": "https://www.autocarpro.in/news/madras-high-court-temporarily-bars-foxconn-from-launching-model-a-over-tata-sierra-design-claims-136726",
+   "confirms": "21 Dec 2026: Madras HC, Justice P.B. Balaji, order 16 Dec 2026; interim injunction (before the other side is fully heard) barring Foxconn entities from manufacturing, testing, advertising or selling 'Model A'; Hon Hai + Ennoconn India + three other Foxconn entities; Tata cites roofline, glasshouse, grille, headlamps, dashboard; Designs Act 2000, Copyright Act s.17(c), passing off; prima facie 'striking similarity' with a design Hon Hai registered in India in Nov 2026; Tata seeks cancellation before the Design Controller; next hearing 12 Jan 2027; original Sierra 1991, relaunched Nov 2025; Foxconn had not announced a launch."
+  },
+  {
+   "name": "LawChakra",
+   "url": "https://lawchakra.in/high-court/madras-high-court/tata-sierra-design/",
+   "confirms": "21 Dec 2026 18:21 IST: C.S. (Comm. Div.) No. 360 of 2026, Tata Motors Passenger Vehicles v. Ennoconn India & Ors.; Justice PB Balaji, 16 Dec 2026; ex parte interim injunction restraining Hon Hai, Ennoconn India and three other Foxconn group companies from 'making, selling or advertising any vehicle, including the Model A+' imitating the Sierra; Tata cites grille, headlamps, tail-lamps, roofline, glasshouse, pillars, wheel arches, alloys, tailgate, dashboard, console, seats; 'striking similarity'; Hon Hai design registration No. 521956-001 (Nov 2026), cancellation sought; next hearing 12 Jan 2027."
+  },
+  {
+   "name": "Rushlane",
+   "url": "https://www.rushlane.com/did-foxconn-copy-sierra-design-madras-high-court-grants-tata-relief-12563722.html",
+   "confirms": "21 Dec 2026 (feed summary; article page behind a bot check, not worked around): 'Madras High Court has granted an interim injunction against Foxconn following Tata Motors' allegations of design infringement involving its Model A+ electric SUV.'"
+  },
+  {
+   "name": "Autocar India",
+   "url": "https://www.autocarindia.com/car-news/iphone-assembler-foxconn-patents-model-a-electric-suv-in-india-441452",
+   "confirms": "30 Nov 2026: 'iPhone assembler Foxconn'; design filed in India 14 Oct 2026; shown at Hon Hai Tech Day, Taipei, 30 Oct 2026; a reference EV platform for carmakers; no Indian launch or partner announced; right-side glass area similar to the Sierra."
+  },
+  {
+   "name": "Autocar Professional (Model A+ filing)",
+   "url": "https://www.autocarpro.in/news/foxconn-files-model-a-electric-suv-design-patent-in-india-136247",
+   "confirms": "30 Nov 2026: 'The design filing was submitted on October 14, 2026'; shown 'at Hon Hai Tech Day in Taipei on October 30, 2026'; Foxconn as contract/manufacturing partner for automakers; no Indian adopter yet."
+  },
+  {
+   "name": "Tata Motors press release, 25 Nov 2025",
+   "url": "https://cars.tatamotors.com/article/press-release/the-legend-returns-tata-motors-launches-the-all-new-sierra.html",
+   "confirms": "All-new Sierra launched 25 Nov 2025; 'When the Sierra debuted in 1991'."
+  },
+  {
+   "name": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/tech/iphone-maker-foxconn-patents-model-a-electric-suv-design-in-india-eyes-automaker-partnerships",
+   "confirms": "Second source (headline) for Foxconn as the iPhone assembler/maker filing the SUV design in India; first is Autocar India's 'iPhone assembler Foxconn'."
+  },
+  {
+   "name": "Autocar Professional, 25 Nov 2025",
+   "url": "https://www.autocarpro.in/news/tata-motors-launches-sierra-at-starting-price-of-rs-1149-lakh-129905",
+   "confirms": "Second source for the new Sierra's launch on 25 Nov 2025 ('Tata Motors today launched Sierra', published 25 Nov 2025)."
+  }
+ ],
+ "idly_maths": {
+  "timeline": "idly's timeline on slide 4 from the dated facts above: 14 Oct filing, 30 Oct Taipei reveal, Nov 2026 registration, 16 Dec order, 12 Jan 2027 hearing.",
+  "counts": "Hon Hai + four other Foxconn firms = Hon Hai, Ennoconn India and three other group companies (both order reports).",
+  "days_launch_to_filing": "323 days = 25 Nov 2025 (new Sierra launch: Tata Motors press release dated 'Mumbai, November 25, 2025'; Autocar Professional 25 Nov 2025 'Tata Motors today launched Sierra' https://www.autocarpro.in/news/tata-motors-launches-sierra-at-starting-price-of-rs-1149-lakh-129905) to 14 Oct 2026 (Foxconn design filing: Autocar India and Autocar Professional, 30 Nov 2026). Python date difference: 323."
+ }
+}
