@@ -1,0 +1,72 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-drops-this-week",
+ "date": "21 Dec 2026",
+ "format": "special",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Nike",
+  "Complex",
+  "Sneaker News",
+  "Superkicks",
+  "VegNonVeg"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Jordan Made Only 2,300 Pairs of This Cowboy AJ4. It Drops Saturday",
+   "photo": "_work/2026-12-21-hourly-0756/desks/idlyhype/frame_bin23/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.5,
+    1.0
+   ],
+   "zoom": 1.08
+  },
+  {
+   "type": "detail",
+   "stat": "26 DEC",
+   "stat_label": "Air Jordan 4 'Bin 23': Only 2,300 Pairs",
+   "bullets": [
+    "$355 on SNKRS: about ₹32,784 at ₹92.35/$",
+    "Bolo-inspired laces, a wax stamp, shoe trees",
+    "Not listed at Superkicks or VegNonVeg today"
+   ],
+   "credit_line": "idly's maths (rupee's 18 Dec close). Sources: Nike, Complex, Sneaker News, The Hindu"
+  },
+  {
+   "type": "detail",
+   "stat": "₹16,995",
+   "stat_label": "Women's Air Jordan 1 High 'Antique Silver' at Superkicks",
+   "bullets": [
+    "Marked 'Coming Soon'; women's UK 4 to 7",
+    "Global release 26 Dec; $185 in the US",
+    "₹90 under its US price: ₹17,085 at ₹92.35/$"
+   ],
+   "credit_line": "idly's maths. Sources: Superkicks (checked 21 Dec), Hypebeast, Sole Retriever"
+  },
+  {
+   "type": "detail",
+   "stat": "24 DEC",
+   "stat_label": "Air Jordan 8 'Knicks' Lands on Christmas Eve",
+   "bullets": [
+    "$215 on SNKRS: about ₹19,855",
+    "Black, safety orange and racer blue",
+    "Not listed at Superkicks or VegNonVeg today"
+   ],
+   "credit_line": "idly's maths at ₹92.35/$. Sources: Nike, Complex, Superkicks, VegNonVeg"
+  },
+  {
+   "type": "detail",
+   "stat": "26 DEC",
+   "stat_label": "Nike KD 6 'Christmas' Returns From 2013",
+   "bullets": [
+    "$135 for adults: about ₹12,467",
+    "Light crimson, metallic gold and green glow",
+    "Not listed at Superkicks or VegNonVeg today"
+   ],
+   "credit_line": "idly's maths at ₹92.35/$. Sources: Nike, Sneaker News, Sneaker Bar Detroit"
+  }
+ ]
+}

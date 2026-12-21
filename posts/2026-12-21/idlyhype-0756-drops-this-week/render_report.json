@@ -1,0 +1,102 @@
+[
+ {
+  "size": 88,
+  "lines": 3,
+  "overflow": false,
+  "top": 986,
+  "credit_line": "Image: Nike",
+  "slug": "idlyhype-0756-drops-this-week",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "/home/user/idly-social/posts/2026-12-21/idlyhype-0756-drops-this-week/01.jpg",
+  "scale": 0.405
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths (rupee's 18 Dec close). Sources: Nike, Complex, Sneaker News, The Hindu",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-drops-this-week",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-21/idlyhype-0756-drops-this-week/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Superkicks (checked 21 Dec), Hypebeast, Sole Retriever",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-drops-this-week",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-21/idlyhype-0756-drops-this-week/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths at ₹92.35/$. Sources: Nike, Complex, Superkicks, VegNonVeg",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-drops-this-week",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-21/idlyhype-0756-drops-this-week/04.jpg",
+  "scale": null
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths at ₹92.35/$. Sources: Nike, Sneaker News, Sneaker Bar Detroit",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-drops-this-week",
+  "slide": 5,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-21/idlyhype-0756-drops-this-week/05.jpg",
+  "scale": null
+ }
+]

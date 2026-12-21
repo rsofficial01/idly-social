@@ -1,0 +1,49 @@
+{
+ "idly_article": false,
+ "story_id": null,
+ "account": "idlyhype",
+ "format": "special",
+ "christmas_special": false,
+ "monday_special": true,
+ "special": "Monday special: Drops This Week (21-27 Dec)",
+ "tags": [],
+ "tag_evidence": "No tag: Nike's Bin 23 launch page links no Jordan or Nike Instagram handle (only the photographer's @eightsecs), so no brand handle is confirmed on the brand's own page.",
+ "case_exceptions": [],
+ "photo_source": {
+  "page": "https://www.nike.com/launch/t/air-jordan-4-bin-23-wild-wild-west",
+  "image_url": "https://static.nike.com/a/images/w_2880,c_limit,q_100,f_jpg,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/034da4f9-5354-45b9-861e-6f393c699daa/air-jordan-4-bin-23-wild-wild-west-ja3588-200-release-date.jpg",
+  "licence": "Nike's own official product imagery for the Air Jordan 4 'Bin 23' (JA3588-200) on its launch page (brand imagery, editorial use), credited Image: Nike",
+  "author": "Nike",
+  "owner": "Nike (Jordan Brand)",
+  "size": [2880, 3600],
+  "viewed": true,
+  "faces": 0,
+  "sha256": "316fb3e83547fc8f8fa2b47a7a5ec235ca5535c7370eb2c10c5c8d438769a104",
+  "local": "_work/2026-12-21-hourly-0756/desks/idlyhype/bin23_pair_grey.jpg",
+  "what_it_shows": "Studio product shot of a pair of brown Air Jordan 4 'Bin 23' sneakers (cream midsoles, red lining, embossed tongues), three-quarter front view, on Nike's light grey product underlay; image id 034da4f9 from the launch page gallery; no people, no watermark. Not one of the Ivan McClellan rodeo photos."
+ },
+ "framing": {
+  "tool": "python3 -m pipeline.framing",
+  "photo": "_work/2026-12-21-hourly-0756/desks/idlyhype/frame_bin23/cover_source.png",
+  "planned": {"focal": [0.5, 0.5], "zoom": 1.0, "upscale": 0.38, "faces": 0},
+  "used": {"focal": [0.5, 1.0], "zoom": 1.08},
+  "why": "lifts the pair to about y 420-935 of 1350, above the headline text (starts about y 1000) and well below the logo; both shoes whole (left toe about x 38, right heel about x 1040)"
+ },
+ "idly_maths": "Rs 92.35/$ (18 Dec close). 355 x 92.35 = 32,784.25 -> 32,784; 215 x 92.35 = 19,855.25 -> 19,855; 135 x 92.35 = 12,467.25 -> 12,467; 185 x 92.35 = 17,084.75 -> 17,085.",
+ "sources": [
+  {"name": "Nike launch page (AJ4 Bin 23)", "url": "https://www.nike.com/launch/t/air-jordan-4-bin-23-wild-wild-west", "confirms": "$355.00; Available 12/26; bolo-inspired laces, wax stamp, Bin 23 packaging, dust bag and shoe trees; Western theme; SKU JA3588-200"},
+  {"name": "Complex", "url": "https://www.complex.com/sneakers/a/victor-deng/bin-23-air-jordan-4-everything-you-need-to-know", "confirms": "releases 26 Dec 2026; $355; capped at 2,300 pairs; SNKRS and select retailers; cowboy-style design"},
+  {"name": "Sneaker News", "url": "https://sneakernews.com/2026/12/14/air-jordan-4-bin23-release-date-ja3588-200/", "confirms": "26 Dec 2026, $355, stock limited to 2,300 units, JA3588-200"},
+  {"name": "Nike launch page (AJ8 Knicks)", "url": "https://www.nike.com/launch/t/air-jordan-8-racer-blue-and-safety-orange", "confirms": "$215.00; Available 12/24; Racer Blue and Safety Orange; SKU IX8479-010"},
+  {"name": "Complex December Jordans", "url": "https://www.complex.com/sneakers/a/victor-deng/air-jordan-release-dates-december-2026-space-jam-jordan-11", "confirms": "AJ8 'Knicks' Thursday 24 Dec, $215"},
+  {"name": "Nike launch page (KD 6 Christmas)", "url": "https://www.nike.com/launch/t/kd-6-christmas-light-crimson-and-green-glow", "confirms": "$135.00 adult; Available 12/26; 'the low-profile hoops shoe from 2013'; Light Crimson, Chile Red, Metallic Gold and Green Glow; SKU IQ0145-600"},
+  {"name": "Sneaker News", "url": "https://sneakernews.com/2026/12/14/nike-kd-6-christmas-2026-iq0145-600/", "confirms": "KD 6 'Christmas' 26 Dec via SNKRS, $135"},
+  {"name": "Sneaker Bar Detroit", "url": "https://sneakerbardetroit.com/nike-kd-6-christmas-2026/", "confirms": "adult pairs $135; light crimson/metallic gold-green glow"},
+  {"name": "Superkicks", "url": "https://www.superkicks.in/products/jordan-air-jordan-1-retro-high-og-black-antique-silver-smoke-grey-white", "confirms": "women's AJ1 Retro High OG black/antique silver-smoke grey-white Rs 16,995 'MRP (Inclusive of all taxes)', 'COMING SOON', UK 4-7 (checked 21 Dec 08:2x IST)"},
+  {"name": "Hypebeast", "url": "https://hypebeast.com/2026/12/air-jordan-1-retro-high-og-antique-silver-ix6373-005-release-info", "confirms": "AJ1 Retro High OG 'Antique Silver' IX6373-005: 26 Dec, $185"},
+  {"name": "Sole Retriever", "url": "https://www.soleretriever.com/news/articles/air-jordan-1-retro-high-og-antique-silver-official-images", "confirms": "women's sizing, $185 retail, 26 Dec"},
+  {"name": "Superkicks / VegNonVeg searches", "url": "https://www.vegnonveg.com/search?q=air%20jordan%208", "confirms": "no AJ8 'Knicks', no KD 6 'Christmas', no AJ4 'Bin 23' at Superkicks (store search: knicks, jordan 8, bin23, bin 23, kd 6) or VegNonVeg (search: air jordan 8, kd 6, bin 23), checked 21 Dec morning"},
+  {"name": "The Hindu", "url": "https://www.thehindu.com/business/markets/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830800.ece", "confirms": "rupee closed at 92.35 per $ on Fri 18 Dec 2026"},
+  {"name": "Free Press Journal", "url": "https://www.freepressjournal.in/business/rupee-slips-to-9235-against-us-dollar-strong-greenback-costly-crude-fuel-third-straight-decline", "confirms": "rupee closed provisionally at 92.35 per $, 18 Dec 2026"}
+ ]
+}
