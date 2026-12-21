@@ -1,0 +1,84 @@
+{
+ "idly_article": false,
+ "idly_article_note": "candidates.json had only #4296 (Surat fire) for idlynews; no idly.news article on CLAT 2027 in the window",
+ "story_id": null,
+ "format": "news",
+ "christmas_special": false,
+ "monday_special": false,
+ "tags": [],
+ "tag_evidence": "Commons photo by a private Commons user; no image-owner brand to tag",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:National_Law_School_of_India_University,_Bangalore,_India_-_20130524-01.JPG",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/National_Law_School_of_India_University%2C_Bangalore%2C_India_-_20130524-01.JPG/1920px-National_Law_School_of_India_University%2C_Bangalore%2C_India_-_20130524-01.JPG",
+  "licence": "CC BY-SA 4.0",
+  "author": "Smuconlaw (Wikimedia Commons user; uploaded as Sgconlaw), own work, 24 May 2013",
+  "size": [
+   1920,
+   2868
+  ],
+  "local": "_work/2026-12-21-hourly-1957/desks/idlynews/dl12/nlsiu01_1920.jpg",
+  "sha256": "0bb558fe6f52c13dd02cdb642d8d1808db8cb21eb0c04b4f0cddb6de531bbb1a",
+  "viewed": true,
+  "faces": 0,
+  "what_it_shows": "Entrance block of the National Law School of India University, Bengaluru (home of the Consortium of NLUs' secretariat; its notices carry NLSIU's Nagarbhavi address): red-brick and white facade with the NLSIU crest and 'NLSIU' lettering over the entrance, trees both sides, paved path. Three small, distant figures near the steps at the bottom (a staff member sweeping, two men talking); YuNet finds no face; at 1280 px their faces are ~20 px and not identifiable; in the cover crop they sit at ~66-83% height, under the headline block.",
+  "note": "upload.wikimedia.org returned 429 to curl; the 1920px thumbnail (sharper, per reviewer G2G3 note) was fetched via WebFetch and passed through dl.py (file://): 1920x2868, faces=0"
+ },
+ "framing": {
+  "tool": "python3 -m pipeline.framing (frame2) -> ok, focal [0.5, 0.5], zoom 1.0, upscale 0.56, faces 0",
+  "used": {
+   "photo": "_work/2026-12-21-hourly-1957/desks/idlynews/frame2/cover_source.png",
+   "focal": [
+    0.0,
+    1.0
+   ],
+   "zoom": 1.12
+  },
+  "why": "left- and bottom-aligned 4:5 crop at zoom 1.12 (about x 0-1143, y 484-1912 of 1280x1912): the NLSIU crest and lettering sit right of centre at ~42% height, above the headline block; the centred logo sits over red brick, not the white wall"
+ },
+ "credit": "Photo: Smuconlaw / Wikimedia Commons, CC BY-SA 4.0",
+ "sources": [
+  {
+   "name": "LiveLaw, 21 Dec 2026 (1:49 PM)",
+   "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-clat-ug-counselling-question-paper-563490",
+   "confirms": "Consortium told Delhi HC on Monday 21 Dec it will not proceed with CLAT UG 2027 counselling; Justice Jasmeet Singh; preparing SC application to transfer all CLAT matters to one High Court; batch of petitions on correctness of final answer key published 18.12.2026; one petition challenges five Set C questions; registration closes 28.12.2026 10 PM, first allotment list 07.01.2027 10 AM"
+  },
+  {
+   "name": "Bar & Bench, 21 Dec 2026",
+   "url": "https://www.barandbench.com/news/clat-ug-2027-counselling-on-hold-nlu-consortium-to-delhi-high-court",
+   "confirms": "CLAT UG 2027 counselling on hold, Consortium to Delhi HC (Justice Jasmeet Singh); transfer application being prepared; petitioner challenged five answers in Set C of the 6 Dec exam; final key released 18 Dec"
+  },
+  {
+   "name": "Bar & Bench, 21 Dec 2026 (other High Courts)",
+   "url": "https://www.barandbench.com/news/litigation/clat-2027-answer-key-challenged-before-punjab-haryana-patna-and-jharkhand-high-courts-fresh-plea-in-delhi-hc",
+   "confirms": "pleas in Patna and Jharkhand HCs (also P&H) and a fresh Delhi plea; provisional key 9 Dec, objections to 11 Dec, final key 18 Dec, first allotment list 7 Jan 2027"
+  },
+  {
+   "name": "LiveLaw, Patna HC plea",
+   "url": "https://www.livelaw.in/high-court/patna-high-court/plea-moved-in-patna-high-court-challenging-2027-clat-ug-final-answer-key-563557",
+   "confirms": "plea in Patna HC challenging the 18.12.2026 final key, seeks to restrain first allotment list"
+  },
+  {
+   "name": "LiveLaw, Jharkhand HC plea",
+   "url": "https://www.livelaw.in/high-court/jharkhand-high-court/clat-ug-2027-plea-in-jharkhand-high-court-challenges-final-answer-key-seeks-fresh-evaluation-563424",
+   "confirms": "plea in Jharkhand HC challenging the final key, seeks fresh evaluation and interim protection against counselling"
+  },
+  {
+   "name": "LiveLaw, 20 Dec 2026",
+   "url": "https://www.livelaw.in/top-stories/clat-2027-results-face-backlash-over-alleged-ai-usage-wrong-answers-rank-disparities-563410",
+   "confirms": "exam 6 Dec; results and final key 18 Dec; four UG answers modified (one GK, three Quantitative Techniques)"
+  },
+  {
+   "name": "Bar & Bench, 18 Dec 2026",
+   "url": "https://www.barandbench.com/news/lawschools/consortium-of-nlus-declares-clat-2027-result",
+   "confirms": "results declared 18 Dec; exam 6 Dec; final key modified 4 UG and 3 PG answers"
+  },
+  {
+   "name": "Consortium of NLUs: Instructions for the Admissions Counselling Process (18 Dec 2026) and Results notification",
+   "url": "https://consortiumofnlus.ac.in/clat-2027/",
+   "confirms": "registration opens 6 PM 18 Dec, closes 10 PM 28 Dec 2026; first allotment list 10 AM 7 Jan 2027; exam 6 Dec 2026; results 18 Dec; notifications list (checked 20:10 IST 21 Dec) shows nothing after 18 Dec: no revised schedule"
+  }
+ ],
+ "idly_maths": {
+  "days_exam_to_pause": "6 Dec to 21 Dec 2026 = 15 days"
+ }
+}

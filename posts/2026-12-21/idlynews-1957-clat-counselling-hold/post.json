@@ -1,0 +1,59 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1957-clat-counselling-hold",
+ "date": "21 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "LiveLaw",
+  "Bar & Bench",
+  "Consortium of NLUs"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "CLAT UG Counselling on Hold: NLU Seats Now Wait on the Courts",
+   "photo": "_work/2026-12-21-hourly-1957/desks/idlynews/frame2/cover_source.png",
+   "photo_credit": "Photo: Smuconlaw / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.0,
+    1.0
+   ],
+   "zoom": 1.12
+  },
+  {
+   "type": "detail",
+   "stat": "21 DEC",
+   "stat_label": "NLU Consortium Tells Delhi High Court It Won't Proceed",
+   "bullets": [
+    "No CLAT UG 2027 counselling for now",
+    "Petitioners allege errors in the 18 Dec final key",
+    "It plans to seek SC transfer of all CLAT cases"
+   ],
+   "credit_line": "Sources: LiveLaw, Bar & Bench"
+  },
+  {
+   "type": "detail",
+   "stat": "28 DEC",
+   "stat_label": "The Schedule the Pause Puts in Doubt",
+   "bullets": [
+    "18 Dec notice: registration closes 28 Dec, 10 PM",
+    "First allotment list set for 7 Jan, 10 AM",
+    "No revised dates on the Consortium's site yet"
+   ],
+   "credit_line": "Sources: Consortium of NLUs notice (18 Dec), LiveLaw, Bar & Bench"
+  },
+  {
+   "type": "detail",
+   "stat": "15 DAYS",
+   "stat_label": "From Exam Day to Counselling Pause",
+   "bullets": [
+    "6 Dec: exam; 9 Dec: provisional answer key",
+    "18 Dec: results; final key changed 4 UG answers",
+    "By 21 Dec: pleas in Delhi, Patna, Jharkhand HCs"
+   ],
+   "credit_line": "idly's count. Sources: Consortium of NLUs, LiveLaw, Bar & Bench"
+  }
+ ]
+}
