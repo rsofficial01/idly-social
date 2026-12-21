@@ -1,0 +1,107 @@
+{
+  "slug": "2026-12-21-idlynerd-0756-weekend-box-office",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "Weekend Box Office 17-20 Dec: Avengers: Doomsday four-day India total, gap to Endgame's 2019 run, Dune: Part Three, Eetha, King and Dada on 24 Dec",
+  "headline": "Avengers: Doomsday Is Within ₹20 Crore of Endgame's 2019 India Run",
+  "caption": "Weekend Box Office, Thursday 17 to Sunday 20 December. All figures are trade-tracker estimates, not the producers' numbers, and the trackers differ.\n\nAvengers: Doomsday made ₹358.65 crore net in India in its first four days by Sacnilk's count; Bollywood Hungama has ₹353.47 crore, with Sunday still being counted. It opened on Thursday 17 December with about ₹125 crore, and Sunday's takings were higher than Saturday's on both trackers.\n\nAvengers: Endgame made ₹373.22 crore net in India in its original 2019 run (Koimoi, Bollywood Hungama). By idly's maths, Doomsday ended its first weekend ₹15-20 crore short of that, depending on the tracker. Endgame's 2026 re-release is not counted.\n\nDune: Part Three made about ₹24 crore in India over the same weekend: ₹24.25 crore net by Sacnilk's count, including Thursday previews, and ₹24.11 crore by Bollywood Hungama's. Doomsday made nearly 15 times as much (idly's maths).\n\nShraddha Kapoor's Eetha added about ₹16 crore in its third weekend (Sacnilk ₹16.25 crore net, Bollywood Hungama ₹15.58 crore) and has made over ₹118 crore in India in 17 days.\n\nOn Thursday 24 December, Shah Rukh Khan's King, directed by Siddharth Anand, and Balakrishna's Telugu film Dada, directed by Gopichand Malineni, open in cinemas.\n\nWhich film did you watch in a cinema this weekend?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, The Hans India\n\n#AvengersDoomsday #DunePartThree #Eetha #BoxOffice #idlynerd",
+  "alt_text": "An official Avengers: Doomsday still from Marvel's YouTube channel under the headline \"Avengers: Doomsday Is Within ₹20 Crore of Endgame's 2019 India Run\"; the next slides give Doomsday's four-day India totals by tracker, idly's maths on the gap to Endgame's 2019 run, Dune: Part Three's and Eetha's weekends, and King and Dada opening on Thursday 24 December.",
+  "sources": [
+    "Sacnilk",
+    "Bollywood Hungama",
+    "Koimoi",
+    "The Hans India"
+  ],
+  "detail_slides": [
+    {
+      "stat": "₹350 CR+",
+      "stat_label": "Doomsday's First Four Days in India",
+      "bullets": [
+        "Sacnilk: ₹358.65 crore net, Thursday to Sunday",
+        "Bollywood Hungama: ₹353.47 crore, Sunday still counting",
+        "Sunday beat Saturday on both trackers"
+      ],
+      "credit_line": "Sources: Sacnilk, Bollywood Hungama"
+    },
+    {
+      "stat": "₹15-20 CR",
+      "stat_label": "Doomsday's Gap to Endgame's 2019 India Run",
+      "bullets": [
+        "Endgame's original 2019 run: ₹373.22 crore net",
+        "Doomsday after four days: ₹353-359 crore",
+        "Endgame's 2026 re-release is not counted"
+      ],
+      "credit_line": "idly's maths. Sources: Sacnilk, Bollywood Hungama, Koimoi"
+    },
+    {
+      "stat": "₹24 CR",
+      "stat_label": "Dune: Part Three's First Weekend in India",
+      "bullets": [
+        "Sacnilk ₹24.25 crore net; Bollywood Hungama ₹24.11 crore",
+        "Doomsday made nearly 15 times as much"
+      ],
+      "credit_line": "idly's maths. Sources: Sacnilk, Bollywood Hungama"
+    },
+    {
+      "stat": "₹118 CR+",
+      "stat_label": "Eetha's India Total After 17 Days",
+      "bullets": [
+        "Shraddha Kapoor's film is in its third week",
+        "Third weekend: about ₹16 crore on both trackers"
+      ],
+      "credit_line": "Sources: Sacnilk, Bollywood Hungama"
+    },
+    {
+      "stat": "24 DEC",
+      "stat_label": "King and Dada Open in Cinemas This Thursday",
+      "bullets": [
+        "Shah Rukh Khan's King, directed by Siddharth Anand",
+        "Balakrishna's Telugu film Dada, by Gopichand Malineni"
+      ],
+      "credit_line": "Sources: Sacnilk, Koimoi, The Hans India"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=Fg0jyss_YnU",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=y8vFyRJViVQ"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=lqBdGDi3akg"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=cP49gfyqa3k"
+      }
+    ]
+  },
+  "tags": [
+    "marvel"
+  ],
+  "story": false,
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 1,
+      "original": 2,
+      "alone": 2,
+      "total": 13,
+      "notes": "reply 1: 'Which film did you watch in a cinema this weekend?' is a film name, not a one-word answer about the reader's own week by the learnings' bar. send 2 is the closest call: fourth Doomsday post on the page in six days, but the four-day total and idly's Endgame-gap maths are new today and Doomsday is what many Indians watched this weekend. original 2 rests on idly's gap and 15x maths on slides 3-4 and a cover frame not used before (reviewer checks the frame at LANE)."
+    }
+  },
+  "notes": "Monday special. G1 081909 BUILD (A) with 5 copy fixes, all applied; G2G3 082341 PASS. Image: lane only per G1 (desk-cropped Disney UK still refused). Attempts are @marvel uploads not tried last night; irVNGjRFZGk left out (baked OFFICIAL TRAILER lettering, viewed). Tag @marvel: marvel.com film page links instagram.com/marvel. story false (Stories paused). No idly article: Sources line, no idly.news link.",
+  "created_at": "2026-12-21T08:24:33+05:30"
+}
