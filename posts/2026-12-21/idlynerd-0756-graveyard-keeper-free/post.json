@@ -1,0 +1,15 @@
+{"acct": "idlynerd", "slug": "idlynerd-0756-graveyard-keeper-free", "date": "21 Dec 2026", "format": "news",
+ "story_id": null, "idly_article": false, "sources": ["Epic Games Store", "Notebookcheck", "Game Rant"],
+ "slides": [
+  {"type": "cover", "headline": "Graveyard Keeper Is Free on Epic Till 9:30 PM Tonight",
+   "photo": "_work/2026-12-21-hourly-0756/desks/idlynerd/frame_gk/cover_source.png", "photo_credit": "Image: tinyBuild", "focal": [0.5, 0.5], "zoom": 1.0},
+  {"type": "detail", "stat": "9:30 PM", "stat_label": "Graveyard Keeper's Free Window Ends Tonight, IST",
+   "bullets": ["Free on Epic until 16:00 UTC, Monday 21 December", "That is 9:30 PM IST, idly's conversion", "Lazy Bear Games' medieval graveyard-management sim"],
+   "credit_line": "idly's conversion. Sources: Epic Games Store, Notebookcheck, Game Rant"},
+  {"type": "detail", "stat": "₹880", "stat_label": "Graveyard Keeper's List Price on Steam India",
+   "bullets": ["₹220 in Steam's Winter Sale right now", "Steam's own prices, checked 8:45 AM IST, 21 Dec"],
+   "credit_line": "Source: Steam India store, 21 Dec 2026"},
+  {"type": "detail", "stat": "22 DEC", "stat_label": "Epic's Next Mystery Game Is Free Until Tuesday",
+   "bullets": ["Unlocks at 9:30 PM IST tonight, Monday 21 Dec", "Free until 9:30 PM IST on Tuesday 22 Dec", "Game Rant: four more mystery games before Christmas"],
+   "credit_line": "idly's conversion. Sources: Epic Games Store, Game Rant"}
+ ]}

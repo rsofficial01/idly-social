@@ -1,0 +1,18 @@
+{"idly_article": false, "story_id": null, "format": "news", "christmas_special": false, "monday_special": false,
+ "tags": [], "tag_evidence": "No tag: tinyBuild's Instagram handle not confirmed on its own site in this run; if unsure, no tag.",
+ "case_exceptions": [],
+ "photo_source": {"page": "https://store.steampowered.com/app/599140/Graveyard_Keeper/",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/ss_ed94df58a35110c78a5de4ea20a6922a5f13aaa9.1920x1080.jpg",
+  "licence": "Official game screenshot published by the publisher (tinyBuild) on its Steam store page; editorial use with credit 'Image: tinyBuild'",
+  "author": "Lazy Bear Games", "owner": "tinyBuild", "size": [1920, 1080], "viewed": true,
+  "sha256": "e7f038aa3f9d4d5497e884b9c94efde4d9dc784a45a086b505c6f7ca9475f0c3",
+  "what_it_shows": "Pixel-art 'Old graveyard' from the game: fenced plots, gravel paths in a cross, a large dead tree, bare shrubs and gravestones; no people, no HUD or text in the crop",
+  "crop": "plain crop x 1030-1670, y 150-950 (640x800, 4:5) to leave out the minimap, the 'Old graveyard' panel, the player character's prompts and the hotbar; no compositing",
+  "local": "_work/2026-12-21-hourly-0756/desks/idlynerd/gk/ss6.jpg"},
+ "framing": {"photo": "_work/2026-12-21-hourly-0756/desks/idlynerd/frame_gk/cover_source.png", "focal": [0.5, 0.5], "zoom": 1.0, "upscale": 1.69, "faces": 0},
+ "sources": [
+  {"name": "Epic Games Store", "url": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116", "confirms": "Graveyard Keeper free 2026-12-20T16:00Z to 2026-12-21T16:00Z; 'Mystery Game 6 - Holiday Sale 2026' upcoming 2026-12-21T16:00Z to 2026-12-22T16:00Z (Epic's freeGamesPromotions feed, country IN, fetched 08:50 IST)"},
+  {"name": "Notebookcheck", "url": "https://www.notebookcheck.net/Fifth-Epic-Games-Store-mystery-free-game-for-2026-holiday-season-leaks-ahead-of-schedule.1484608.0.html", "confirms": "fifth mystery game is Graveyard Keeper; free until 21 Dec 2026, 16:00 UTC (20 Dec)"},
+  {"name": "Game Rant", "url": "https://gamerant.com/epic-games-store-egs-free-game-today/", "confirms": "Graveyard Keeper (Lazy Bear Games) free until 21 Dec 10 am CT (=16:00 UTC); fifth of the mystery games; 4 more mystery games before Christmas Day (20 Dec)"},
+  {"name": "Steam", "url": "https://store.steampowered.com/app/599140/Graveyard_Keeper/", "confirms": "India price ₹880 list, ₹220 at 75% off in the Winter Sale (store API cc=in, checked 08:45 IST 21 Dec); developer Lazy Bear Games, publisher tinyBuild"}
+ ]}
