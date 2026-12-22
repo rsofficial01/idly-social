@@ -73,5 +73,8 @@
     "resolver": "youtube_official",
     "source_url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
     "image_url": "https://i.ytimg.com/vi/yW3DHx51x-o/maxresdefault.jpg"
-  }
+  },
+  "tags": [
+    "sonypictures"
+  ]
 }
