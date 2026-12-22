@@ -1,0 +1,61 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-mi-nike-kits",
+ "date": "22 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Nike",
+  "Mumbai Indians",
+  "MyKhel",
+  "ANI",
+  "Business Today",
+  "SportsCafe"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Women's Jersey First: MI's Nike Kit Sells From 14 Jan",
+   "photo": "_work/2026-12-22-hourly-0756/desks/idlyhype/frame_w1/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "14 JAN",
+   "stat_label": "MI's Women's Nike Jersey Goes on Sale First",
+   "bullets": [
+    "Limited quantities: Nike India site, MI's official store",
+    "More stock in the following weeks, Nike says",
+    "Men's kit in March; no price announced yet"
+   ],
+   "credit_line": "Sources: Nike, Mumbai Indians"
+  },
+  {
+   "type": "detail",
+   "stat": "7:30 PM",
+   "stat_label": "MI's Women's Jersey Drops on WPL Opening Day",
+   "bullets": [
+    "Thursday, 14 January: RCB v Mumbai Indians",
+    "In Vadodara, the WPL 2027 opener"
+   ],
+   "credit_line": "idly's comparison. Sources: Nike, MyKhel, ANI"
+  },
+  {
+   "type": "detail",
+   "stat": "2008",
+   "stat_label": "Nike's Last IPL Team Before Mumbai Indians",
+   "bullets": [
+    "Deccan Chargers, for one season only",
+    "idly's maths: 18 IPL seasons, 2009-2026, without Nike",
+    "Men's kit marks MI's 20th season with 'MI20'"
+   ],
+   "credit_line": "idly's maths. Sources: Business Today, SportsCafe, Nike"
+  }
+ ]
+}
