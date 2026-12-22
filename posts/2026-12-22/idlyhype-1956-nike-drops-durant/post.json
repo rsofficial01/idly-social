@@ -1,0 +1,61 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-1956-nike-drops-durant",
+ "date": "22 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "CNBC",
+  "CBS Sports",
+  "Complex",
+  "Sports Illustrated",
+  "NBA.com"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Nike Ended Kevin Durant's 'Lifetime' Deal in Under 4 Years",
+   "photo": "_work/2026-12-22-hourly-1956/desks/idlyhype/frame_heel/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "19 YEARS",
+   "stat_label": "Kevin Durant's Nike Run, 2007 to 2026",
+   "bullets": [
+    "Signed 2007; a new KD shoe every year since 2008",
+    "'Lifetime' deal from April 2023 ended 21 Dec, US time",
+    "Durant says Nike cut him over a youth-league stake"
+   ],
+   "credit_line": "Sources: CNBC, CBS Sports, Sports Illustrated, NBA.com"
+  },
+  {
+   "type": "detail",
+   "stat": "26 DEC",
+   "stat_label": "What Happens to KD Shoes Now",
+   "bullets": [
+    "KD 6 'Christmas' still listed on US SNKRS for 26 Dec",
+    "Nike: the KD line stays on sale till sold out",
+    "Nike owns the KD logo, a source told CNBC"
+   ],
+   "credit_line": "Sources: Nike SNKRS (checked 22 Dec), Complex, Kicks On SI, CNBC"
+  },
+  {
+   "type": "detail",
+   "stat": "₹11,499",
+   "stat_label": "Cheapest KD We Found on Indian Resale Sites",
+   "bullets": [
+    "Crep Dog Crew: KD18 'EYBL' from ₹11,499",
+    "Dawntown: KD18 'Atomic Pink' from ₹11,599",
+    "Mainstreet: KD19 'University Red' from ₹13,799"
+   ],
+   "credit_line": "Prices as listed 22 Dec. Sources: Crep Dog Crew, Dawntown, Mainstreet"
+  }
+ ]
+}
