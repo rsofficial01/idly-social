@@ -1,0 +1,80 @@
+[
+ {
+  "size": 90,
+  "lines": 3,
+  "overflow": false,
+  "top": 980,
+  "credit_line": "Photo: Sistak / Wikimedia Commons, CC BY-SA 2.0",
+  "slug": "idlynews-1956-delhi-demolition-shield",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-22/idlynews-1956-delhi-demolition-shield/01.jpg",
+  "scale": 0.938
+ },
+ {
+  "stat": 280,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: PTI, UNI, AIR News, PRS",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-delhi-demolition-shield",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlynews-1956-delhi-demolition-shield/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: AIR News, Daily Jagran, PTI, PRS",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-delhi-demolition-shield",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlynews-1956-delhi-demolition-shield/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 276,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: PRS, PTI, UNI, AIR News",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-delhi-demolition-shield",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlynews-1956-delhi-demolition-shield/04.jpg",
+  "scale": null
+ }
+]
