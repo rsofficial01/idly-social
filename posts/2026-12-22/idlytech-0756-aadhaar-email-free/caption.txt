@@ -1,0 +1,15 @@
+Adding or changing the email ID on your Aadhaar is free on the new Aadhaar App only until 31 December 2026. UIDAI waived the charge for six months from 1 July; after 31 December the update costs ₹75, Digit and Gizbot report.
+
+Why it is worth doing: once an email is linked, UIDAI sends a notification to it whenever a biometric or OTP authentication request runs against your Aadhaar number, according to UIDAI. If the request was not yours, the email carries UIDAI's contact details, and UIDAI's toll-free helpline is 1947.
+
+How: in the new Aadhaar App (not mAadhaar), log in with an OTP on your Aadhaar-linked mobile and a face scan, open Services, choose Email Add/Update, enter the OTP sent to that email, complete the face scan and submit. Note the Update Request Number (URN) to track the request.
+
+By UIDAI's count on 16 December, the Aadhaar App has 8.5 crore downloads and over 56.5 lakh email additions and updates. idly's maths: that is about one email update for every 15 downloads.
+
+Will you link your email to Aadhaar before 31 December?
+
+Sources: UIDAI, PIB, News On AIR, Business Today, Outlook Money, Digit, Gizbot
+
+#Aadhaar #UIDAI #AadhaarApp #DigitalIndia #idlytech
+
+Photo: Suyash.dwivedi / Wikimedia Commons, CC BY-SA 4.0

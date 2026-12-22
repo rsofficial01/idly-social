@@ -1,0 +1,62 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-aadhaar-email-free",
+ "date": "22 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "UIDAI",
+  "PIB",
+  "News On AIR",
+  "Business Today",
+  "Outlook Money",
+  "Digit",
+  "Gizbot"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Set Up Aadhaar Email Alerts Free Till 31 Dec",
+   "photo": "_work/2026-12-22-hourly-0756/desks/idlytech/frame_2/cover_source.png",
+   "photo_credit": "Photo: Suyash.dwivedi / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.558,
+    0.533
+   ],
+   "zoom": 1.08
+  },
+  {
+   "type": "detail",
+   "stat": "31 DEC",
+   "stat_label": "Free Email Updates on the Aadhaar App End",
+   "bullets": [
+    "Fee waived since 1 July; ₹75 after 31 Dec",
+    "Once linked, UIDAI emails you at every Aadhaar authentication",
+    "Not yours? Call UIDAI's toll-free helpline 1947"
+   ],
+   "credit_line": "Sources: UIDAI, News On AIR, Digit, Gizbot"
+  },
+  {
+   "type": "detail",
+   "stat": "2 OTPs",
+   "stat_label": "Adding Your Email on the Aadhaar App",
+   "bullets": [
+    "New Aadhaar App, not mAadhaar: mobile OTP, face scan",
+    "Services > Email Add/Update; OTP goes to that email",
+    "Face scan, submit, note the URN to track"
+   ],
+   "credit_line": "Sources: Gizbot, Digit"
+  },
+  {
+   "type": "detail",
+   "stat": "1 IN 15",
+   "stat_label": "One Email Update for Every 15 App Downloads",
+   "bullets": [
+    "56.5 lakh email adds and updates on the app",
+    "8.5 crore Aadhaar App downloads, UIDAI's count on 16 Dec"
+   ],
+   "credit_line": "idly's maths. Sources: UIDAI via PIB, Business Today, Outlook Money"
+  }
+ ]
+}

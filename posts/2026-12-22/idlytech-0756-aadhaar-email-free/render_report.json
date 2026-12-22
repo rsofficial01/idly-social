@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 2,
+  "overflow": false,
+  "top": 1050,
+  "credit_line": "Photo: Suyash.dwivedi / Wikimedia Commons, CC BY-SA 4.0",
+  "slug": "idlytech-0756-aadhaar-email-free",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-22/idlytech-0756-aadhaar-email-free/01.jpg",
+  "scale": 0.486
+ },
+ {
+  "stat": 280,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: UIDAI, News On AIR, Digit, Gizbot",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-aadhaar-email-free",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlytech-0756-aadhaar-email-free/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 272,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Gizbot, Digit",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-aadhaar-email-free",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlytech-0756-aadhaar-email-free/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 312,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: UIDAI via PIB, Business Today, Outlook Money",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-aadhaar-email-free",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlytech-0756-aadhaar-email-free/04.jpg",
+  "scale": null
+ }
+]
