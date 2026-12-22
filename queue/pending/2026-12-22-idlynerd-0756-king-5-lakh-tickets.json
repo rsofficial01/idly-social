@@ -1,0 +1,74 @@
+{
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "title": "KING advance sales pass 5 lakh tickets (8.35 lakh excl. block seats, Sacnilk 6:48 AM 22 Dec) before its 24 Dec release",
+  "headline": "SRK's KING Sells Over 5 Lakh Tickets Before Thursday's Release",
+  "caption": "Shah Rukh Khan's KING opens in cinemas on Thursday, 24 December, in Hindi, Tamil and Telugu, and its advance sales in India have passed 5 lakh tickets.\n\nTrade tracker Sacnilk counted 8.35 lakh advance tickets, worth ₹29.55 crore gross, for the 24-27 December shows by 6:48 AM IST today, not counting seats blocked by cinemas (10.84 lakh and ₹38.65 crore with them). At 1 PM on Monday the same tracker had 5.26 lakh, as Bollywood Bubble reported: about 3.09 lakh more in under 18 hours, or roughly 17,000 an hour (idly's maths).\n\nIn the national chains PVR INOX and Cinepolis, Pinkvilla counted about 1.55 lakh opening-day tickets by midnight, up from 1.25 lakh a day earlier; Box Office Worldwide also had over 1.25 lakh in those chains on 21 December.\n\nSacnilk puts the average opening-day ticket at ₹363. West Bengal's opening-day shows are the fullest, 47% sold against 19% across India, block seats excluded. Siddharth Anand directs; Red Chillies Entertainment co-produces.\n\nBooked your KING ticket for Thursday yet?\n\nSources: Sacnilk, Bollywood Bubble, Pinkvilla, Box Office Worldwide\n\n#KingMovie #ShahRukhKhan #BoxOffice #Bollywood #idlynerd",
+  "alt_text": "A still from the official KING trailer released by Red Chillies Entertainment, under the headline \"SRK's KING Sells Over 5 Lakh Tickets Before Thursday's Release\".",
+  "sources": [
+    "Sacnilk",
+    "Bollywood Bubble",
+    "Pinkvilla",
+    "Box Office Worldwide"
+  ],
+  "detail_slides": [
+    {
+      "stat": "8.35 LAKH",
+      "stat_label": "KING Advance Tickets Sold, per Sacnilk",
+      "bullets": [
+        "Up from 5.26 lakh at 1 PM, 21 Dec",
+        "Roughly 17,000 more every hour since then",
+        "₹29.55 crore gross; block seats excluded throughout"
+      ],
+      "credit_line": "idly's maths. Sources: Sacnilk (6:48 AM, 22 Dec), Bollywood Bubble"
+    },
+    {
+      "stat": "1.55 LAKH",
+      "stat_label": "KING Day-One Tickets at PVR INOX, Cinepolis",
+      "bullets": [
+        "Pinkvilla's count at midnight, 22 Dec",
+        "Up from 1.25 lakh a day earlier, per Pinkvilla"
+      ],
+      "credit_line": "Sources: Pinkvilla, Box Office Worldwide"
+    },
+    {
+      "stat": "24 DEC",
+      "stat_label": "KING Opens Thursday in Hindi, Tamil, Telugu",
+      "bullets": [
+        "Average opening-day ticket: ₹363, per Sacnilk",
+        "Fullest: West Bengal 47%, India 19%, excl. block seats"
+      ],
+      "credit_line": "Sources: Sacnilk (6:48 AM, 22 Dec), Pinkvilla, Box Office Worldwide"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=58Db4zncZ-Y"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=4sqyWSNvxKs"
+      }
+    ]
+  },
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 2,
+      "original": 1,
+      "alone": 2,
+      "total": 13,
+      "notes": "original 1: the pace maths (3.09 lakh in under 18 h, ~17,000/h) is light on top of three trackers' numbers. hook 2 rests on the lane still (a soft or lettered thumbnail would make it 1). send 2: SRK fans sorting Thursday's group booking. keep 2: 24 Dec, languages, ₹363 average ticket. reply 2: one-word answer about the reader's own week."
+    }
+  },
+  "created_at": "2026-12-22T08:14:47+05:30",
+  "slug": "2026-12-22-idlynerd-0756-king-5-lakh-tickets"
+}
