@@ -67,5 +67,15 @@
       "notes": "reply 1: the question is about the reader's past, not their week. hook 2 depends on the lane still being clean and sharp (title lettering or a soft ~1.9x crop would make it 1). original 2 rests on the 41-year maths plus the India-date synthesis from Nintendo's territory list; could be 1 if the reviewer reads it as restating Nintendo. keep 2: India date 30 April 2027 is in Nintendo's own release list. send 2: trailer is hours old, gamer to gamer."
     }
   },
-  "created_at": "2026-12-22T20:19:22+05:30"
+  "created_at": "2026-12-22T20:19:22+05:30",
+  "slug": "2026-12-22-idlynerd-1956-zelda-first-trailer",
+  "caption_final": "Nintendo released the first trailer for its live-action The Legend of Zelda film tonight, in a Nintendo Direct.\n\nIt opens in Indian cinemas on 30 April 2027, the same day as the US and UK, according to Nintendo's release list. France and South Korea get it first, on 28 April, and Japan on 29 April. Sony Pictures distributes it worldwide.\n\nBenjamin Evan Ainsworth plays Link and Bo Bragason plays Zelda, with Wes Ball directing. Nintendo also named Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Simon Helberg as Beedle and Sam Neill as King Rhoam.\n\nThe first Zelda game came out on the Famicom in Japan on 21 February 1986, so the film arrives about 41 years later (idly's maths).\n\nWhich Zelda game did you play first?\n\nSources: Nintendo, Sony Pictures, Gematsu, UPI, Perfectly Nintendo, Famitsu, Kotaku\n\n#TheLegendOfZelda #ZeldaMovie #Nintendo #Gaming #idlynerd\n\nImage: Nintendo of America (official trailer)",
+  "image_credit": "Image: Nintendo of America (official trailer)",
+  "lane": {
+    "spec_sha256": "6a4cad5abcb4263f95f7d66f5711e7d0333042793e63be12adc91fd4d397071a",
+    "rendered_at": "2026-12-22T14:50:08+00:00",
+    "resolver": "youtube_official",
+    "source_url": "https://www.youtube.com/watch?v=nij2SeF120M",
+    "image_url": "https://i.ytimg.com/vi/nij2SeF120M/maxresdefault.jpg"
+  }
 }

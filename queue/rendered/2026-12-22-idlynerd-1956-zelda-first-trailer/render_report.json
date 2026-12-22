@@ -1,0 +1,263 @@
+{
+  "slug": "2026-12-22-idlynerd-1956-zelda-first-trailer",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-22T14:50:08+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=nij2SeF120M",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=nij2SeF120M",
+    "source_url": "https://www.youtube.com/watch?v=nij2SeF120M",
+    "image_url": "https://i.ytimg.com/vi/nij2SeF120M/maxresdefault.jpg",
+    "credit": "Image: Nintendo of America (official trailer)",
+    "organisation": "Nintendo of America",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=nij2SeF120M: author 'Nintendo of America' https://www.youtube.com/@NintendoAmerica, title 'The Legend of Zelda – Official Trailer'",
+      "thumbnail https://i.ytimg.com/vi/nij2SeF120M/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@NintendoAmerica",
+    "video_title": "The Legend of Zelda – Official Trailer"
+  },
+  "faces": [
+    [
+      892.2,
+      249.1,
+      32.2,
+      45.8,
+      0.834
+    ]
+  ],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.7096,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      620.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [
+      [
+        503,
+        457,
+        578,
+        563
+      ]
+    ],
+    "logo_saliency": 1.13,
+    "notes": [
+      "1 face(s) detected"
+    ],
+    "faces_src": [
+      [
+        892.2,
+        249.1,
+        32.2,
+        45.8,
+        0.834
+      ]
+    ],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Nintendo of America (official trailer)",
+      "Sources: Nintendo, Perfectly Nintendo, Gematsu",
+      "Sources: Nintendo, Gematsu, UPI, Perfectly Nintendo",
+      "idly's maths. Sources: Nintendo, Famitsu, Kotaku"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 94,
+      "lines": 3,
+      "overflow": false,
+      "top": 968,
+      "credit_line": "Image: Nintendo of America (official trailer)",
+      "slug": "2026-12-22-idlynerd-1956-zelda-first-trailer",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 152,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Nintendo, Perfectly Nintendo, Gematsu",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-22-idlynerd-1956-zelda-first-trailer",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Nintendo, Gematsu, UPI, Perfectly Nintendo",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-22-idlynerd-1956-zelda-first-trailer",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 200,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Nintendo, Famitsu, Kotaku",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-22-idlynerd-1956-zelda-first-trailer",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "caption_final": "Nintendo released the first trailer for its live-action The Legend of Zelda film tonight, in a Nintendo Direct.\n\nIt opens in Indian cinemas on 30 April 2027, the same day as the US and UK, according to Nintendo's release list. France and South Korea get it first, on 28 April, and Japan on 29 April. Sony Pictures distributes it worldwide.\n\nBenjamin Evan Ainsworth plays Link and Bo Bragason plays Zelda, with Wes Ball directing. Nintendo also named Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Simon Helberg as Beedle and Sam Neill as King Rhoam.\n\nThe first Zelda game came out on the Famicom in Japan on 21 February 1986, so the film arrives about 41 years later (idly's maths).\n\nWhich Zelda game did you play first?\n\nSources: Nintendo, Sony Pictures, Gematsu, UPI, Perfectly Nintendo, Famitsu, Kotaku\n\n#TheLegendOfZelda #ZeldaMovie #Nintendo #Gaming #idlynerd\n\nImage: Nintendo of America (official trailer)",
+  "story": {
+    "status": "rendered",
+    "framing": {
+      "mode": "cover",
+      "focal": [
+        0.7096,
+        0.5
+      ],
+      "zoom": 1.0,
+      "upscale": 1.875,
+      "crop": [
+        620.0,
+        0.0,
+        576.0,
+        720.0
+      ],
+      "band_top": null,
+      "band_height": null,
+      "faces_out": [
+        [
+          503,
+          457,
+          578,
+          563
+        ]
+      ],
+      "logo_saliency": 0.38,
+      "notes": [
+        "1 face(s) detected"
+      ],
+      "faces_src": [
+        [
+          892.2,
+          249.1,
+          32.2,
+          45.8,
+          0.834
+        ]
+      ],
+      "frame": "vertical",
+      "out_h": 1350
+    },
+    "upscale": 1.875,
+    "checks": [
+      {
+        "size": 90,
+        "lines": 3,
+        "overflow": false,
+        "text_top": 1189,
+        "fade_start": 719,
+        "solid_from": 1339,
+        "credit_bottom": 1000,
+        "credit_len": 576,
+        "collisions": [],
+        "ui_zone": [],
+        "outside": [],
+        "ui_buttons": [],
+        "orphans": [],
+        "left_edges": {
+          "kicker": 64,
+          "headline": 64,
+          "date": 64
+        },
+        "min_font_px": 30,
+        "truncated": [],
+        "page": "cover",
+        "type": "cover",
+        "zone": "story",
+        "safe": [
+          220,
+          1600
+        ],
+        "scale": 1.0,
+        "photo_h": 1350,
+        "crop": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "credit_line": "Image: Nintendo of America (official trailer)",
+        "problems": []
+      }
+    ],
+    "file": "story.jpg"
+  }
+}
