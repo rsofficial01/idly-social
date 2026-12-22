@@ -211,6 +211,12 @@
       "author_url": "https://www.youtube.com/@MumbaiIndians",
       "channel_id": "UCl23mvQ3321L7zO6JyzhVmg",
       "verified": "2026-12-21 hourly 1957 (idlyhype desk; main re-checked; blind reviewer checked at Gate 3): the club's own YouTube channel. The club's site mumbaiindians.com links youtube.com/user/mipaltan and embeds its videos (BB5hAuHtWE8, n8f3EplKP24); YouTube oEmbed for BB5hAuHtWE8 and 18Ar-c71lYk ('Presenting the new @nike 2027 MumbaiIndians kit') gives author_name 'Mumbai Indians', author_url https://www.youtube.com/@MumbaiIndians; the channel page shows og:title 'Mumbai Indians' and externalId UCl23mvQ3321L7zO6JyzhVmg."
+    },
+    {
+      "name": "Red Chillies Entertainment",
+      "author_url": "https://www.youtube.com/@RedChilliesEntertainment",
+      "channel_id": "UCjJKg01HAP01xCLVhDmnLhw",
+      "verified": "2026-12-22 hourly 0756 (idlynerd desk; main re-checked oEmbed for ICA0FzFn1eE and 58Db4zncZ-Y, the redchillies.com/contact-us footer link and the channel page externalId; blind reviewer checked at Gate 3): Red Chillies Entertainment's own channel. redchillies.com's footer (on /movies, /news, /contact-us, /the-company) links https://www.youtube.com/redchilliesentertainment, which resolves to canonical /channel/UCjJKg01HAP01xCLVhDmnLhw with vanityChannelUrl @RedChilliesEntertainment, Verified badge, 14.4M subscribers; oEmbed for ICA0FzFn1eE (KING Official Hindi Trailer), 58Db4zncZ-Y (Tamil) and 4sqyWSNvxKs (Telugu) gives author_name 'Red Chillies Entertainment', author_url https://www.youtube.com/@RedChilliesEntertainment."
     }
   ],
   "pending_review": [
