@@ -1,0 +1,15 @@
+Apple released iOS 27.3.1 and iPadOS 27.3.1 on 21 December for iPhone 11 and later. The update fixes three security flaws. For one of them, a bug in how iPhones handle backups, Apple says it is aware of a report that it may have been exploited in an "extremely sophisticated attack against specific targeted individuals" on versions before iOS 27.3. Another fix stops websites from working out your IP address when iCloud Private Relay is on.
+
+iPhone XS, XS Max and XR get iOS 18.7.13 instead, with one fix, for a certificate-checking flaw. To update: Settings > General > Software Update > Download and Install.
+
+Separately, CERT-In, India's cyber security agency, issued a high-severity advisory (CIAD-2026-0067) on 21 December for Apple software older than iOS and iPadOS 27.3, and for older macOS, watchOS, tvOS, visionOS, Safari and Xcode versions. It says the flaws could let a remote attacker run code and obtain sensitive information on iPhones, iPads, Macs, Apple TV, Apple Watch and Apple Vision Pro.
+
+idly's maths: iOS 27.3.1 came 7 days after iOS 27.3, released on 14 December.
+
+Have you installed the iPhone update yet?
+
+Sources: Apple, CERT-In, Bitdefender, CyberInsider, Apfelpatient, The Hans India, IANS
+
+#iPhone #iOS27 #CERTIn #CyberSecurity #idlytech
+
+Image: Apple

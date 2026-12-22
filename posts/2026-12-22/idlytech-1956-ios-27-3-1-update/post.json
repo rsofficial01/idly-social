@@ -1,0 +1,63 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1956-ios-27-3-1-update",
+ "date": "22 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Apple",
+  "CERT-In",
+  "Bitdefender",
+  "CyberInsider",
+  "Apfelpatient",
+  "The Hans India",
+  "IANS"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Update Your iPhone: Apple Says One Flaw Was Possibly Exploited",
+   "photo": "_work/2026-12-22-hourly-1956/desks/idlytech/frame_clear/cover_source.png",
+   "photo_credit": "Image: Apple",
+   "focal": [
+    0.5,
+    0.3
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "3",
+   "stat_label": "Security Flaws Fixed in iOS 27.3.1",
+   "bullets": [
+    "Out 21 Dec, 7 days after iOS 27.3",
+    "Apple says the backup flaw may have been exploited",
+    "Apple: ‘extremely sophisticated attack against specific targeted individuals’"
+   ],
+   "credit_line": "idly's maths. Sources: Apple security notes, Bitdefender, CyberInsider"
+  },
+  {
+   "type": "detail",
+   "stat": "27.3.1",
+   "stat_label": "Which Update Your iPhone Needs",
+   "bullets": [
+    "iPhone 11 and newer: iOS 27.3.1, all 3 fixes",
+    "iPhone XS, XS Max, XR: iOS 18.7.13, 1 fix",
+    "Settings > General > Software Update > Download and Install"
+   ],
+   "credit_line": "idly's table. Sources: Apple, Apple Support, Apfelpatient"
+  },
+  {
+   "type": "detail",
+   "stat": "6",
+   "stat_label": "Apple Device Types in CERT-In's High-Risk Advisory",
+   "bullets": [
+    "iPhone, iPad, Mac, Apple TV, Apple Watch, Vision Pro",
+    "Issued 21 Dec; covers iOS, iPadOS before 27.3",
+    "Risk: attackers running code, reading sensitive data"
+   ],
+   "credit_line": "Sources: CERT-In (CIAD-2026-0067), The Hans India, IANS"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 2,
+ "reply": 2,
+ "original": 1,
+ "alone": 2,
+ "total": 13,
+ "notes": "hook 2: direct instruction to a very large audience plus a clear, attributed stake (no number, but the stake is plain). read 2: slide 2 bullets now each stand alone; slide 4's '6 device types' is the weakest stat but the slide earns its place (India's CERT-In, high severity). send 2: the obvious forward tonight to a parent/sibling on an old iOS. keep 2: model-to-version table and the Settings path on slide 3. reply 2: one-word answer about the reader's own week. original 1: the table and the 7-day gap mostly restate Apple's and CERT-In's own lists; no real idly comparison or arithmetic. alone 2. Layout: cover full-bleed, sharp (0.83 downscale), phone whole across the frame, logo legible on the grey top band with its drop shadow, white headline on one left edge over the dark lower scrim, vertical credit ~18 px clear of 'Exploited' and clear of the footer; detail slides on one left edge, white labels, source lines inside, no collisions. No layout defect."
+}

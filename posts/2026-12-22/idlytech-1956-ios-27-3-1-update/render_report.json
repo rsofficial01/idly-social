@@ -1,0 +1,80 @@
+[
+ {
+  "size": 94,
+  "lines": 3,
+  "overflow": false,
+  "top": 968,
+  "credit_line": "Image: Apple",
+  "slug": "idlytech-1956-ios-27-3-1-update",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-22/idlytech-1956-ios-27-3-1-update/01.jpg",
+  "scale": 0.827
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Apple security notes, Bitdefender, CyberInsider",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-ios-27-3-1-update",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlytech-1956-ios-27-3-1-update/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's table. Sources: Apple, Apple Support, Apfelpatient",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-ios-27-3-1-update",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlytech-1956-ios-27-3-1-update/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: CERT-In (CIAD-2026-0067), The Hans India, IANS",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-ios-27-3-1-update",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlytech-1956-ios-27-3-1-update/04.jpg",
+  "scale": null
+ }
+]
