@@ -1,0 +1,59 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-virtus-africa-2-stars",
+ "date": "22 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Global NCAP",
+  "Rushlane",
+  "Autox",
+  "Autocar India"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "India's Virtus Got 5 Stars. Its Africa Twin Got 2",
+   "photo": "_work/2026-12-22-hourly-1956/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Image: Global NCAP",
+   "focal": [
+    0.354,
+    0.52
+   ],
+   "zoom": 1.045
+  },
+  {
+   "type": "detail",
+   "stat": "2 VS 6",
+   "stat_label": "Standard Airbags: Africa's Polo Sedan vs India's Virtus",
+   "bullets": [
+    "Both are built at the same VW plant in India",
+    "South African Polo Sedan: curtain, side airbags optional",
+    "The Virtus sold in India now has six as standard"
+   ],
+   "credit_line": "Sources: Global NCAP, Rushlane, Autox"
+  },
+  {
+   "type": "detail",
+   "stat": "0.72",
+   "stat_label": "Points Apart, Yet Three Stars Apart",
+   "bullets": [
+    "Polo Sedan, Africa test 2026: 28.99 of 34, 2 stars",
+    "Virtus, India test 2023: 29.71 of 34, 5 stars",
+    "Polo Sedan got no pole test: curtain airbags not standard"
+   ],
+   "credit_line": "Adult scores; idly's maths. Sources: Global NCAP, Autocar India, Rushlane"
+  },
+  {
+   "type": "detail",
+   "stat": "2027",
+   "stat_label": "When Global NCAP Expects A Six-Airbag Version",
+   "bullets": [
+    "VW has confirmed it stopped making the two-airbag car",
+    "Global NCAP says a replacement could reach South Africa"
+   ],
+   "credit_line": "Sources: Global NCAP, Autox, Rushlane"
+  }
+ ]
+}
