@@ -1,0 +1,71 @@
+{
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "title": "The Legend of Zelda live-action film: first trailer released in a Nintendo Direct on 22 Dec; in Indian cinemas 30 April 2027 (Nintendo release list)",
+  "headline": "Zelda's First Live-Action Trailer Lands, 41 Years After the Game",
+  "caption": "Nintendo released the first trailer for its live-action The Legend of Zelda film tonight, in a Nintendo Direct.\n\nIt opens in Indian cinemas on 30 April 2027, the same day as the US and UK, according to Nintendo's release list. France and South Korea get it first, on 28 April, and Japan on 29 April. Sony Pictures distributes it worldwide.\n\nBenjamin Evan Ainsworth plays Link and Bo Bragason plays Zelda, with Wes Ball directing. Nintendo also named Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Simon Helberg as Beedle and Sam Neill as King Rhoam.\n\nThe first Zelda game came out on the Famicom in Japan on 21 February 1986, so the film arrives about 41 years later (idly's maths).\n\nWhich Zelda game did you play first?\n\nSources: Nintendo, Sony Pictures, Gematsu, UPI, Perfectly Nintendo, Famitsu, Kotaku\n\n#TheLegendOfZelda #ZeldaMovie #Nintendo #Gaming #idlynerd",
+  "alt_text": "A still from the official trailer for Nintendo and Sony Pictures' live-action The Legend of Zelda film, under the headline \"Zelda's First Live-Action Trailer Lands, 41 Years After the Game\".",
+  "sources": [
+    "Nintendo",
+    "Sony Pictures",
+    "Gematsu",
+    "UPI",
+    "Perfectly Nintendo"
+  ],
+  "detail_slides": [
+    {
+      "stat": "30 APR 2027",
+      "stat_label": "Zelda Opens in Indian Cinemas",
+      "bullets": [
+        "Same day as the US, UK and China",
+        "France and South Korea get it first, on 28 April",
+        "Sony Pictures distributes; Wes Ball directs"
+      ],
+      "credit_line": "Sources: Nintendo, Perfectly Nintendo, Gematsu"
+    },
+    {
+      "stat": "4",
+      "stat_label": "Cast Names Revealed in the 22 Dec Direct",
+      "bullets": [
+        "Ganondorf: Uli Latukefu. Impa: Dichen Lachman",
+        "Beedle: Simon Helberg. King Rhoam: Sam Neill",
+        "Link and Zelda: Benjamin Evan Ainsworth, Bo Bragason"
+      ],
+      "credit_line": "Sources: Nintendo, Gematsu, UPI, Perfectly Nintendo"
+    },
+    {
+      "stat": "41 YEARS",
+      "stat_label": "From the First Zelda Game to the Film",
+      "bullets": [
+        "The Legend of Zelda launched in Japan, 21 Feb 1986",
+        "The film reaches Indian cinemas on 30 April 2027"
+      ],
+      "credit_line": "idly's maths. Sources: Nintendo, Famitsu, Kotaku"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=nij2SeF120M",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=yW3DHx51x-o"
+      }
+    ]
+  },
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 1,
+      "original": 2,
+      "alone": 2,
+      "total": 13,
+      "notes": "reply 1: the question is about the reader's past, not their week. hook 2 depends on the lane still being clean and sharp (title lettering or a soft ~1.9x crop would make it 1). original 2 rests on the 41-year maths plus the India-date synthesis from Nintendo's territory list; could be 1 if the reviewer reads it as restating Nintendo. keep 2: India date 30 April 2027 is in Nintendo's own release list. send 2: trailer is hours old, gamer to gamer."
+    }
+  },
+  "created_at": "2026-12-22T20:19:22+05:30"
+}
