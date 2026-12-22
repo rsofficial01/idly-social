@@ -63,5 +63,15 @@
       "notes": "reply 1: the question is about the reader's own Zelda history, not their week. original 2 now rests on idly's comparison on slide 2 (both Mario films reached India two days after the US; Zelda is same-day) plus the 41-year maths; v1 reviewer had original 1 before that comparison was added. hook 2 depends on Sony's thumbnail being clean (no title/badge lettering) and sharp at ~1.9x. keep 2: India date from Nintendo's own territory list. send 2: trailer hours old, gamer to gamer."
     }
   },
-  "created_at": "2026-12-22T20:24:03+05:30"
+  "created_at": "2026-12-22T20:24:03+05:30",
+  "slug": "2026-12-22-idlynerd-1956-zelda-first-trailer-v2",
+  "caption_final": "Nintendo released the first trailer for its live-action The Legend of Zelda film tonight, in a Nintendo Direct.\n\nIt opens in Indian cinemas on 30 April 2027, the same day as the US and UK, according to Nintendo's release list. France and South Korea get it first, on 28 April, and Japan on 29 April. Sony Pictures distributes it worldwide.\n\nThat's quicker than Nintendo's Mario films: The Super Mario Bros. Movie (2023) and The Super Mario Galaxy Movie (2026) both reached Indian cinemas two days after the US (idly's comparison).\n\nBenjamin Evan Ainsworth plays Link and Bo Bragason plays Zelda, with Wes Ball directing. Nintendo also named Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Simon Helberg as Beedle and Sam Neill as King Rhoam.\n\nThe first Zelda game came out on the Famicom in Japan on 21 February 1986, so the film arrives about 41 years later (idly's maths).\n\nWhich Zelda game did you play first?\n\nSources: Nintendo, Sony Pictures, Gematsu, UPI, Perfectly Nintendo, Box Office Mojo, Moviebuff, Famitsu\n\n#TheLegendOfZelda #ZeldaMovie #Nintendo #Gaming #idlynerd\n\nImage: Sony Pictures Entertainment (official trailer)",
+  "image_credit": "Image: Sony Pictures Entertainment (official trailer)",
+  "lane": {
+    "spec_sha256": "5f8fd399ed3e3039b9ff68216e1124f66dca787cafc7d2777ad772a6ecc66ef6",
+    "rendered_at": "2026-12-22T14:55:05+00:00",
+    "resolver": "youtube_official",
+    "source_url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+    "image_url": "https://i.ytimg.com/vi/yW3DHx51x-o/maxresdefault.jpg"
+  }
 }
