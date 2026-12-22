@@ -1,0 +1,230 @@
+{
+  "slug": "2026-12-22-idlynerd-0756-king-5-lakh-tickets-v2",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-22T02:52:44+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=4sqyWSNvxKs",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=4sqyWSNvxKs",
+    "source_url": "https://www.youtube.com/watch?v=4sqyWSNvxKs",
+    "image_url": "https://i.ytimg.com/vi/4sqyWSNvxKs/maxresdefault.jpg",
+    "credit": "Image: Red Chillies Entertainment (official trailer)",
+    "organisation": "Red Chillies Entertainment",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=4sqyWSNvxKs: author 'Red Chillies Entertainment' https://www.youtube.com/@RedChilliesEntertainment, title 'KING | Official Telugu Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26'",
+      "thumbnail https://i.ytimg.com/vi/4sqyWSNvxKs/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@RedChilliesEntertainment",
+    "video_title": "KING | Official Telugu Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26"
+  },
+  "faces": [],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      352.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [],
+    "logo_saliency": 0.98,
+    "notes": [
+      "0 face(s) detected"
+    ],
+    "faces_src": [],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Red Chillies Entertainment (official trailer)",
+      "idly's maths. Sources: Sacnilk (6:48 AM, 22 Dec), Bollywood Bubble",
+      "Sources: Pinkvilla, Box Office Worldwide",
+      "Sources: Sacnilk (6:48 AM, 22 Dec), Pinkvilla, Box Office Worldwide"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 98,
+      "lines": 3,
+      "overflow": false,
+      "top": 956,
+      "credit_line": "Image: Red Chillies Entertainment (official trailer)",
+      "slug": "2026-12-22-idlynerd-0756-king-5-lakh-tickets-v2",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 184,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Sacnilk (6:48 AM, 22 Dec), Bollywood Bubble",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-22-idlynerd-0756-king-5-lakh-tickets-v2",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 196,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Pinkvilla, Box Office Worldwide",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-22-idlynerd-0756-king-5-lakh-tickets-v2",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 268,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk (6:48 AM, 22 Dec), Pinkvilla, Box Office Worldwide",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-22-idlynerd-0756-king-5-lakh-tickets-v2",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "caption_final": "Shah Rukh Khan's KING opens in cinemas on Thursday, 24 December, in Hindi, Tamil and Telugu, and its advance sales in India have passed 5 lakh tickets.\n\nTrade tracker Sacnilk counted 8.35 lakh advance tickets, worth ₹29.55 crore gross, for the 24-27 December shows by 6:48 AM IST today, not counting seats blocked by cinemas (10.84 lakh and ₹38.65 crore with them). At 1 PM on Monday the same tracker had 5.26 lakh, as Bollywood Bubble reported: about 3.09 lakh more in under 18 hours, or roughly 17,000 an hour (idly's maths).\n\nIn the national chains PVR INOX and Cinepolis, Pinkvilla counted about 1.55 lakh opening-day tickets by midnight, up from 1.25 lakh a day earlier; Box Office Worldwide also had over 1.25 lakh in those chains on 21 December.\n\nSacnilk puts the average opening-day ticket at ₹363. West Bengal's opening-day shows are the fullest, 47% sold against 19% across India, block seats excluded. Siddharth Anand directs; Red Chillies Entertainment co-produces.\n\nBooked your KING ticket for Thursday yet?\n\nSources: Sacnilk, Bollywood Bubble, Pinkvilla, Box Office Worldwide\n\n#KingMovie #ShahRukhKhan #BoxOffice #Bollywood #idlynerd\n\nImage: Red Chillies Entertainment (official trailer)",
+  "story": {
+    "status": "rendered",
+    "framing": {
+      "mode": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0,
+      "upscale": 1.875,
+      "crop": [
+        352.0,
+        0.0,
+        576.0,
+        720.0
+      ],
+      "band_top": null,
+      "band_height": null,
+      "faces_out": [],
+      "logo_saliency": 1.0,
+      "notes": [
+        "0 face(s) detected"
+      ],
+      "faces_src": [],
+      "frame": "vertical",
+      "out_h": 1350
+    },
+    "upscale": 1.875,
+    "checks": [
+      {
+        "size": 92,
+        "lines": 3,
+        "overflow": false,
+        "text_top": 1183,
+        "fade_start": 713,
+        "solid_from": 1333,
+        "credit_bottom": 1000,
+        "credit_len": 655,
+        "collisions": [],
+        "ui_zone": [],
+        "outside": [],
+        "ui_buttons": [],
+        "orphans": [],
+        "left_edges": {
+          "kicker": 64,
+          "headline": 64,
+          "date": 64
+        },
+        "min_font_px": 30,
+        "truncated": [],
+        "page": "cover",
+        "type": "cover",
+        "zone": "story",
+        "safe": [
+          220,
+          1600
+        ],
+        "scale": 1.0,
+        "photo_h": 1350,
+        "crop": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "credit_line": "Image: Red Chillies Entertainment (official trailer)",
+        "problems": []
+      }
+    ],
+    "file": "story.jpg"
+  }
+}
