@@ -1,0 +1,90 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "22 Dec 2026",
+ "format": "special",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Bar & Bench",
+  "Onmanorama",
+  "The Hindu",
+  "DT Next",
+  "New Indian Express",
+  "Republic",
+  "Asianet Newsable",
+  "The Indian Express",
+  "The Tribune",
+  "PTI",
+  "AIR",
+  "Al Jazeera"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "No Sabarimala Spot Booking From 25 December, High Court Orders",
+   "photo": "_work/2026-12-22-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+   "photo_credit": "Photo: Sailesh / Wikimedia Commons, CC BY-SA 3.0",
+   "focal": [
+    0.5,
+    0.5337392769607843
+   ],
+   "zoom": 1.02
+  },
+  {
+   "type": "detail",
+   "stat": "25 DEC",
+   "stat_label": "Sabarimala Spot Booking Ends; Virtual Queue Only",
+   "bullets": [
+    "Cut from 21 Dec, none after 30 Dec reopening",
+    "Police: crowds repeatedly over 1 lakh; cap is 90,000",
+    "That is 10,000-plus over the cap on those days"
+   ],
+   "credit_line": "idly's maths: 1 lakh minus 90,000. Sources: Bar & Bench, Onmanorama"
+  },
+  {
+   "type": "detail",
+   "stat": "28 DEC",
+   "stat_label": "Tamil Nadu All-Party Meeting on Mekedatu Dam",
+   "bullets": [
+    "Wildlife board's nod for Karnataka drilling; CM seeks withdrawal",
+    "In August, Vijay said no all-party meet was needed",
+    "11 am, Kalaivanar Arangam, Chennai; DMK will attend"
+   ],
+   "credit_line": "Sources: The Hindu, DT Next, New Indian Express, Republic, Asianet Newsable"
+  },
+  {
+   "type": "detail",
+   "stat": "₹50,000",
+   "stat_label": "Penalty per Illegal Migrant Housed or Employed",
+   "bullets": [
+    "Foreigners, OCI cardholders barred from protests, strikes",
+    "Landlords, employers must keep passport, visa copies",
+    "Home Ministry order notified 21 December"
+   ],
+   "credit_line": "Sources: The Hindu, The Indian Express, The Tribune"
+  },
+  {
+   "type": "detail",
+   "stat": "8 DEAD",
+   "stat_label": "DTC Electric Bus Ploughs Into Traffic in Delhi",
+   "bullets": [
+    "Hamdard signal, Sangam Vihar, Monday about 1 pm",
+    "Over 30 injured; driver detained, inquiry ordered",
+    "Driver blames brakes; police: CCTV suggests about 60 km/h"
+   ],
+   "credit_line": "Sources: The Hindu, PTI, The Tribune"
+  },
+  {
+   "type": "detail",
+   "stat": "297",
+   "stat_label": "Days Since the Iran War Began",
+   "bullets": [
+    "IRGC claims drone attack on Kuwait's Ali Al Salem base",
+    "Base used by US forces; no casualties reported",
+    "Kuwait says it responded, condemns 'violation'"
+   ],
+   "credit_line": "idly's maths: 28 Feb to 22 Dec. Sources: AIR, Al Jazeera"
+  }
+ ]
+}
