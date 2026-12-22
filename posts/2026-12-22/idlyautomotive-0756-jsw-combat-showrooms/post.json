@@ -1,0 +1,75 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-jsw-combat-showrooms",
+ "date": "22 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Autocar India",
+  "Evo India",
+  "DriveSpark",
+  "CarDekho",
+  "Business Today",
+  "Times Drive",
+  "CarWale",
+  "MG Motor India"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "JSW's SUV Hits Showrooms; 16 Offered ₹2 Crore for Priority",
+   "photo": "_work/2026-12-22-hourly-0756/desks/idlyautomotive/frame_1/cover_source.png",
+   "photo_credit": "Image: JSW Motors",
+   "focal": [
+    0.507,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "21 DEC",
+   "stat_label": "JSW Combat Test Drives Open; Deliveries Mid-January",
+   "bullets": [
+    "JX5 ₹40.99 lakh, JX7 ₹42.99 lakh, ex-showroom",
+    "Both are introductory prices",
+    "First cars have reached Delhi dealers, CarDekho reports"
+   ],
+   "credit_line": "Sources: Autocar India, Evo India, DriveSpark, CarDekho"
+  },
+  {
+   "type": "detail",
+   "stat": "1,693",
+   "stat_label": "Bids for the First 500 JSW Combats",
+   "bullets": [
+    "JSW's Pioneers 500 bidding opened 28 November",
+    "16 offered ₹2 crore: 4.9 times the JX5's price",
+    "Offers for a place in the first 500, not sales"
+   ],
+   "credit_line": "idly's maths. Sources: Business Today, Autocar India, Times Drive"
+  },
+  {
+   "type": "detail",
+   "stat": "89 KM",
+   "stat_label": "The Combat's Electric-Only Range, ARAI-Certified",
+   "bullets": [
+    "18.4 kWh battery plus a 1.5-litre turbo-petrol",
+    "On paper: a 44 km commute each way",
+    "JSW claims over 1,100 km on charge plus tank"
+   ],
+   "credit_line": "idly's maths. Sources: Evo India, DriveSpark"
+  },
+  {
+   "type": "detail",
+   "stat": "₹2.50 LAKH",
+   "stat_label": "The Combat's Price Gap Below MG's Majestor",
+   "bullets": [
+    "Combat JX5 ₹40.99 lakh intro; Majestor from ₹43.49 lakh",
+    "Top Combat JX7 is still ₹50,000 below",
+    "Price only: petrol PHEV versus MG's diesel"
+   ],
+   "credit_line": "idly's maths. Sources: Autocar India, MG Motor India, CarWale"
+  }
+ ]
+}

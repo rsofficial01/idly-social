@@ -1,0 +1,102 @@
+[
+ {
+  "size": 92,
+  "lines": 3,
+  "overflow": false,
+  "top": 974,
+  "credit_line": "Image: JSW Motors",
+  "slug": "idlyautomotive-0756-jsw-combat-showrooms",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-22/idlyautomotive-0756-jsw-combat-showrooms/01.jpg",
+  "scale": 0.938
+ },
+ {
+  "stat": 280,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Autocar India, Evo India, DriveSpark, CarDekho",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-jsw-combat-showrooms",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlyautomotive-0756-jsw-combat-showrooms/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Business Today, Autocar India, Times Drive",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-jsw-combat-showrooms",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlyautomotive-0756-jsw-combat-showrooms/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 296,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Evo India, DriveSpark",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-jsw-combat-showrooms",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlyautomotive-0756-jsw-combat-showrooms/04.jpg",
+  "scale": null
+ },
+ {
+  "stat": 160,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Autocar India, MG Motor India, CarWale",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-jsw-combat-showrooms",
+  "slide": 5,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlyautomotive-0756-jsw-combat-showrooms/05.jpg",
+  "scale": null
+ }
+]
