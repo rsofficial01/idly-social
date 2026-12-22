@@ -6372,5 +6372,36 @@
     "tagged": [
       "nike"
     ]
+  },
+  {
+    "lane": "official-image",
+    "lane_slug": "2026-12-22-idlynerd-1956-zelda-first-trailer-v2",
+    "image_credit": "Image: Sony Pictures Entertainment (official trailer)",
+    "image_source": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+    "archived_images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-22-idlynerd-1956-zelda-first-trailer-v2/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-22-idlynerd-1956-zelda-first-trailer-v2/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-22-idlynerd-1956-zelda-first-trailer-v2/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/posted/2026-12-22-idlynerd-1956-zelda-first-trailer-v2/04.jpg"
+    ],
+    "score_self": 13,
+    "score_reviewer": 13,
+    "story_id": null,
+    "account": "idlynerd",
+    "media_id": "18195840595409438",
+    "permalink": "https://www.instagram.com/p/DhQUodgGHVd/",
+    "posted_at": "2026-12-22T14:58:59+00:00",
+    "date": "2026-12-22",
+    "slot": "lane",
+    "images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-22-idlynerd-1956-zelda-first-trailer-v2/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-22-idlynerd-1956-zelda-first-trailer-v2/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-22-idlynerd-1956-zelda-first-trailer-v2/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/queue/rendered/2026-12-22-idlynerd-1956-zelda-first-trailer-v2/04.jpg"
+    ],
+    "score_total": 13,
+    "tagged": [
+      "sonypictures"
+    ]
   }
 ]
