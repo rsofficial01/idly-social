@@ -1,0 +1,47 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-0756-gta6-1-in-9-finished",
+ "date": "22 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "IGN",
+  "GameSpot"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Trophy Data: 1 in 9 Have Finished GTA VI's Story",
+   "photo": "_work/2026-12-22-hourly-0756/desks/idlynerd/frame_pg06/cover_source.png",
+   "photo_credit": "Image: Rockstar Games",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "11%",
+   "stat_label": "Tracked GTA VI Players Who've Finished the Story",
+   "bullets": [
+    "PlayStation: 11% of PSNProfiles-tracked players",
+    "Xbox: about the same on TrueAchievements",
+    "33 days after the 19 Nov launch"
+   ],
+   "credit_line": "Sources: IGN, GameSpot (citing Dexerto)"
+  },
+  {
+   "type": "detail",
+   "stat": "47%",
+   "stat_label": "Chapter 3 Is Where GTA VI Players Stall",
+   "bullets": [
+    "Finished Chapter 2: about 60% of tracked players",
+    "Finished Chapter 3: 28.2%; Chapter 4: 13.2%",
+    "So 47% of Chapter 2 finishers cleared Chapter 3"
+   ],
+   "credit_line": "idly's maths. Source: PSNProfiles data, via GameSpot"
+  }
+ ]
+}

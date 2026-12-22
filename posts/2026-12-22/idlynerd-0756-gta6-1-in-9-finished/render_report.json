@@ -1,0 +1,58 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: Rockstar Games",
+  "slug": "idlynerd-0756-gta6-1-in-9-finished",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-22/idlynerd-0756-gta6-1-in-9-finished/01.jpg",
+  "scale": 0.625
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: IGN, GameSpot (citing Dexerto)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-gta6-1-in-9-finished",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlynerd-0756-gta6-1-in-9-finished/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Source: PSNProfiles data, via GameSpot",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-gta6-1-in-9-finished",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-22/idlynerd-0756-gta6-1-in-9-finished/03.jpg",
+  "scale": null
+ }
+]
