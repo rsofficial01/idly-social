@@ -1,0 +1,54 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-0756-king-5-lakh-tickets",
+ "date": "22 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Sacnilk",
+  "Bollywood Bubble",
+  "Pinkvilla",
+  "Box Office Worldwide"
+ ],
+ "lane": "2026-12-22-idlynerd-0756-king-5-lakh-tickets",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "SRK's KING Sells Over 5 Lakh Tickets Before Thursday's Release",
+   "photo": null,
+   "photo_credit": "Image: Red Chillies Entertainment (official trailer)"
+  },
+  {
+   "type": "detail",
+   "stat": "8.35 LAKH",
+   "stat_label": "KING Advance Tickets Sold, per Sacnilk",
+   "bullets": [
+    "Up from 5.26 lakh at 1 PM, 21 Dec",
+    "Roughly 17,000 more every hour since then",
+    "₹29.55 crore gross; block seats excluded throughout"
+   ],
+   "credit_line": "idly's maths. Sources: Sacnilk (6:48 AM, 22 Dec), Bollywood Bubble"
+  },
+  {
+   "type": "detail",
+   "stat": "1.55 LAKH",
+   "stat_label": "KING Day-One Tickets at PVR INOX, Cinepolis",
+   "bullets": [
+    "Pinkvilla's count at midnight, 22 Dec",
+    "Up from 1.25 lakh a day earlier, per Pinkvilla"
+   ],
+   "credit_line": "Sources: Pinkvilla, Box Office Worldwide"
+  },
+  {
+   "type": "detail",
+   "stat": "24 DEC",
+   "stat_label": "KING Opens Thursday in Hindi, Tamil, Telugu",
+   "bullets": [
+    "Average opening-day ticket: ₹363, per Sacnilk",
+    "Fullest: West Bengal 47%, India 19%, excl. block seats"
+   ],
+   "credit_line": "Sources: Sacnilk (6:48 AM, 22 Dec), Pinkvilla, Box Office Worldwide"
+  }
+ ]
+}
