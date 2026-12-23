@@ -229,6 +229,12 @@
       "author_url": "https://www.youtube.com/@sonypictures",
       "channel_id": "UCz97F7dMxBNOfGYu3rx8aCw",
       "verified": "2026-12-22 hourly 1956 (idlynerd desk; main re-checked): Sony Pictures' own channel. sonypictures.com links youtube.com/sonypictures (externalId UCz97F7dMxBNOfGYu3rx8aCw, vanityChannelUrl @sonypictures) and embeds AYkPRN874m8, whose oEmbed gives author_name 'Sony Pictures Entertainment', author_url https://www.youtube.com/@sonypictures; oEmbed for yW3DHx51x-o ('THE LEGEND OF ZELDA - Official Movie Trailer') gives the same author_url."
+    },
+    {
+      "name": "Warner Bros. Pictures",
+      "author_url": "https://www.youtube.com/@WarnerBros",
+      "channel_id": "UCjmJDM5pRKbUlVIzDYYWb6g",
+      "verified": "2026-12-23 hourly 0756 (idlynerd desk): Warner Bros.' own site www.warnerbros.com (home page and /movies/cry-macho, /movies/mule) links https://www.youtube.com/user/WarnerBrosPictures/, which resolves to channel externalId UCjmJDM5pRKbUlVIzDYYWb6g with vanityChannelUrl http://www.youtube.com/@WarnerBros (the same channel id as youtube.com/@warnerbros). YouTube oEmbed author_url is https://www.youtube.com/@WarnerBros (author 'Warner Bros.') for JVc8SI5CAKw (CRY MACHO - Official Trailer), N_QksSzK7sI (THE MULE - Official Trailer), LNWo3fZVXzU and fTHSqutzOcQ. Does NOT cover regional channels (@WarnerBrosCanada, @WBPicsInternational, @WarnerBrosPicturesLA, Spain). Main re-checked 23 Dec: oEmbed for JVc8SI5CAKw and N_QksSzK7sI gives author_url https://www.youtube.com/@WarnerBros; warnerbros.com links youtube.com/user/WarnerBrosPictures/ (externalId UCjmJDM5pRKbUlVIzDYYWb6g, vanityChannelUrl @WarnerBros)."
     }
   ],
   "pending_review": [
