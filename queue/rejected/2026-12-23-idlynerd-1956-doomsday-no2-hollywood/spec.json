@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-23-idlynerd-1956-doomsday-no2-hollywood",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "title": "Avengers: Doomsday becomes India's second-highest Hollywood grosser",
+  "headline": "Avengers: Doomsday Is Now India's No. 2 Hollywood Film Ever",
+  "caption": "Avengers: Doomsday is now the second-biggest Hollywood film ever at the Indian box office, six days into its run. Koimoi puts its six-day India net at ₹396.35 crore and Sacnilk at ₹399.70 crore; Bollywood Hungama has about ₹395 crore.\n\nThat puts it ahead of Avengers: Endgame (₹373.22 crore net, Koimoi and Bollywood Hungama) and Avatar: The Way of Water (₹378 crore to ₹391 crore, depending on the tracker). Only Spider-Man: Brand New Day has earned more in India: ₹503.43 crore net per Koimoi, about ₹505 crore per Bollywood Hungama.\n\nidly's maths: on those trackers' figures, Doomsday is about ₹107 crore to ₹110 crore short of the top spot. Its sixth day brought in about ₹20 crore net, so it would need five to six more days like that. Its next test starts on Thursday, 24 December, when Shah Rukh Khan's King opens in cinemas.\n\nHow many times have you watched Avengers: Doomsday in a cinema so far?\n\nSources: Koimoi, Sacnilk, Bollywood Hungama\n\n#AvengersDoomsday #Marvel #BoxOffice #Hollywood #idlynerd",
+  "alt_text": "An official Avengers: Doomsday video still from Marvel Entertainment, with the headline: Avengers: Doomsday Is Now India's No. 2 Hollywood Film Ever.",
+  "sources": [
+    "Koimoi",
+    "Sacnilk",
+    "Bollywood Hungama"
+  ],
+  "detail_slides": [
+    {
+      "stat": "₹396-400 CR",
+      "stat_label": "Doomsday's Net in India After Six Days",
+      "bullets": [
+        "Koimoi ₹396.35 crore, Sacnilk ₹399.70 crore",
+        "Now ahead of Avatar: The Way of Water and Endgame",
+        "Day 6 alone: about ₹20 crore net"
+      ],
+      "credit_line": "Sources: Koimoi, Sacnilk, Bollywood Hungama"
+    },
+    {
+      "stat": "₹107-110 CR",
+      "stat_label": "Gap to No. 1 Spider-Man: Brand New Day",
+      "bullets": [
+        "Spider-Man's India total: about ₹503-505 crore",
+        "At Day 6's pace: five to six more days",
+        "Next test: King opens Thursday, 24 December"
+      ],
+      "credit_line": "idly's maths on Koimoi and Bollywood Hungama figures"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=Kl7nG1nD0mk",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=zT2M2RExsHk"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=nxDMRvDr4AQ"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=399Ez7WHK5s"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=NxS-_bK6WYI"
+      }
+    ]
+  },
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 1,
+      "keep": 2,
+      "reply": 2,
+      "original": 2,
+      "alone": 2,
+      "total": 13,
+      "notes": "send 1: fourth Doomsday post, Marvel fans; new all-time rank and idly gap maths"
+    }
+  },
+  "created_at": "2026-12-23T20:18:07+05:30",
+  "notes": "New milestone vs 16/17/19 Dec Doomsday posts: all-time No. 2 Hollywood rank in India (Koimoi list; Sacnilk 'now 2nd-highest English grosser'). Image: untried non-Short @marvel uploads (Kl7nG1nD0mk, zT2M2RExsHk listed as untried by the 21 Dec desk; nxDMRvDr4AQ, 399Ez7WHK5s, NxS-_bK6WYI never reached). Tag @marvel.",
+  "tags": [
+    "marvel"
+  ]
+}
