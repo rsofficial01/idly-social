@@ -1,0 +1,12 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 1,
+ "keep": 2,
+ "reply": 1,
+ "original": 2,
+ "alone": 2,
+ "total": 12,
+ "notes": "send 1: only someone shopping for a 125cc bike this week (or the parent paying) forwards a variant-price launch; that is a narrow buyer group, not a person everyone would forward to today. reply 1: 'Would you pay Rs 6,926 more for the ABS variant?' is a hypothetical purchase opinion, not a one-word answer about the reader's own life/week. Hook 2 because the cover leads with a stake (crossing Rs 1 lakh with no ABS) over a striking official image, not a plain price; original 2 because slide 4 ties the launch to the 1 Apr 2028 draft ABS rule (idly's synthesis); the Rs 6,926 / Rs 3,499 steps themselves are Rushlane's figures.",
+ "layout": "PASS: full-bleed official Bajaj image, bike whole, helmeted rider not identifiable, logo and headline clear; detail slides share one left edge, no overflow or collisions. Nit (not a hold): slide 2 bullet 2 breaks '260 / mm disc' across lines; a non-breaking space or 'a bigger 260mm disc' would keep it together."
+}

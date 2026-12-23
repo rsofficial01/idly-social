@@ -1,0 +1,60 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-ns125-abs-extra",
+ "date": "23 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Autocar India",
+  "Rushlane",
+  "Autocar Professional",
+  "DriveSpark"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Even at ₹1 Lakh, the Base Pulsar NS125 Skips ABS",
+   "photo": "_work/2026-12-23-hourly-1956/desks/idlyautomotive/frame_ns125/cover_source.png",
+   "photo_credit": "Image: Bajaj Auto",
+   "focal": [
+    0.36,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹1,00,271",
+   "stat_label": "Updated Pulsar NS125's Base Price, Ex-Showroom Delhi",
+   "bullets": [
+    "Standard ₹1,00,271: 5-inch LCD, CBS brakes, no ABS",
+    "Mid ₹1,07,197: single-channel ABS, bigger 260mm disc",
+    "Premium ₹1,10,696: 5-inch TFT with Google Maps"
+   ],
+   "credit_line": "Sources: Autocar India, Rushlane"
+  },
+  {
+   "type": "detail",
+   "stat": "₹6,926",
+   "stat_label": "Extra Cost of the Mid Variant With ABS",
+   "bullets": [
+    "Mid ₹1,07,197 minus Standard ₹1,00,271",
+    "The Google Maps screen costs a further ₹3,499",
+    "Engine unchanged: 12 PS and 11 Nm"
+   ],
+   "credit_line": "Sources: Autocar India, Rushlane"
+  },
+  {
+   "type": "detail",
+   "stat": "1 APR 2028",
+   "stat_label": "Draft Date for ABS on Most New Two-Wheelers",
+   "bullets": [
+    "Covers L2 motorcycles and scooters made from that date",
+    "Also proposes two BIS helmets with every new two-wheeler",
+    "Draft only; an earlier January 2026 plan was deferred"
+   ],
+   "credit_line": "Sources: Autocar Professional, DriveSpark"
+  }
+ ]
+}
