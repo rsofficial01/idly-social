@@ -1,0 +1,12 @@
+{
+  "slug": "2026-12-23-idlynerd-0756-clint-eastwood-v3",
+  "stage": "framing",
+  "reasons": [
+    "framing (youtube_official https://www.youtube.com/watch?v=9j2DYbVsQ78): cover: no crop keeps every face inside y 190-702 and clear of the edges",
+    "framing (youtube_official https://www.youtube.com/watch?v=fTHSqutzOcQ): cover: no crop keeps every face inside y 190-702 and clear of the edges",
+    "framing (youtube_official https://www.youtube.com/watch?v=y7p5ncRPEbM): cover: a 4:5 crop is only 426px wide, 2.54x upscale (max 2.0x)",
+    "framing (youtube_official https://www.youtube.com/watch?v=Q7ry_yrlF3Q): cover: a 4:5 crop is only 426px wide, 2.54x upscale (max 2.0x)",
+    "framing (youtube_official https://www.youtube.com/watch?v=S58Qlm9aExU): cover: no crop keeps every face inside y 190-702 and clear of the edges"
+  ],
+  "rejected_at": "2026-12-23T02:54:44+00:00"
+}
