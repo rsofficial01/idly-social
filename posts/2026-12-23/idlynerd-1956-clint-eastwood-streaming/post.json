@@ -1,0 +1,41 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-1956-clint-eastwood-streaming",
+ "date": "23 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": ["AP", "Screen Rant", "Apple TV", "JustWatch"],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Clint Eastwood, 96, Dies: Where His Films Stream in India",
+   "photo": "_work/2026-12-23-hourly-1956/desks/idlynerd/frame_ce_sig/cover_source.png",
+   "photo_credit": "Photo: Ertly / Wikimedia Commons, CC BY 4.0",
+   "focal": [0.41, 0.5],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "2 + 2",
+   "stat_label": "Eastwood's Best Picture and Best Director Oscars",
+   "bullets": [
+    "Unforgiven (1992): Best Picture, Best Director",
+    "Million Dollar Baby (2004): both again",
+    "Last film as director: Juror No. 2 (2024)"
+   ],
+   "credit_line": "Sources: AP, Screen Rant"
+  },
+  {
+   "type": "detail",
+   "stat": "₹129",
+   "stat_label": "To Rent Each Film on Apple TV in India",
+   "bullets": [
+    "Gran Torino, Million Dollar Baby, Dirty Harry",
+    "Sully, American Sniper and Juror No. 2",
+    "Buying costs ₹149 to ₹499 a film"
+   ],
+   "credit_line": "Sources: Apple TV India store, JustWatch India, checked 23 Dec"
+  }
+ ]
+}
