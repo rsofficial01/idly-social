@@ -1,0 +1,80 @@
+{
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "title": "Clint Eastwood dies at 96: four competitive Oscars; directed from 41 (Play Misty for Me, 1971) to 94 (Juror No. 2, 2024)",
+  "headline": "Clint Eastwood Dies at 96, His Last Film at 94",
+  "caption": "Clint Eastwood died on 22 December at his ranch in Carmel, California. He was 96, a family spokesperson said.\n\nEastwood became a star through the TV western Rawhide, Sergio Leone's westerns and the Dirty Harry films. In 1971 he directed his first film, Play Misty for Me, at 41.\n\nHe won four competitive Oscars: Best Picture and Best Director for Unforgiven (1992), and both again for Million Dollar Baby (2004). He took the directing Oscar at 62 and again at 74 (idly's maths).\n\nEastwood kept directing into his 90s. He directed and starred in Cry Macho (2021) at 91, and Juror No. 2, his last film, came out in 2024 when he was 94. That is 53 years between his first and last film as director (idly's maths).\n\nWhich Eastwood film did you watch first?\n\nSources: Variety, CBS News, NBC News, The Hollywood Reporter, Deadline, the Academy, Biography.com\n\n#ClintEastwood #Unforgiven #MillionDollarBaby #Hollywood #idlynerd",
+  "alt_text": "An image from an official Warner Bros. video for a Clint Eastwood film, under the headline \"Clint Eastwood Dies at 96, His Last Film at 94\".",
+  "sources": [
+    "Variety",
+    "CBS News",
+    "NBC News",
+    "The Hollywood Reporter",
+    "Deadline",
+    "the Academy",
+    "Biography.com"
+  ],
+  "detail_slides": [
+    {
+      "stat": "4 OSCARS",
+      "stat_label": "Eastwood Won Best Picture and Director, Twice",
+      "bullets": [
+        "Unforgiven (1992): Best Picture and Best Director",
+        "Million Dollar Baby (2004): the same two awards",
+        "Eastwood won Best Director at 62, then at 74"
+      ],
+      "credit_line": "idly's maths. Sources: the Academy, CBS News, NBC News, Variety"
+    },
+    {
+      "stat": "53 YEARS",
+      "stat_label": "Eastwood Directed Films From Age 41 to 94",
+      "bullets": [
+        "1971: Play Misty for Me, his first, at 41",
+        "2021: Cry Macho, directing and starring at 91",
+        "2024: Juror No. 2, his last film, at 94"
+      ],
+      "credit_line": "idly's maths. Sources: Variety, NBC News, CBS News, Biography.com"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=qGwwJOQW8Tc",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=VzXCMgfmqLI"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=SSugMNsEhrQ"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=CA4obI7EUVA"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=znymMuklBdo"
+      }
+    ]
+  },
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 1,
+      "reply": 1,
+      "original": 2,
+      "alone": 2,
+      "total": 12,
+      "notes": "keep 1: Oscar years and first/last film years with ages are on the slides, but no India streaming listing (could not confirm any platform page + credible source today: Netflix India 404, Prime pages served as US, OTT articles from 2025). reply 1: the question is about the reader's film history, not their week. hook 2 rests on the official Cry Macho still showing Eastwood plus the 94 surprise. original 2: idly's age maths (41, 62, 74, 91, 94; 53 years) on both detail slides. send 2: biggest film story of the day, a western-loving parent or film-buff friend forwards it this morning."
+    }
+  },
+  "created_at": "2026-12-23T08:26:02+05:30",
+  "slug": "2026-12-23-idlynerd-0756-clint-eastwood-v4",
+  "tags": [
+    "warnerbros"
+  ]
+}
