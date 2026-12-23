@@ -1,0 +1,23 @@
+{"acct": "idlytech", "slug": "idlytech-1956-january-phone-launches", "date": "23 Dec 2026", "format": "list",
+ "story_id": null, "idly_article": false,
+ "sources": ["Xiaomi India", "Business Today", "MobiGyaan", "FoneArena", "Gadgets 360"],
+ "slides": [
+  {"type": "cover", "headline": "Xiaomi, iQOO Flagships Both Launch in India on 7 January",
+   "photo": "_work/2026-12-23-hourly-1956/desks/idlytech/frame_trio/cover_source.png",
+   "photo_credit": "Image: Xiaomi", "focal": [0.5, 0.5], "zoom": 1.0},
+  {"type": "detail", "stat": "7 JAN 2027", "stat_label": "Xiaomi 18 Pro, iQOO 16 and iQOO 16s",
+   "bullets": ["Xiaomi 18 Pro adds a screen on its back",
+               "iQOO 16 pairs Snapdragon with iQOO's own Q4 chip",
+               "iQOO's CEO says both iQOOs will sell on Amazon"],
+   "credit_line": "Sources: Xiaomi India, Business Today, MobiGyaan"},
+  {"type": "detail", "stat": "₹72,999", "stat_label": "What iQOO 15 Cost at Its India Launch",
+   "bullets": ["iQOO 15 launched on 26 November 2025",
+               "Xiaomi 17 started at ₹89,999 in March 2026",
+               "Neither brand has announced new prices yet"],
+   "credit_line": "Sources: Business Today, GSMArena, Digit"},
+  {"type": "detail", "stat": "5 JAN 2027", "stat_label": "Redmi Note 17 5G Aura Edition Comes First",
+   "bullets": ["Vegan-leather back and a curved screen",
+               "Green or red; Redmi Watch 6 Lite same day",
+               "Regular Note 17 5G launched at ₹27,999"],
+   "credit_line": "Sources: Xiaomi India, FoneArena, Gadgets 360"}
+ ]}
