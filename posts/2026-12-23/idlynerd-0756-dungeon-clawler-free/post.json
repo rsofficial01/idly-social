@@ -1,0 +1,48 @@
+{
+  "acct": "idlynerd",
+  "slug": "idlynerd-0756-dungeon-clawler-free",
+  "date": "23 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "Epic Games Store",
+    "Steam",
+    "TheGamer"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "This Claw-Machine Dungeon Game Is Free Till 9:30 PM Tonight",
+      "photo": "_work/2026-12-23-hourly-0756/desks/idlynerd/frame_dc5/cover_source.png",
+      "photo_credit": "Image: Stray Fawn Studio",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "9:30 PM",
+      "stat_label": "Dungeon Clawler Is Free on Epic Till Tonight",
+      "bullets": [
+        "Epic's offer ends 16:00 UTC on 23 December",
+        "Normally US$14.99 on both Epic and Steam",
+        "Claim it with a free Epic Games account"
+      ],
+      "credit_line": "idly's IST conversion. Sources: Epic Games Store, Steam, TheGamer"
+    },
+    {
+      "type": "detail",
+      "stat": "24 DEC",
+      "stat_label": "Epic's Next Mystery Game Stays Free Till Thursday",
+      "bullets": [
+        "Unlocks at 9:30 PM IST tonight",
+        "Free until 9:30 PM IST on Thursday, 24 Dec",
+        "Epic lists it only as Mystery Game 8"
+      ],
+      "credit_line": "idly's IST conversion. Sources: Epic Games Store, TheGamer"
+    }
+  ]
+}

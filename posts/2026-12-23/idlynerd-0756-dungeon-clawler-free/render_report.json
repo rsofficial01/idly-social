@@ -1,0 +1,55 @@
+[
+ {
+  "size": 96,
+  "lines": 3,
+  "overflow": false,
+  "top": 962,
+  "credit_line": "Image: Stray Fawn Studio",
+  "slug": "idlynerd-0756-dungeon-clawler-free",
+  "slide": 1,
+  "type": "cover",
+  "scale": 1.0
+ },
+ {
+  "stat": 232,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's IST conversion. Sources: Epic Games Store, Steam, TheGamer",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-dungeon-clawler-free",
+  "slide": 2,
+  "type": "detail",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's IST conversion. Sources: Epic Games Store, TheGamer",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-dungeon-clawler-free",
+  "slide": 3,
+  "type": "detail",
+  "scale": null
+ }
+]
