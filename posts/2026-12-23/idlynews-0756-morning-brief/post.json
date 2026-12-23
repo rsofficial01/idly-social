@@ -1,0 +1,100 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "23 Dec 2026",
+ "format": "special",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Bar & Bench",
+  "The Hindu",
+  "Hindustan Times",
+  "The News Minute",
+  "South First",
+  "Telangana Today",
+  "Siasat",
+  "NDTV",
+  "The Indian Express",
+  "Al Jazeera",
+  "DW"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Madras High Court Strikes Down Job Quota for Christian Communities",
+   "photo": "_work/2026-12-23-hourly-0756/desks/idlynews/frame_1/cover_source.png",
+   "photo_credit": "Photo: Yercaud-elango / Wikimedia Commons, CC BY 4.0",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "10 ENTRIES",
+   "stat_label": "Struck Down Insofar as They Cover Christians",
+   "bullets": [
+    "Madras HC's Madurai Bench found no backwardness data; State opposed",
+    "TN's 2016 State jobs Act: Christian Nadars, SC, fishing converts",
+    "Jobs already given stay; TNPSC must issue a corrigendum"
+   ],
+   "credit_line": "Sources: Bar & Bench, The Hindu, Hindustan Times"
+  },
+  {
+   "type": "detail",
+   "stat": "JUNE 2026",
+   "stat_label": "Earlier Ruling: Quota for Islam Converts Quashed",
+   "bullets": [
+    "Madras High Court struck down a 2024 State order",
+    "It had let converts to Islam claim BC (Muslim) status",
+    "Tamil Nadu has taken that case to the Supreme Court"
+   ],
+   "credit_line": "Sources: The News Minute, South First"
+  },
+  {
+   "type": "detail",
+   "stat": "68 LAKH",
+   "stat_label": "Fewer Names on Telangana's Final Voter Roll",
+   "bullets": [
+    "3.38 crore before SIR, 2.70 crore now: about 1 in 5",
+    "Only 10,704 of 73.39 lakh left-out voters restored: 0.15%",
+    "Removed names can appeal to the ERO by about 6 January"
+   ],
+   "credit_line": "idly's maths. Sources: Telangana Today, Siasat, NDTV"
+  },
+  {
+   "type": "detail",
+   "stat": "28 DEC",
+   "stat_label": "Lok Sabha to Debate Tribal Protests",
+   "bullets": [
+    "Rajya Sabha follows on 29 Dec; Parliament logjam ends",
+    "No SIR debate yet; Rijiju points to next session",
+    "Lok Sabha passed 2026-27's first supplementary spending batch"
+   ],
+   "credit_line": "Sources: The Hindu, The Indian Express, Hindustan Times"
+  },
+  {
+   "type": "detail",
+   "stat": "35",
+   "stat_label": "Indians Aboard 3 Tankers Hit on 21 Dec",
+   "bullets": [
+    "Chang An at Basrah, Iraq: 28 Indians aboard",
+    "Sheng Hai Long, Strait of Hormuz: 5; Bani Yas, Oman: 2",
+    "All safe, Shipping Minister Sarbananda Sonowal says"
+   ],
+   "credit_line": "Sources: The Indian Express, The Hindu"
+  },
+  {
+   "type": "detail",
+   "stat": "1 JAN",
+   "stat_label": "Catherine Pollard Recommended as Caretaker UN Chief",
+   "bullets": [
+    "Security Council's pick; General Assembly vote still pending",
+    "Would serve to 28 Feb; first woman to lead the UN",
+    "11 straw polls produced no successor to Guterres"
+   ],
+   "credit_line": "Sources: Al Jazeera, DW"
+  }
+ ]
+}
