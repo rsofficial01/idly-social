@@ -1,0 +1,59 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-oci-protest-rule",
+ "date": "23 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Free Press Journal",
+  "WION",
+  "Al Jazeera"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "OCI Cardholders Can Now Be Refused Entry for Joining Protests",
+   "photo": "_work/2026-12-23-hourly-1956/desks/idlynews/frame_oci2/cover_source.png",
+   "photo_credit": "Photo: JK Nair / Wikimedia Commons, public domain",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "21 DEC",
+   "stat_label": "Home Ministry Order Takes Effect for Foreigners",
+   "bullets": [
+    "Covers OCI cardholders and all foreign nationals",
+    "Bars protests, marches, picketing, strikes against the State",
+    "Treated as a visa breach; entry can be refused"
+   ],
+   "credit_line": "Sources: Free Press Journal, WION, Al Jazeera"
+  },
+  {
+   "type": "detail",
+   "stat": "₹50,000",
+   "stat_label": "Per-Case Fine for Hiring or Housing Illegal Migrants",
+   "bullets": [
+    "Anyone hiring or housing a foreigner must check papers",
+    "Passport, plus a valid visa or OCI registration",
+    "Keep copies; show them to police when asked"
+   ],
+   "credit_line": "Sources: Free Press Journal, WION, Oneindia"
+  },
+  {
+   "type": "detail",
+   "stat": "35.7 LAKH",
+   "stat_label": "OCI Cards Issued Up to March 2020",
+   "bullets": [
+    "Home Ministry figure, given in Parliament in 2020",
+    "OCI is a lifelong visa, not Indian citizenship",
+    "Holders already cannot vote or contest elections"
+   ],
+   "credit_line": "Sources: Business Standard (ANI), Lokmat Times, Indian consulates"
+  }
+ ]
+}
