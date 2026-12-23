@@ -1,0 +1,60 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-pixel-11-price-rise",
+ "date": "23 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "India Today",
+  "Gadgets 360",
+  "Business Upturn",
+  "Google Store India"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Retailers Told: Cheapest Pixel 11 Hits ₹99,999 on 1 January",
+   "photo": "_work/2026-12-23-hourly-0756/desks/idlytech/frame_family_white/cover_source.png",
+   "photo_credit": "Image: Google",
+   "focal": [
+    0.58,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹99,999",
+   "stat_label": "Cheapest Pixel 11 From 1 January",
+   "bullets": [
+    "Pixel 11 256GB: ₹89,999 on Google Store India (23 Dec)",
+    "Pixel 11 512GB: ₹1,04,999 list price to ₹1,19,999",
+    "Sent to retailers; Google hasn't announced it publicly"
+   ],
+   "credit_line": "Sources: India Today, Gadgets 360, Business Upturn, Google Store India"
+  },
+  {
+   "type": "detail",
+   "stat": "+₹15,000",
+   "stat_label": "Three 512GB Models Take the Biggest Rise",
+   "bullets": [
+    "Pixel 11 Pro 512GB: ₹1,34,999 to ₹1,49,999",
+    "Pixel 11 Pro XL 512GB: ₹1,49,999 to ₹1,64,999",
+    "256GB Pro and Pro XL: ₹10,000 more each"
+   ],
+   "credit_line": "Sources: India Today, Gadgets 360, Business Upturn"
+  },
+  {
+   "type": "detail",
+   "stat": "+25%",
+   "stat_label": "Cheapest Pixel's Price Rise Since August 2025",
+   "bullets": [
+    "Pixel 10, August 2025: ₹79,999 (12GB, 256GB)",
+    "Pixel 11, August 2026: ₹89,999 (12GB, 256GB)",
+    "Pixel 11 from 1 January: ₹99,999, up ₹20,000"
+   ],
+   "credit_line": "idly's maths. Sources: FoneArena, Business Today, Beebom, India Today"
+  }
+ ]
+}
