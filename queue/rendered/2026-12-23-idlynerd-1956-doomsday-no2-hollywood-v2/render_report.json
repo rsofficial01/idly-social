@@ -1,0 +1,204 @@
+{
+  "slug": "2026-12-23-idlynerd-1956-doomsday-no2-hollywood-v2",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-23T14:51:53+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=e4-Xhgm8qCw",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=e4-Xhgm8qCw",
+    "source_url": "https://www.youtube.com/watch?v=e4-Xhgm8qCw",
+    "image_url": "https://i.ytimg.com/vi/e4-Xhgm8qCw/maxresdefault.jpg",
+    "credit": "Image: Marvel Entertainment (official trailer)",
+    "organisation": "Marvel Entertainment",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=e4-Xhgm8qCw: author 'Marvel Entertainment' https://www.youtube.com/@marvel, title 'LEGO Official Trailer Recreation | Avengers: Doomsday | In Theaters December 18'",
+      "thumbnail https://i.ytimg.com/vi/e4-Xhgm8qCw/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@marvel",
+    "video_title": "LEGO Official Trailer Recreation | Avengers: Doomsday | In Theaters December 18"
+  },
+  "faces": [],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      352.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [],
+    "logo_saliency": 0.28,
+    "notes": [
+      "0 face(s) detected"
+    ],
+    "faces_src": [],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 3 known items, 2 needing care (byelections-oct-2026: disputed, tvk-strength-after-bypolls: disputed); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Marvel Entertainment (official trailer)",
+      "Sources: Koimoi, Sacnilk, Bollywood Hungama",
+      "idly's maths on Koimoi and Bollywood Hungama figures"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 100,
+      "lines": 3,
+      "overflow": false,
+      "top": 950,
+      "credit_line": "Image: Marvel Entertainment (official trailer)",
+      "slug": "2026-12-23-idlynerd-1956-doomsday-no2-hollywood-v2",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 148,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Koimoi, Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-23-idlynerd-1956-doomsday-no2-hollywood-v2",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 160,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths on Koimoi and Bollywood Hungama figures",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-23-idlynerd-1956-doomsday-no2-hollywood-v2",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "caption_final": "Avengers: Doomsday is now the second-biggest Hollywood film ever at the Indian box office, six days into its run. Koimoi puts its six-day India net at ₹396.35 crore and Sacnilk at ₹399.70 crore; Bollywood Hungama has about ₹395 crore.\n\nThat puts it ahead of Avengers: Endgame (₹373.22 crore net, Koimoi and Bollywood Hungama) and Avatar: The Way of Water (₹378 crore to ₹391 crore, depending on the tracker). Only Spider-Man: Brand New Day has earned more in India: ₹503.43 crore net per Koimoi, about ₹505 crore per Bollywood Hungama.\n\nidly's maths: on those trackers' figures, Doomsday is about ₹107 crore to ₹110 crore short of the top spot. Its sixth day brought in about ₹20 crore net, so it would need five to six more days like that. Its next test starts on Thursday, 24 December, when Shah Rukh Khan's King opens in cinemas.\n\nHow many times have you watched Avengers: Doomsday in a cinema so far?\n\nSources: Koimoi, Sacnilk, Bollywood Hungama\n\n#AvengersDoomsday #Marvel #BoxOffice #Hollywood #idlynerd\n\nImage: Marvel Entertainment (official trailer)",
+  "story": {
+    "status": "rendered",
+    "framing": {
+      "mode": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0,
+      "upscale": 1.875,
+      "crop": [
+        352.0,
+        0.0,
+        576.0,
+        720.0
+      ],
+      "band_top": null,
+      "band_height": null,
+      "faces_out": [],
+      "logo_saliency": 0.05,
+      "notes": [
+        "0 face(s) detected"
+      ],
+      "faces_src": [],
+      "frame": "vertical",
+      "out_h": 1350
+    },
+    "upscale": 1.875,
+    "checks": [
+      {
+        "size": 92,
+        "lines": 3,
+        "overflow": false,
+        "text_top": 1183,
+        "fade_start": 713,
+        "solid_from": 1333,
+        "credit_bottom": 1000,
+        "credit_len": 589,
+        "collisions": [],
+        "ui_zone": [],
+        "outside": [],
+        "ui_buttons": [],
+        "orphans": [],
+        "left_edges": {
+          "kicker": 64,
+          "headline": 64,
+          "date": 64
+        },
+        "min_font_px": 30,
+        "truncated": [],
+        "page": "cover",
+        "type": "cover",
+        "zone": "story",
+        "safe": [
+          220,
+          1600
+        ],
+        "scale": 1.0,
+        "photo_h": 1350,
+        "crop": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "credit_line": "Image: Marvel Entertainment (official trailer)",
+        "problems": []
+      }
+    ],
+    "file": "story.jpg"
+  }
+}
