@@ -1,0 +1,76 @@
+[
+ {
+  "size": 98,
+  "lines": 3,
+  "overflow": false,
+  "top": 956,
+  "credit_line": "Image: Fujifilm",
+  "slug": "idlyhype-0756-bts-instax",
+  "slide": 1,
+  "type": "cover",
+  "scale": 1.063
+ },
+ {
+  "stat": 272,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Fujifilm, Notebookcheck",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-bts-instax",
+  "slide": 2,
+  "type": "detail",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Fujifilm, The Hindu, The Economic Times",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-bts-instax",
+  "slide": 3,
+  "type": "detail",
+  "scale": null
+ },
+ {
+  "stat": 292,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Fujifilm India, Business Today, instax India (checked 23 Dec), Smartprix",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-bts-instax",
+  "slide": 4,
+  "type": "detail",
+  "scale": null
+ }
+]

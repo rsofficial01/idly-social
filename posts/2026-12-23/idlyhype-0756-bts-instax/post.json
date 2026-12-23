@@ -1,0 +1,61 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-bts-instax",
+ "date": "23 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Fujifilm",
+  "Notebookcheck",
+  "Business Today",
+  "The Hindu",
+  "The Economic Times"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Seven Stars for Seven Members: BTS Get an All-Black Instax",
+   "photo": "_work/2026-12-23-hourly-0756/desks/idlyhype/frame_1/cover_source.png",
+   "photo_credit": "Image: Fujifilm",
+   "focal": [
+    0.5,
+    0.25
+   ],
+   "zoom": 1.05
+  },
+  {
+   "type": "detail",
+   "stat": "$159.95",
+   "stat_label": "BTS Edition Instax Price in the US",
+   "bullets": [
+    "$40 more than the standard Square 2's $119.95",
+    "Due in late March 2027 in the US and Canada",
+    "BTS film pack: $22.99 for 10 shots"
+   ],
+   "credit_line": "Sources: Fujifilm, Notebookcheck"
+  },
+  {
+   "type": "detail",
+   "stat": "₹14,842",
+   "stat_label": "The $159.95 US Price in Rupees",
+   "bullets": [
+    "At the 22 Dec close of ₹92.79 per dollar",
+    "Film pack: about ₹2,133 at the same rate",
+    "Not an India price: none announced yet"
+   ],
+   "credit_line": "idly's maths. Sources: Fujifilm, The Hindu, The Economic Times"
+  },
+  {
+   "type": "detail",
+   "stat": "₹9,999",
+   "stat_label": "What India Paid for the 2021 BTS Instax",
+   "bullets": [
+    "Yellow mini 11 'Butter', launched Dec 2021",
+    "Its BTS film pack cost ₹699 for 10 shots",
+    "Standard Square 2: ₹11,999 on instax India"
+   ],
+   "credit_line": "Sources: Fujifilm India, Business Today, instax India (checked 23 Dec), Smartprix"
+  }
+ ]
+}
