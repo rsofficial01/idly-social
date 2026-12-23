@@ -1,0 +1,60 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-alpha-battery-emi",
+ "date": "23 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Honda Cars India",
+  "Autocar Professional",
+  "CarWale",
+  "Ackodrive"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Honda's Alpha: ₹8.1 Lakh Less Up Front, Plus Battery EMI",
+   "photo": "_work/2026-12-23-hourly-0756/desks/idlyautomotive/frame_3/cover_source.png",
+   "photo_credit": "Image: Honda Cars India",
+   "focal": [
+    0.5045,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹10.89 LAKH",
+   "stat_label": "Alpha Core's Price with the Battery Financed",
+   "bullets": [
+    "Outright: Core ₹18.99 lakh, Pro ₹19.99 lakh, Ultra ₹20.99 lakh",
+    "Battery financed: Pro ₹11.89 lakh, Ultra ₹12.89 lakh",
+    "Introductory ex-showroom Delhi; pearl and dual-tone paints cost extra"
+   ],
+   "credit_line": "Sources: Honda Cars India, Autocar Professional"
+  },
+  {
+   "type": "detail",
+   "stat": "₹7,000",
+   "stat_label": "About This Much a Month in Battery EMI",
+   "bullets": [
+    "Honda prices the battery EMI at ₹3.89 a km",
+    "Its basis: 60 km a day and a set down payment",
+    "Third-party loan: tenure and down payment change the figure"
+   ],
+   "credit_line": "idly's maths: ₹3.89 x 60 km x 30 days. Sources: Honda Cars India, Autocar Professional"
+  },
+  {
+   "type": "detail",
+   "stat": "502 KM",
+   "stat_label": "Claimed Range of Honda's First India-Made EV",
+   "bullets": [
+    "51.3 kWh LFP battery; built at Tapukara, Rajasthan",
+    "Battery warranty: 10 years or 2 lakh km",
+    "Deliveries begin in January 2027"
+   ],
+   "credit_line": "Sources: Honda Cars India, Autocar Professional, CarWale"
+  }
+ ]
+}
