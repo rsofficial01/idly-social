@@ -1,0 +1,11 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 2,
+ "reply": 1,
+ "original": 2,
+ "alone": 2,
+ "total": 13,
+ "notes": "per-check MIN of desk (13) and reviewer (13). Desk: {'hook': 'Specific, surprising share (1 in 4 schools, no cleaner) with the Supreme Court stake; the menstrual-hygiene angle is on slide 2, not the cover, so this is a soft 2.', 'send': 'Parents of schoolgirls, teachers and school heads would forward the lead today; the Delhi and GST lines add Delhi residents and small traders. Soft 2.', 'keep': 'Dates on every slide: 31 March 2027 hearing, 31 Dec 2030, 1 April 2027, 10 July 2027.', 'reply': \"Yes/no question about the reader's own child's school, but not about their week and only for parents of girls: 1.\", 'original': \"idly's arithmetic on slide 2: cleaner-less schools are 11 times those without working separate toilets (3,75,595/32,983), plus 26% and the five-story synthesis; the napkin-column reading stayed off (single source).\", 'alone': 'Each slide names its subject and carries its own Sources line.'} | Reviewer: reply 1: 'Does your child's school give girls free sanitary pads?' is a yes/no only parents of girls can answer, about their child's school, not the reader's own week. original raised to 2 on re-review: slide 2 now carries idly's own comparison (3,75,595 schools with no cleaner = 11x the 32,983 without working separate toilets: upkeep, not buildings, is the gap), which LiveLaw's card does not have."
+}

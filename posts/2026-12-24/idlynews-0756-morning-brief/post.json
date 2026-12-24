@@ -1,0 +1,92 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "24 Dec 2026",
+ "format": "special",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Supreme Court of India",
+  "LiveLaw",
+  "Millennium Post",
+  "Asianet Newsable",
+  "ETV Bharat",
+  "Deccan Chronicle",
+  "PRS Legislative Research",
+  "LiveLaw Biz",
+  "Business Standard",
+  "Outlook",
+  "IANS",
+  "Reuters",
+  "AP",
+  "NBC News"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "1 in 4 Schools Has No Cleaner, States Tell Supreme Court",
+   "photo": "_work/2026-12-24-hourly-0756/desks/idlynews/frame_sc04/cover_source.png",
+   "photo_credit": "Photo: Pinakpani / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.56,
+    0.457
+   ],
+   "zoom": 1.45
+  },
+  {
+   "type": "detail",
+   "stat": "3,75,595",
+   "stat_label": "Schools With No Cleaner or Janitor, States Report",
+   "bullets": [
+    "26% of 14.3 lakh schools; UP, Mizoram didn't report",
+    "11 times the 32,983 schools without working separate toilets",
+    "UP, MP gave no pad data; next hearing 31 March 2027"
+   ],
+   "credit_line": "idly's maths. Sources: Supreme Court order of 14 Dec, LiveLaw"
+  },
+  {
+   "type": "detail",
+   "stat": "31 DEC 2030",
+   "stat_label": "Parliament Extends Delhi's Shield From Sealing, Demolition",
+   "bullets": [
+    "Lok Sabha passed it on 23 Dec, Rajya Sabha on 22 Dec",
+    "The protection was due to lapse on 31 Dec 2026",
+    "Covers unauthorised colonies and jhuggi clusters, among others"
+   ],
+   "credit_line": "Sources: Millennium Post, Asianet Newsable (ANI), ETV Bharat"
+  },
+  {
+   "type": "detail",
+   "stat": "1 APR 2027",
+   "stat_label": "GST Bills Would Remove Tax Officers' Arrest Powers",
+   "bullets": [
+    "Lok Sabha debated the three amendment bills on 23 Dec",
+    "Sitharaman says the change is meant to earn taxpayers' trust",
+    "Central GST changes would apply from 1 April 2027"
+   ],
+   "credit_line": "Sources: PRS Legislative Research, LiveLaw Biz, Deccan Chronicle, Business Standard"
+  },
+  {
+   "type": "detail",
+   "stat": "₹99 LAKH",
+   "stat_label": "Aid per Family After Chinakuri Mine Blast, Centre Says",
+   "bullets": [
+    "₹77 lakh Coal India, ₹20 lakh West Bengal, ₹2 lakh PM fund",
+    "Panel under Shailesh Kumar Singh to report in 15 days",
+    "Eight arrested, Coal Minister Kishan Reddy told Lok Sabha"
+   ],
+   "credit_line": "Sources: Outlook, IANS, ETV Bharat"
+  },
+  {
+   "type": "detail",
+   "stat": "10 JULY 2027",
+   "stat_label": "US Says China Trade Truce Extended Six Months",
+   "bullets": [
+    "Bessent and Greer announced it 23 Dec; Beijing yet to confirm",
+    "The truce had been due to end on 10 January",
+    "Both keep tariffs low; China eases rare-earth curbs"
+   ],
+   "credit_line": "Sources: Reuters, AP, NBC News"
+  }
+ ]
+}
