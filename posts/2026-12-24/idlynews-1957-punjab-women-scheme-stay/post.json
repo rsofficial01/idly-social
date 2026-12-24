@@ -1,0 +1,62 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1957-punjab-women-scheme-stay",
+ "date": "24 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "LiveLaw",
+  "Bar & Bench",
+  "The Tribune",
+  "Hindustan Times",
+  "The Statesman",
+  "UNI"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "High Court Stays Punjab's ₹1,000-a-Month Scheme for Women",
+   "photo": "_work/2026-12-24-hourly-1957/desks/idlynews/frame_building/cover_source.png",
+   "photo_credit": "Photo: Shanmugamp7 / Wikimedia Commons, CC BY-SA 3.0",
+   "focal": [
+    0.4,
+    0.62
+   ],
+   "zoom": 1.2
+  },
+  {
+   "type": "detail",
+   "stat": "JAN 2027",
+   "stat_label": "Next Instalment Was Due; Now Uncertain",
+   "bullets": [
+    "Justice Sandeep Moudgil's interim stay, 24 December",
+    "₹1,000 a month; ₹1,500 for Scheduled Caste women",
+    "Employees' petition: pension dues before the scheme"
+   ],
+   "credit_line": "Sources: Bar & Bench, The Statesman, LiveLaw, Hindustan Times"
+  },
+  {
+   "type": "detail",
+   "stat": "₹22,818 CR",
+   "stat_label": "Unpaid DA and DR Owed to Employees, Pensioners",
+   "bullets": [
+    "Punjab's own figure, filed in High Court in November",
+    "Nearly 2 years of the scheme's cost, per petitioners' figure",
+    "Employees say some dues date back to 2016"
+   ],
+   "credit_line": "idly's maths. Sources: UNI, The Statesman, LiveLaw, The Tribune"
+  },
+  {
+   "type": "detail",
+   "stat": "1 FEB 2027",
+   "stat_label": "Supreme Court Takes Up the DA Case Next",
+   "bullets": [
+    "18 Dec order: DA payment plan within two weeks",
+    "State told the High Court the dispute is before SC",
+    "AAP to decide next step after reading stay order"
+   ],
+   "credit_line": "Sources: LiveLaw, The Statesman, Hindustan Times, The Tribune"
+  }
+ ]
+}
