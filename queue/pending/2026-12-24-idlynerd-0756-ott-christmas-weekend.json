@@ -1,0 +1,110 @@
+{
+ "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+ "account": "idlynerd",
+ "story_id": null,
+ "idly_article": false,
+ "evergreen": false,
+ "title": "New on OTT, Christmas weekend 24-25 Dec: Emily in Paris S6 leads 7 titles on Netflix, JioHotstar, ZEE5",
+ "headline": "Emily in Paris' Final Season Leads 7 Big Christmas Streams",
+ "caption": "Seven big new films and shows reach Netflix, JioHotstar and ZEE5 in India on Thursday and Friday, 24 and 25 December.\n\nNetflix streams the sixth and final season of Emily in Paris from 1:30 PM IST today (12 AM Pacific), with Emily's story taking her to Greece and Monaco. Also out today on Netflix: Adhure Hum Adhure Tum, a Hindi romantic comedy with Imran Khan, Bhumi Pednekar and Gurfateh Pirzada, and Hail Mary, a Malayalam thriller with Kunchacko Boban and Suraj Venjaramoodu.\n\nOn Christmas Day, Netflix adds Aakasamlo Oka Tara, a Telugu drama with Dulquer Salmaan, and Cosmic Samson, a Malayalam fantasy action film with Sandeep Pradeep. JioHotstar starts HBO's Harry Potter and the Philosopher's Stone series with two episodes, and ZEE5 streams Naga Chaitanya's Vrushakarma, 21 days after it opened in cinemas on 4 December.\n\nidly's count: four of the seven are South Indian films, and each streams in five languages, Hindi included.\n\nWhich of these seven are you starting first?\n\nSources: Netflix, JioHotstar, ZEE5, Siasat, Esquire India, Filmibeat, Sacnilk, The Week\n\n#NewOnOTT #EmilyInParis #HarryPotter #Vrushakarma #idlynerd",
+ "alt_text": "An official Netflix still from Emily in Paris season 6, under the headline \"Emily in Paris' Final Season Leads 7 Big Christmas Streams\". Slide 2: 7 big new films and shows on 3 apps, 24-25 Dec (Netflix 5, JioHotstar 1, ZEE5 1; 4 South Indian films, each in 5 languages). Slide 3: Emily in Paris' final season streams on Netflix from 1:30 PM IST, Thursday 24 Dec. Slide 4: Adhure Hum Adhure Tum (Hindi) and Hail Mary (Malayalam) on Netflix, 24 Dec. Slide 5: Aakasamlo Oka Tara and Cosmic Samson on Netflix, 25 Dec, each in 5 languages. Slide 6: HBO's Harry Potter series starts on JioHotstar with two episodes on 25 Dec. Slide 7: Vrushakarma streams on ZEE5 from 25 Dec, 21 days after its 4 Dec cinema release.",
+ "sources": [
+  "Netflix",
+  "JioHotstar",
+  "ZEE5",
+  "Siasat",
+  "Esquire India",
+  "Filmibeat",
+  "Sacnilk",
+  "The Week"
+ ],
+ "detail_slides": [
+  {
+   "stat": "7",
+   "stat_label": "Big New Films and Shows on 3 Apps, 24-25 Dec",
+   "bullets": [
+    "Netflix 5, JioHotstar 1, ZEE5 1",
+    "4 South Indian films, each in 5 languages",
+    "All out by Christmas Day, Friday"
+   ],
+   "credit_line": "idly's picks and count. Sources: Netflix, JioHotstar, ZEE5, Siasat"
+  },
+  {
+   "stat": "1:30 PM",
+   "stat_label": "Emily in Paris' Final Season Streams on Netflix Today",
+   "bullets": [
+    "Season 6 is the last; out Thursday, 24 Dec",
+    "Emily's story takes her to Greece and Monaco",
+    "Netflix's time is 12 AM Pacific: 1:30 PM IST"
+   ],
+   "credit_line": "Sources: Netflix Tudum, Siasat, Esquire India; idly's IST conversion"
+  },
+  {
+   "stat": "24 DEC",
+   "stat_label": "Two More Netflix Films Out Thursday, in Hindi and Malayalam",
+   "bullets": [
+    "Adhure Hum Adhure Tum: Imran Khan, Bhumi Pednekar; Hindi",
+    "Hail Mary: Kunchacko Boban, Suraj Venjaramoodu; Malayalam",
+    "Hail Mary also streams in Hindi, Tamil, Telugu, Kannada"
+   ],
+   "credit_line": "Sources: Netflix India, Siasat, Esquire India"
+  },
+  {
+   "stat": "25 DEC",
+   "stat_label": "Two South Films on Netflix on Christmas Day",
+   "bullets": [
+    "Aakasamlo Oka Tara: Dulquer Salmaan, Telugu drama",
+    "Cosmic Samson: Sandeep Pradeep, Malayalam fantasy action",
+    "Each streams in 5 languages, Hindi included"
+   ],
+   "credit_line": "Sources: Netflix India, Siasat, Filmibeat"
+  },
+  {
+   "stat": "2 EPISODES",
+   "stat_label": "HBO's Harry Potter Series Starts on JioHotstar, 25 Dec",
+   "bullets": [
+    "Harry Potter and the Philosopher's Stone, 8 episodes",
+    "The first two arrive on Christmas Day"
+   ],
+   "credit_line": "Sources: JioHotstar, Esquire India, Siasat"
+  },
+  {
+   "stat": "21 DAYS",
+   "stat_label": "Vrushakarma Goes From Cinemas to ZEE5 on 25 Dec",
+   "bullets": [
+    "Naga Chaitanya's mythical action film opened 4 Dec",
+    "Streams in Telugu, Tamil, Hindi, Kannada, Malayalam"
+   ],
+   "credit_line": "Sources: ZEE5, Sacnilk, The Week; idly's maths"
+  }
+ ],
+ "image": {
+  "resolver": "og_image_official",
+  "ref": "https://www.netflix.com/tudum/articles/emily-in-paris-season-6-plot-release-date-news",
+  "fallback": [
+   {
+    "resolver": "og_image_official",
+    "ref": "https://www.netflix.com/tudum/emily-in-paris"
+   }
+  ]
+ },
+ "tags": [
+  "netflix_in"
+ ],
+ "story": false,
+ "scores": {
+  "self": {
+   "hook": 1,
+   "read": 2,
+   "send": 2,
+   "keep": 2,
+   "reply": 1,
+   "original": 2,
+   "alone": 2,
+   "total": 12,
+   "notes": "hook: Number (7) and a stake (final season) but still titles, no surprise: 1.; reply: Answer is a title, not one word about the reader's week: 1.; original: Cross-app dated list in idly's own order plus idly's count (4 South films x 5 languages) and the 21-day cinema-to-ZEE5 maths."
+  }
+ },
+ "notes": "idlynerd desk, hourly 0756 (Thu 24 Dec). Weekly 'New on OTT This Weekend' (Christmas weekend). G1 080632 second choice; KING (first choice) dropped after its lane stills came back lettered or unframeable. Tag evidence: Netflix India YouTube descriptions link instagram.com/netflix_in. G2G3 083001 PASS with one edit applied (Hail Mary = thriller).",
+ "created_at": "2026-12-24T08:30:17+05:30"
+}
