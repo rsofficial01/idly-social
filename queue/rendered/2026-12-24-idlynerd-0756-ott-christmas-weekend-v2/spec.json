@@ -1,0 +1,119 @@
+{
+  "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend-v2",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "New on OTT, Christmas weekend 24-25 Dec: Emily in Paris S6 leads 7 titles on Netflix, JioHotstar, ZEE5",
+  "headline": "Emily in Paris' Final Season Leads 7 Big Christmas Streams",
+  "caption": "Seven big new films and shows reach Netflix, JioHotstar and ZEE5 in India on Thursday and Friday, 24 and 25 December.\n\nNetflix streams the sixth and final season of Emily in Paris from 1:30 PM IST today (12 AM Pacific), with Emily's story taking her to Greece and Monaco. Also out today on Netflix: Adhure Hum Adhure Tum, a Hindi romantic comedy with Imran Khan, Bhumi Pednekar and Gurfateh Pirzada, and Hail Mary, a Malayalam thriller with Kunchacko Boban and Suraj Venjaramoodu.\n\nOn Christmas Day, Netflix adds Aakasamlo Oka Tara, a Telugu drama with Dulquer Salmaan, and Cosmic Samson, a Malayalam fantasy action film with Sandeep Pradeep. JioHotstar starts HBO's Harry Potter and the Philosopher's Stone series with two episodes, and ZEE5 streams Naga Chaitanya's Vrushakarma, in cinemas since 4 December.\n\nidly's maths: the four South Indian films reach streaming 21 to 35 days after their cinema release. Vrushakarma takes 21 days, Hail Mary (in cinemas 26 November) and Cosmic Samson (27 November) 28 days each, and Aakasamlo Oka Tara (20 November) 35 days. All four stream in five languages, Hindi included.\n\nAre you streaming any of these on Christmas Day?\n\nSources: Netflix, JioHotstar, ZEE5, Siasat, Esquire India, Filmibeat, Sacnilk, The Week, Koimoi\n\n#NewOnOTT #EmilyInParis #HarryPotter #Vrushakarma #idlynerd",
+  "alt_text": "An official Netflix image of Emily in Paris, under the headline \"Emily in Paris' Final Season Leads 7 Big Christmas Streams\". Slide 2: Emily in Paris' final season streams on Netflix from 1:30 PM IST, Thursday 24 Dec. Slide 3: Adhure Hum Adhure Tum (Hindi) and Hail Mary (Malayalam) on Netflix, 24 Dec. Slide 4: Aakasamlo Oka Tara and Cosmic Samson on Netflix, 25 Dec, each in 5 languages. Slide 5: HBO's Harry Potter series starts on JioHotstar with two episodes on 25 Dec. Slide 6: Naga Chaitanya's Vrushakarma streams on ZEE5 from 25 Dec. Slide 7: idly's maths, 21 to 35 days from cinema to streaming for the four South films.",
+  "sources": [
+    "Netflix",
+    "JioHotstar",
+    "ZEE5",
+    "Siasat",
+    "The Week",
+    "Koimoi",
+    "Filmibeat",
+    "Esquire India"
+  ],
+  "detail_slides": [
+    {
+      "stat": "1:30 PM",
+      "stat_label": "Emily in Paris' Final Season Streams on Netflix Today",
+      "bullets": [
+        "Season 6 is the last; out Thursday, 24 Dec",
+        "Emily's story takes her to Greece and Monaco",
+        "Netflix's time is 12 AM Pacific: 1:30 PM IST"
+      ],
+      "credit_line": "Sources: Netflix Tudum, Siasat, Esquire India; idly's IST conversion"
+    },
+    {
+      "stat": "24 DEC",
+      "stat_label": "Two More Netflix Films Out Thursday, in Hindi and Malayalam",
+      "bullets": [
+        "Adhure Hum Adhure Tum: Imran Khan, Bhumi Pednekar; Hindi",
+        "Hail Mary: Kunchacko Boban, Suraj Venjaramoodu; Malayalam",
+        "Hail Mary also streams in Hindi, Tamil, Telugu, Kannada"
+      ],
+      "credit_line": "Sources: Netflix India, Siasat, Esquire India"
+    },
+    {
+      "stat": "25 DEC",
+      "stat_label": "Two South Films on Netflix on Christmas Day",
+      "bullets": [
+        "Aakasamlo Oka Tara: Dulquer Salmaan, Telugu drama",
+        "Cosmic Samson: Sandeep Pradeep, Malayalam fantasy action",
+        "Each streams in 5 languages, Hindi included"
+      ],
+      "credit_line": "Sources: Netflix India, Siasat, Filmibeat"
+    },
+    {
+      "stat": "2 EPISODES",
+      "stat_label": "HBO's Harry Potter Series Starts on JioHotstar, 25 Dec",
+      "bullets": [
+        "Harry Potter and the Philosopher's Stone, 8 episodes",
+        "The first two arrive on Christmas Day"
+      ],
+      "credit_line": "Sources: JioHotstar, Esquire India, Siasat"
+    },
+    {
+      "stat": "25 DEC",
+      "stat_label": "Naga Chaitanya's Vrushakarma Streams on ZEE5",
+      "bullets": [
+        "Mythical action film, in cinemas from 4 Dec",
+        "Streams in Telugu, Tamil, Hindi, Kannada, Malayalam"
+      ],
+      "credit_line": "Sources: ZEE5, Sacnilk, The Week"
+    },
+    {
+      "stat": "21-35 DAYS",
+      "stat_label": "Cinema to Streaming for This Week's 4 South Films",
+      "bullets": [
+        "Vrushakarma: 21 days (cinemas 4 Dec, ZEE5 25 Dec)",
+        "Hail Mary and Cosmic Samson: 28 days each",
+        "Aakasamlo Oka Tara: 35 days (cinemas 20 Nov)"
+      ],
+      "credit_line": "idly's maths. Sources: The Week, Koimoi, Filmibeat, Netflix, ZEE5"
+    }
+  ],
+  "image": {
+    "resolver": "og_image_official",
+    "ref": "https://www.netflix.com/tudum/emily-in-paris",
+    "fallback": [
+      {
+        "resolver": "og_image_official",
+        "ref": "https://www.netflix.com/tudum/articles/emily-in-paris-season-6-plot-release-date-news"
+      }
+    ]
+  },
+  "tags": [
+    "netflix_in"
+  ],
+  "story": false,
+  "scores": {
+    "self": {
+      "hook": 1,
+      "read": 2,
+      "send": 2,
+      "keep": 2,
+      "reply": 2,
+      "original": 2,
+      "alone": 2,
+      "total": 13,
+      "notes": "hook: List cover; number + final season but no surprise: 1.; reply: v2 question is a one-word yes/no about the reader's own Christmas Day.; original: v2 adds idly's own cinema-to-streaming window maths for the four South films (21/28/28/35 days), which no outlet card has."
+    }
+  },
+  "notes": "idlynerd desk, hourly 0756 (Thu 24 Dec). Weekly 'New on OTT This Weekend' (Christmas weekend). G1 080632 second choice; KING (first choice) dropped after its lane stills came back lettered or unframeable. Tag evidence: Netflix India YouTube descriptions link instagram.com/netflix_in. G2G3 083001 PASS with one edit applied (Hail Mary = thriller). v2 (after G4 083429: reviewer 12/14 but per-check min with the desk was 11): one-word question about the reader's Christmas Day; new idly-maths slide on cinema-to-streaming windows (21-35 days); Vrushakarma slide restated; count slide folded into the caption; same cover image (Tudum Emily hub first). Supersedes v1: main rejects 2026-12-24-idlynerd-0756-ott-christmas-weekend.",
+  "created_at": "2026-12-24T08:36:44+05:30",
+  "caption_final": "Seven big new films and shows reach Netflix, JioHotstar and ZEE5 in India on Thursday and Friday, 24 and 25 December.\n\nNetflix streams the sixth and final season of Emily in Paris from 1:30 PM IST today (12 AM Pacific), with Emily's story taking her to Greece and Monaco. Also out today on Netflix: Adhure Hum Adhure Tum, a Hindi romantic comedy with Imran Khan, Bhumi Pednekar and Gurfateh Pirzada, and Hail Mary, a Malayalam thriller with Kunchacko Boban and Suraj Venjaramoodu.\n\nOn Christmas Day, Netflix adds Aakasamlo Oka Tara, a Telugu drama with Dulquer Salmaan, and Cosmic Samson, a Malayalam fantasy action film with Sandeep Pradeep. JioHotstar starts HBO's Harry Potter and the Philosopher's Stone series with two episodes, and ZEE5 streams Naga Chaitanya's Vrushakarma, in cinemas since 4 December.\n\nidly's maths: the four South Indian films reach streaming 21 to 35 days after their cinema release. Vrushakarma takes 21 days, Hail Mary (in cinemas 26 November) and Cosmic Samson (27 November) 28 days each, and Aakasamlo Oka Tara (20 November) 35 days. All four stream in five languages, Hindi included.\n\nAre you streaming any of these on Christmas Day?\n\nSources: Netflix, JioHotstar, ZEE5, Siasat, Esquire India, Filmibeat, Sacnilk, The Week, Koimoi\n\n#NewOnOTT #EmilyInParis #HarryPotter #Vrushakarma #idlynerd\n\nImage: Netflix",
+  "image_credit": "Image: Netflix",
+  "lane": {
+    "spec_sha256": "245c8bdf379ac08b7e73c52727a10e1c90d7e49f50f2aeb1699e97ab05299734",
+    "rendered_at": "2026-12-24T03:07:38+00:00",
+    "resolver": "og_image_official",
+    "source_url": "https://www.netflix.com/tudum/emily-in-paris",
+    "image_url": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQSX_6tDS0ReWJD5D30o0Azjpkw9YHA0vyx3D9ubSsnn5QfrfMBYmmXGbNEiR8jPKhIU0yR8FVA6NQR1kc30a83BBKFt0A1PiKQxWJHrKJD256Pt78b-hNUYd5S29-flwdMZm9TrNYNO2j7bBz2Nr.jpg?r=d67"
+  }
+}
