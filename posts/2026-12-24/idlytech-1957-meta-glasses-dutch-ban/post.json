@@ -1,0 +1,23 @@
+{"acct": "idlytech", "slug": "idlytech-1957-meta-glasses-dutch-ban", "date": "24 Dec 2026", "format": "news",
+ "story_id": 4756, "idly_article": true,
+ "sources": ["BBC", "NL Times", "DPA", "The Next Web", "Investing.com", "Meta", "Reliance Digital", "TechRadar"],
+ "slides": [
+  {"type": "cover", "headline": "Dutch Court Bans Meta's Camera Glasses Over Secret Filming Risk",
+   "photo": "_work/2026-12-24-hourly-1957/desks/idlytech/frame_wf/cover_source.png",
+   "photo_credit": "Image: Meta", "focal": [0.5, 0.5], "zoom": 1.0},
+  {"type": "detail", "stat": "18 JAN 2027", "stat_label": "Fines of €100,000 a Day Can Start",
+   "bullets": ["Unless Meta stops selling the glasses in the Netherlands",
+               "Capped at €10 million, reached in 100 days",
+               "Interim ruling; Meta says it will appeal"],
+   "credit_line": "Sources: BBC, NL Times, DPA, The Next Web"},
+  {"type": "detail", "stat": "24 DEC 2026", "stat_label": "What the Amsterdam Court Ruled",
+   "bullets": ["The LED light has 'limited effectiveness', court says",
+               "No training AI on Dutch residents' recordings",
+               "Pairs people already own are not affected"],
+   "credit_line": "Sources: NL Times, BBC, The Next Web, Investing.com"},
+  {"type": "detail", "stat": "₹44,300", "stat_label": "Ray-Ban Meta Gen 3 Starting Price in India",
+   "bullets": ["Gen 3 still signals recording with an LED light",
+               "Sold by Meta, Ray-Ban India and retailers",
+               "The Dutch ruling applies only in the Netherlands"],
+   "credit_line": "Sources: Meta, Reliance Digital, TechRadar, BBC"}
+ ]}
