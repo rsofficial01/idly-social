@@ -1,0 +1,60 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-tech-gifts-by-budget",
+ "date": "24 Dec 2026",
+ "format": "special",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Apple",
+  "Google Store",
+  "Flipkart",
+  "PTI"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Christmas Gifts: Two $129 Earbuds, ₹1,901 Apart in India",
+   "photo": "_work/2026-12-24-hourly-0756/desks/idlytech/frame_ap5_hero/cover_source.png",
+   "photo_credit": "Image: Apple",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹3,790",
+   "stat_label": "Under ₹5,000: Apple AirTag",
+   "bullets": [
+    "MRP at Apple India and Flipkart, incl. taxes",
+    "US price $29, about ₹2,692 before sales tax",
+    "₹1,098 above the US price, a 41% gap"
+   ],
+   "credit_line": "idly's maths at ₹92.83 per US dollar (23 Dec close). Sources: Apple India, Apple US, Flipkart, PTI"
+  },
+  {
+   "type": "detail",
+   "stat": "₹1,901",
+   "stat_label": "Under ₹15,000: Two $129 Earbuds, ₹1,901 Apart",
+   "bullets": [
+    "Pixel Buds 2a: ₹12,999 MRP, Google Store India",
+    "AirPods 5 (no wireless case): ₹14,900 MRP, Apple India",
+    "Both $129 US list price, about ₹11,975"
+   ],
+   "credit_line": "idly's maths at ₹92.83 per US dollar (23 Dec close). Sources: Google Store, Apple, Flipkart, PTI"
+  },
+  {
+   "type": "detail",
+   "stat": "₹39,900",
+   "stat_label": "Under ₹40,000: Google Pixel Watch 4",
+   "bullets": [
+    "Starting MRP at Google Store India and Flipkart",
+    "US price from $349.99, about ₹32,490 before tax",
+    "₹7,410 above the US price, the biggest rupee gap"
+   ],
+   "credit_line": "idly's maths at ₹92.83 per US dollar (23 Dec close). Sources: Google Store India, Google Store US, Flipkart, PTI"
+  }
+ ]
+}
