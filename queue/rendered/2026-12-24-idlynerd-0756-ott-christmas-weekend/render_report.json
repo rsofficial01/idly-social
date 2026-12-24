@@ -1,0 +1,257 @@
+{
+  "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-24T03:03:05+00:00",
+  "resolver": "og_image_official",
+  "attempts": [
+    {
+      "resolver": "og_image_official",
+      "ref": "https://www.netflix.com/tudum/articles/emily-in-paris-season-6-plot-release-date-news",
+      "ok": true
+    },
+    {
+      "resolver": "og_image_official",
+      "ref": "https://www.netflix.com/tudum/emily-in-paris",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "og_image_official",
+    "ref": "https://www.netflix.com/tudum/emily-in-paris",
+    "source_url": "https://www.netflix.com/tudum/emily-in-paris",
+    "image_url": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQSX_6tDS0ReWJD5D30o0Azjpkw9YHA0vyx3D9ubSsnn5QfrfMBYmmXGbNEiR8jPKhIU0yR8FVA6NQR1kc30a83BBKFt0A1PiKQxWJHrKJD256Pt78b-hNUYd5S29-flwdMZm9TrNYNO2j7bBz2Nr.jpg?r=d67",
+    "credit": "Image: Netflix",
+    "organisation": "Netflix",
+    "image_size": [
+      1200,
+      884
+    ],
+    "log": [
+      "page https://www.netflix.com/tudum/emily-in-paris (Netflix): og:title 'Emily in Paris Cast, News, Videos and more', 1 image(s)",
+      "image https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQSX_6tDS0ReWJD5D30o0Azjpkw9YHA0vyx3D9ubSsnn5QfrfMBYmmXGbNEiR8jPKhIU0yR8FVA6NQR1kc30a83BBKFt0A1PiKQxWJHrKJD256Pt78b-hNUYd5S29-flwdMZm9TrNYNO2j7bBz2Nr.jpg?r=d67 (1200x884)"
+    ],
+    "og_title": "Emily in Paris Cast, News, Videos and more"
+  },
+  "faces": [
+    [
+      551.8,
+      243.2,
+      66.3,
+      86.7,
+      0.916
+    ]
+  ],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.4875,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.525,
+    "crop": [
+      231.0,
+      0.0,
+      708.0,
+      884.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [
+      [
+        477,
+        356,
+        603,
+        520
+      ]
+    ],
+    "logo_saliency": 0.22,
+    "notes": [
+      "1 face(s) detected"
+    ],
+    "faces_src": [
+      [
+        551.8,
+        243.2,
+        66.3,
+        86.7,
+        0.916
+      ]
+    ],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.525,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Netflix",
+      "idly's picks and count. Sources: Netflix, JioHotstar, ZEE5, Siasat",
+      "Sources: Netflix Tudum, Siasat, Esquire India; idly's IST conversion",
+      "Sources: Netflix India, Siasat, Esquire India",
+      "Sources: Netflix India, Siasat, Filmibeat",
+      "Sources: JioHotstar, Esquire India, Siasat",
+      "Sources: ZEE5, Sacnilk, The Week; idly's maths"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 100,
+      "lines": 3,
+      "overflow": false,
+      "top": 950,
+      "credit_line": "Image: Netflix",
+      "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's picks and count. Sources: Netflix, JioHotstar, ZEE5, Siasat",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 244,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Netflix Tudum, Siasat, Esquire India; idly's IST conversion",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 268,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Netflix India, Siasat, Esquire India",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 272,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Netflix India, Siasat, Filmibeat",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+      "slide": 5,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 156,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: JioHotstar, Esquire India, Siasat",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+      "slide": 6,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 236,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: ZEE5, Sacnilk, The Week; idly's maths",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-ott-christmas-weekend",
+      "slide": 7,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "caption_final": "Seven big new films and shows reach Netflix, JioHotstar and ZEE5 in India on Thursday and Friday, 24 and 25 December.\n\nNetflix streams the sixth and final season of Emily in Paris from 1:30 PM IST today (12 AM Pacific), with Emily's story taking her to Greece and Monaco. Also out today on Netflix: Adhure Hum Adhure Tum, a Hindi romantic comedy with Imran Khan, Bhumi Pednekar and Gurfateh Pirzada, and Hail Mary, a Malayalam thriller with Kunchacko Boban and Suraj Venjaramoodu.\n\nOn Christmas Day, Netflix adds Aakasamlo Oka Tara, a Telugu drama with Dulquer Salmaan, and Cosmic Samson, a Malayalam fantasy action film with Sandeep Pradeep. JioHotstar starts HBO's Harry Potter and the Philosopher's Stone series with two episodes, and ZEE5 streams Naga Chaitanya's Vrushakarma, 21 days after it opened in cinemas on 4 December.\n\nidly's count: four of the seven are South Indian films, and each streams in five languages, Hindi included.\n\nWhich of these seven are you starting first?\n\nSources: Netflix, JioHotstar, ZEE5, Siasat, Esquire India, Filmibeat, Sacnilk, The Week\n\n#NewOnOTT #EmilyInParis #HarryPotter #Vrushakarma #idlynerd\n\nImage: Netflix",
+  "story": {
+    "status": "off",
+    "reasons": [
+      "the spec says \"story\": false"
+    ],
+    "file": null
+  }
+}

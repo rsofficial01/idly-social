@@ -1,0 +1,173 @@
+{
+  "slug": "2026-12-24-idlynerd-0756-king-opens-today-b",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-24T03:03:00+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=LU133Um_12Y",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=R6-zrpR-jy0",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+    "source_url": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+    "image_url": "https://i.ytimg.com/vi/Uu2QK9Z9X5E/maxresdefault.jpg",
+    "credit": "Image: Red Chillies Entertainment (official video)",
+    "organisation": "Red Chillies Entertainment",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=Uu2QK9Z9X5E: author 'Red Chillies Entertainment' https://www.youtube.com/@RedChilliesEntertainment, title 'KING | Title Reveal | Shah Rukh Khan | Siddharth Anand | It’s Showtime | 2026'",
+      "thumbnail https://i.ytimg.com/vi/Uu2QK9Z9X5E/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@RedChilliesEntertainment",
+    "video_title": "KING | Title Reveal | Shah Rukh Khan | Siddharth Anand | It’s Showtime | 2026"
+  },
+  "faces": [],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      352.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [],
+    "logo_saliency": 0.21,
+    "notes": [
+      "0 face(s) detected"
+    ],
+    "faces_src": [],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 4 known items, 2 needing care (minister-sarathkumar-video-inquiry-2026: alleged, rs2500-full-cost: single_source); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Red Chillies Entertainment (official video)",
+      "Sources: Sacnilk (6 AM, 24 Dec), Koimoi (6:30 AM, 24 Dec)",
+      "Sources: Sacnilk, Koimoi, The Week; idly's maths",
+      "idly's maths. Sources: Sacnilk, Koimoi"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 92,
+      "lines": 3,
+      "overflow": false,
+      "top": 974,
+      "credit_line": "Image: Red Chillies Entertainment (official video)",
+      "slug": "2026-12-24-idlynerd-0756-king-opens-today-b",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 216,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk (6 AM, 24 Dec), Koimoi (6:30 AM, 24 Dec)",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-king-opens-today-b",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk, Koimoi, The Week; idly's maths",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-king-opens-today-b",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 300,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Sacnilk, Koimoi",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-0756-king-opens-today-b",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "caption_final": "Shah Rukh Khan's KING reaches cinemas today, Thursday 24 December, in Hindi, Tamil and Telugu. Siddharth Anand directs; Red Chillies Entertainment and Marflix produce.\n\nBefore the first show, trackers counted more than 8 lakh tickets sold for opening day, with blocked seats left out: 8.34 lakh by Sacnilk at 6 AM and 8.48 lakh by Koimoi. That is ₹27.9 crore to ₹30.1 crore in gross sales across more than 19,000 shows.\n\nAmong Shah Rukh Khan's films, only Jawan (₹40.75 crore) and Pathaan (₹32.01 crore) sold more for day one in advance. KING finished about ₹2 crore to ₹4 crore short of Pathaan.\n\nidly's maths: both trackers' totals work out to an average ticket of about ₹335 to ₹355, so four seats cost roughly ₹1,340 to ₹1,420.\n\nAre you watching KING in a cinema this weekend?\n\nSources: Sacnilk, Koimoi, The Week, Red Chillies Entertainment\n\n#KING #ShahRukhKhan #BoxOffice #Bollywood #idlynerd\n\nImage: Red Chillies Entertainment (official video)",
+  "story": {
+    "status": "off",
+    "reasons": [
+      "the spec says \"story\": false"
+    ],
+    "file": null
+  }
+}
