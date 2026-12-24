@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-24-idlynerd-1957-king-pathaan-mark-a",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-24T14:52:43+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=SZ9xhcbSgjk",
+      "ok": true
+    },
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+    "source_url": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+    "image_url": "https://i.ytimg.com/vi/M3mfut2RdHk/maxresdefault.jpg",
+    "credit": "Image: Red Chillies Entertainment (official video)",
+    "organisation": "Red Chillies Entertainment",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=M3mfut2RdHk: author 'Red Chillies Entertainment' https://www.youtube.com/@RedChilliesEntertainment, title 'KING | Date Announcement | Shah Rukh Khan | Siddharth Anand | It’s KingTime | 24th December 2026'",
+      "thumbnail https://i.ytimg.com/vi/M3mfut2RdHk/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@RedChilliesEntertainment",
+    "video_title": "KING | Date Announcement | Shah Rukh Khan | Siddharth Anand | It’s KingTime | 24th December 2026"
+  },
+  "faces": [],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      352.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [],
+    "logo_saliency": 0.63,
+    "notes": [
+      "0 face(s) detected"
+    ],
+    "faces_src": [],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 4 known items, 1 needing care (minister-sarathkumar-video-inquiry-2026: alleged); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Red Chillies Entertainment (official video)",
+      "Sources: Sacnilk (7:03 PM), Bollywood Hungama, Koimoi",
+      "idly's maths. Sources: Sacnilk, Bollywood Hungama, Free Press Journal"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 100,
+      "lines": 3,
+      "overflow": false,
+      "top": 950,
+      "credit_line": "Image: Red Chillies Entertainment (official video)",
+      "slug": "2026-12-24-idlynerd-1957-king-pathaan-mark-a",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 152,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Sources: Sacnilk (7:03 PM), Bollywood Hungama, Koimoi",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-1957-king-pathaan-mark-a",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 172,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Sacnilk, Bollywood Hungama, Free Press Journal",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-24-idlynerd-1957-king-pathaan-mark-a",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "caption_final": "Shah Rukh Khan's KING opened in cinemas on Thursday, 24 December, in Hindi, Tamil and Telugu. By 7:03 PM it had made ₹35.75 crore net in India from 14,174 shows, per Sacnilk's live estimate; Bollywood Hungama's tracker showed ₹35.81 crore. Hindi shows brought in about 98% of that, and KING is already past Dunki's ₹29.2 crore, Shah Rukh Khan's best Christmas opening until now.\n\nThe bar is his own. Pathaan opened at ₹57 crore net in India in January 2023, and Jawan at ₹75 crore net in September 2023. idly's maths: to match Pathaan, KING needs about ₹21 crore more from its late shows, roughly 60% of what it had made by 7 PM.\n\nDid you catch KING on opening day?\n\nFull story on idly.news (link in bio).\n\n#KING #ShahRukhKhan #BoxOffice #Bollywood #idlynerd\n\nImage: Red Chillies Entertainment (official video)",
+  "story": {
+    "status": "off",
+    "reasons": [
+      "the spec says \"story\": false"
+    ],
+    "file": null
+  }
+}

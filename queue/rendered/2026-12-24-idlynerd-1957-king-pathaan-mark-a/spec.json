@@ -66,5 +66,15 @@
     }
   },
   "notes": "idlynerd desk, hourly 1957 (Thu 24 Dec). G1 200947 BUILD #1; G2G3 201523 FIX applied. Variant a of three parallel specs with identical copy and different untried official uploads; reviewer picks the clean render at G4, main rejects the others. Red Chillies Entertainment uploads only (so the tag matches any image used): 'In Cinemas Now' (10 h old, untried), 'Date Announcement' (untried), '2 Days To Go' (untried). Tag evidence: redchillies.com/contact-us links instagram.com/redchilliesent; tseries.com links instagram.com/tseries.official.",
-  "created_at": "2026-12-24T20:20:44+05:30"
+  "created_at": "2026-12-24T20:20:44+05:30",
+  "slug": "2026-12-24-idlynerd-1957-king-pathaan-mark-a",
+  "caption_final": "Shah Rukh Khan's KING opened in cinemas on Thursday, 24 December, in Hindi, Tamil and Telugu. By 7:03 PM it had made ₹35.75 crore net in India from 14,174 shows, per Sacnilk's live estimate; Bollywood Hungama's tracker showed ₹35.81 crore. Hindi shows brought in about 98% of that, and KING is already past Dunki's ₹29.2 crore, Shah Rukh Khan's best Christmas opening until now.\n\nThe bar is his own. Pathaan opened at ₹57 crore net in India in January 2023, and Jawan at ₹75 crore net in September 2023. idly's maths: to match Pathaan, KING needs about ₹21 crore more from its late shows, roughly 60% of what it had made by 7 PM.\n\nDid you catch KING on opening day?\n\nFull story on idly.news (link in bio).\n\n#KING #ShahRukhKhan #BoxOffice #Bollywood #idlynerd\n\nImage: Red Chillies Entertainment (official video)",
+  "image_credit": "Image: Red Chillies Entertainment (official video)",
+  "lane": {
+    "spec_sha256": "98baf980b5e0aeb932192d9ab5682567b75a6a8291c84b59c76ff7747171ffe8",
+    "rendered_at": "2026-12-24T14:52:43+00:00",
+    "resolver": "youtube_official",
+    "source_url": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+    "image_url": "https://i.ytimg.com/vi/M3mfut2RdHk/maxresdefault.jpg"
+  }
 }
