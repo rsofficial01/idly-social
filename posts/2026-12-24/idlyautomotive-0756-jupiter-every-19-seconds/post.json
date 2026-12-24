@@ -1,0 +1,62 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-jupiter-every-19-seconds",
+ "date": "24 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Autocar India",
+  "Autocar Professional",
+  "TVS Motor Company",
+  "Autopunditz",
+  "DriveSpark",
+  "NavBharat Live"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "TVS Ships a Jupiter Every 19 Seconds",
+   "photo": "_work/2026-12-24-hourly-0756/desks/idlyautomotive/frame_front/cover_source.png",
+   "photo_credit": "Image: TVS Motor Company",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "1.01 CRORE",
+   "stat_label": "TVS Jupiters Sold to Dealers in India Since 2013",
+   "bullets": [
+    "Launched 16 Sept 2013; Jupiter 110 and 125 counted",
+    "90.1 lakh by March 2026, 11.25 lakh more by November",
+    "A separate count: TVS announced 1 crore made on 24 Nov"
+   ],
+   "credit_line": "Wholesales (dispatches to dealers), SIAM data. Sources: Autocar India, Autocar Professional, TVS Motor Company"
+  },
+  {
+   "type": "detail",
+   "stat": "7 MONTHS",
+   "stat_label": "Time the Latest 10 Lakh TVS Jupiters Took",
+   "bullets": [
+    "May to November 2026: 10.08 lakh sent to dealers",
+    "The first 10 lakh took 30 months, to early 2016",
+    "Best month of FY2027 so far: October, 1,65,176"
+   ],
+   "credit_line": "idly's maths from monthly wholesales. Sources: Autocar India, TVS Motor Company, Autopunditz, DriveSpark"
+  },
+  {
+   "type": "detail",
+   "stat": "4,611",
+   "stat_label": "TVS Jupiters a Day, April to November 2026",
+   "bullets": [
+    "One every 19 seconds, round the clock",
+    "Still No. 2: Activa 2,92,186 vs Jupiter 1,30,814 in Nov",
+    "Jupiter 110 now: ₹75,250 to ₹90,525, ex-showroom Delhi"
+   ],
+   "credit_line": "idly's maths; prices from TVS's site, 24 Dec. Sources: Autocar India, Autopunditz, NavBharat Live, TVS"
+  }
+ ]
+}
