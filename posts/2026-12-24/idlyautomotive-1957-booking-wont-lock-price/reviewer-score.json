@@ -1,0 +1,12 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 2,
+ "reply": 2,
+ "original": 2,
+ "alone": 2,
+ "total": 14,
+ "notes": "No weak check. Closest calls: read (slide 3's 'only reserves your booking' partly repeats slide 2's Tata line, but the delivery-date wording and the exception earn the slide) and reply (the question assumes a car on order, but it is a one-word answer about the reader's own delivery).",
+ "packet": "202645-idlyautomotive-G4"
+}

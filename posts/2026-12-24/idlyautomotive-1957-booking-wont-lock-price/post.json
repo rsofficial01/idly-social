@@ -1,0 +1,64 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1957-booking-wont-lock-price",
+ "date": "24 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Tata Motors",
+  "Maruti Suzuki",
+  "Hyundai India",
+  "Honda Cars India",
+  "Autocar India",
+  "Autocar Professional",
+  "News24",
+  "IANS"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Maruti, Tata, Hyundai: A December Booking Won't Lock the Price",
+   "photo": "_work/2026-12-24-hourly-1957/desks/idlyautomotive/frame_brezza_black/cover_source.png",
+   "photo_credit": "Image: Maruti Suzuki",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "4 OF 4",
+   "stat_label": "Makers' Terms: Invoice Day Sets the Price",
+   "bullets": [
+    "Tata: booking 'does not lock or guarantee' the price",
+    "Maruti, Hyundai: the price on the date of invoice",
+    "Honda: price 'depends on the date of the vehicle invoice'"
+   ],
+   "credit_line": "idly's comparison of makers' booking terms, 24 Dec. Sources: Tata, Maruti, Hyundai, Honda"
+  },
+  {
+   "type": "detail",
+   "stat": "UP TO ₹35,000",
+   "stat_label": "Tata's January 2027 Hike; Booking Doesn't Lock Price",
+   "bullets": [
+    "Final price: 'on the date of invoicing/delivery'",
+    "The booking amount 'only reserves your booking'",
+    "Unless 'otherwise expressly communicated by Tata Motors'"
+   ],
+   "credit_line": "Tata's booking terms, checked 24 Dec. Sources: Tata Motors, Autocar Professional, Autocar India"
+  },
+  {
+   "type": "detail",
+   "stat": "UP TO ₹30,000",
+   "stat_label": "Maruti and Hyundai Hikes; Honda's Is ₹29,000",
+   "bullets": [
+    "Maruti: select models, not yet named, January 2027",
+    "Hyundai: across its range, varies by model, January 2027",
+    "Honda: up to ₹29,000 from 1 January 2027"
+   ],
+   "credit_line": "Sources: Autocar India, News24, IANS"
+  }
+ ]
+}

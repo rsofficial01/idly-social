@@ -1,0 +1,35 @@
+{
+ "story_id": null,
+ "idly_article": false,
+ "tags": [],
+ "format": "news",
+ "christmas_special": false,
+ "case_ok": [],
+ "tag_evidence": "None: no Instagram link found on marutisuzuki.com (home or Arena Brezza page); reviewer also advised leaving Maruti untagged on a 'your booking isn't price-locked' story.",
+ "photo_source": {
+  "page": "https://www.marutisuzuki.com/arena/brezza",
+  "page_title": "New Brezza 2026 - Explore Features, Variants & Technology (Maruti Suzuki Arena, official product page)",
+  "image_url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:40aca5e3-a463-4ed7-9fc5-92cf2d340882/as/bmob-variantfold.jpg",
+  "licence": "Maruti Suzuki official product image (c) Maruti Suzuki India Ltd, used credited for news",
+  "author": "Maruti Suzuki India Ltd",
+  "owner": "Maruti Suzuki India Ltd",
+  "description": "Two Brezzas (black with red accents in front, red behind) driving on an open road at sunset with a city skyline; no people, no watermark, no ad lettering (BREZZA badges on blank plates only)",
+  "size": [3125, 3708],
+  "sha256": "3c2b7841230ea36860e13fc9f3bc7333e27a1a9c0640432d09725616d54db42b",
+  "faces": 0,
+  "viewed": true,
+  "precrop": {
+   "file": "_work/2026-12-24-hourly-1957/desks/idlyautomotive/brezza_black_crop.jpg",
+   "box": [1180, 1308, 3100, 3708],
+   "size": [1920, 2400],
+   "sha256": "dce94da2cf11db6e55a457026f17912769150789bde98ffd5dddbb79067b3b8c",
+   "why": "G1 reviewer option (a): black Brezza alone, anchored at the bottom, so the car sits at about 14-52% of the frame, clear of the logo and headline; crop inside the original canvas, no enlargement"
+  },
+  "framing": {
+   "photo": "_work/2026-12-24-hourly-1957/desks/idlyautomotive/frame_brezza_black/cover_source.png",
+   "focal": [0.5, 0.5],
+   "zoom": 1.0,
+   "upscale": 0.56
+  }
+ }
+}
