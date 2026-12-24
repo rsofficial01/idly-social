@@ -1,0 +1,70 @@
+{
+  "account": "idlynerd",
+  "story_id": 4747,
+  "idly_article": true,
+  "title": "KING day one: ₹35.75 crore net by 7:03 PM (Sacnilk); needs ₹57 crore net to match Pathaan's opening",
+  "headline": "KING Needs ₹57 Crore on Day One to Match Pathaan",
+  "caption": "Shah Rukh Khan's KING opened in cinemas on Thursday, 24 December, in Hindi, Tamil and Telugu. By 7:03 PM it had made ₹35.75 crore net in India from 14,174 shows, per Sacnilk's live estimate; Bollywood Hungama's tracker showed ₹35.81 crore. Hindi shows brought in about 98% of that, and KING is already past Dunki's ₹29.2 crore, Shah Rukh Khan's best Christmas opening until now.\n\nThe bar is his own. Pathaan opened at ₹57 crore net in India in January 2023, and Jawan at ₹75 crore net in September 2023. idly's maths: to match Pathaan, KING needs about ₹21 crore more from its late shows, roughly 60% of what it had made by 7 PM.\n\nDid you catch KING on opening day?\n\nFull story on idly.news (link in bio).\n\n#KING #ShahRukhKhan #BoxOffice #Bollywood #idlynerd",
+  "alt_text": "An official KING image from Red Chillies Entertainment's YouTube channel, under the headline \"KING Needs ₹57 Crore on Day One to Match Pathaan\".",
+  "sources": [
+    "Sacnilk",
+    "Bollywood Hungama",
+    "Koimoi",
+    "Free Press Journal"
+  ],
+  "detail_slides": [
+    {
+      "stat": "₹35 CRORE+",
+      "stat_label": "KING's India Net by 7 PM, Day One",
+      "bullets": [
+        "Sacnilk, 7:03 PM: ₹35.75 crore net, 14,174 shows",
+        "Hindi shows brought in about 98% of it",
+        "Already past Dunki's ₹29.2 crore day one (2023)"
+      ],
+      "credit_line": "Sources: Sacnilk (7:03 PM), Bollywood Hungama, Koimoi"
+    },
+    {
+      "stat": "₹21 CRORE",
+      "stat_label": "KING's Gap to Pathaan's Opening at 7 PM",
+      "bullets": [
+        "Pathaan's day one (Jan 2023): ₹57 crore net",
+        "Jawan's day one (Sept 2023): ₹75 crore net",
+        "KING needs 60% more after 7 PM"
+      ],
+      "credit_line": "idly's maths. Sources: Sacnilk, Bollywood Hungama, Free Press Journal"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=SZ9xhcbSgjk",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=M3mfut2RdHk"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=iX6SBRemJbg"
+      }
+    ]
+  },
+  "tags": [
+    "redchilliesent"
+  ],
+  "story": false,
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 1,
+      "reply": 2,
+      "original": 2,
+      "alone": 2,
+      "total": 13,
+      "notes": "keep 1: intraday box-office figures go stale; benchmarks (₹57/₹75/₹29.2 crore) help but are not a price, deadline or settled date. hook 2 only if the lane cover is a clean official still (lettering = G4 HOLD). send 2: SRK fans arguing tonight whether KING beats Pathaan. reply 2: one-word yes/no about the reader's own day. original 2: idly's ₹21 crore-to-go and 60% maths, Dunki comparison."
+    }
+  },
+  "notes": "idlynerd desk, hourly 1957 (Thu 24 Dec). G1 200947 BUILD #1; G2G3 201523 FIX applied. Variant a of three parallel specs with identical copy and different untried official uploads; reviewer picks the clean render at G4, main rejects the others. Red Chillies Entertainment uploads only (so the tag matches any image used): 'In Cinemas Now' (10 h old, untried), 'Date Announcement' (untried), '2 Days To Go' (untried). Tag evidence: redchillies.com/contact-us links instagram.com/redchilliesent; tseries.com links instagram.com/tseries.official.",
+  "created_at": "2026-12-24T20:20:44+05:30"
+}
