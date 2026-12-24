@@ -1,0 +1,49 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-ishowspeed-balun-india",
+ "date": "24 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Balun",
+  "Business Wire",
+  "The Hindu",
+  "The Economic Times"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "IShowSpeed's Own Sneaker Has an India Price on Balun's Store",
+   "photo": "_work/2026-12-24-hourly-0756/desks/idlyhype/frame_black_pillow/cover_source.png",
+   "photo_credit": "Image: Balun",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹7,400",
+   "stat_label": "The SPD-01's Price on Balun's India Store",
+   "bullets": [
+    "IShowSpeed's slip-on EVA foam shoe, US men's sizes 4-15",
+    "5 of 11 colours in stock at 8:13 AM IST, 24 Dec",
+    "Balun: prices may include or exclude duties and taxes"
+   ],
+   "credit_line": "Source: Balun's India store and terms, checked 24 Dec"
+  },
+  {
+   "type": "detail",
+   "stat": "+₹1,831",
+   "stat_label": "India's Listing vs the US Price of $59.99",
+   "bullets": [
+    "$59.99 is about ₹5,569, before US sales tax",
+    "So ₹7,400 in India is about 33% more",
+    "At ₹92.83 per US dollar, the 23 Dec close"
+   ],
+   "credit_line": "idly's maths. Sources: Balun, Business Wire, The Hindu, The Economic Times"
+  }
+ ]
+}
