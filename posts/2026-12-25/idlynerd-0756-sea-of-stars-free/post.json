@@ -1,0 +1,63 @@
+{
+  "acct": "idlynerd",
+  "slug": "idlynerd-0756-sea-of-stars-free",
+  "date": "25 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "Epic Games Store",
+    "TheGamer",
+    "Steam",
+    "SteamDB",
+    "Gematsu",
+    "MobileSyrup"
+  ],
+  "case_ok": [],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Award-Winning RPG Sea of Stars Is Free Till 9:30 PM",
+      "photo": "_work/2026-12-25-hourly-0756/desks/idlynerd/frame_w2c/cover_source.png",
+      "photo_credit": "Image: Sabotage Studio",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "9:30 PM",
+      "stat_label": "Sea of Stars Free on Epic Till Tonight",
+      "bullets": [
+        "Epic's offer ends 16:00 UTC, Friday 25 December",
+        "Sabotage Studio's turn-based RPG, Sunset Edition",
+        "Claim it with a free Epic Games account"
+      ],
+      "credit_line": "idly's IST conversion. Sources: Epic Games Store, TheGamer"
+    },
+    {
+      "type": "detail",
+      "stat": "₹1,500",
+      "stat_label": "Sea of Stars' Price on Steam in India",
+      "bullets": [
+        "List price ₹1,500; ₹750 in Steam's sale now",
+        "Claiming it on Epic saves ₹750 to ₹1,500",
+        "Steam prices checked 8:20 AM IST, 25 Dec"
+      ],
+      "credit_line": "idly's maths. Sources: Steam, SteamDB"
+    },
+    {
+      "type": "detail",
+      "stat": "2023",
+      "stat_label": "Sea of Stars Won Best Independent Game",
+      "bullets": [
+        "At The Game Awards, ahead of Cocoon and Dredge",
+        "Dave the Diver and Viewfinder were also nominated",
+        "Made by Sabotage Studio, maker of The Messenger"
+      ],
+      "credit_line": "Sources: Gematsu, MobileSyrup, Sabotage Studio"
+    }
+  ]
+}
