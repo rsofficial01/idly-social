@@ -1,0 +1,58 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-whatsapp-arattai-proposal",
+ "date": "25 Dec 2026",
+ "sources": [
+  "PIB",
+  "The Hindu",
+  "India Today",
+  "Inc42"
+ ],
+ "case_ok": [],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Govt Proposes Letting WhatsApp Users Message Apps Like Arattai",
+   "photo": "_work/2026-12-25-hourly-0756/desks/idlytech/frame_b/cover_source.png",
+   "photo_credit": "Photo: Mika Baumeister / Unsplash, Unsplash License",
+   "focal": [
+    0.5,
+    0.72
+   ],
+   "zoom": 1.25
+  },
+  {
+   "type": "detail",
+   "stat": "24 DEC",
+   "stat_label": "What MeitY's Online Safety Paper Proposes",
+   "bullets": [
+    "Messaging apps interoperable where technically possible",
+    "Opt-out from algorithm feeds; AI content labelled",
+    "No ad tracking of children; VPN services to register"
+   ],
+   "credit_line": "Sources: PIB, The Hindu, BusinessLine, Business Standard"
+  },
+  {
+   "type": "detail",
+   "stat": "NOV 2025",
+   "stat_label": "WhatsApp Already Messages Other Apps in Europe",
+   "bullets": [
+    "One-to-one chats with other apps from November 2025",
+    "Group chats from 4 December 2026, starting with Balsio",
+    "Opt-in; required by the EU's Digital Markets Act"
+   ],
+   "credit_line": "idly's comparison. Sources: Meta, MacRumors, TechCrunch"
+  },
+  {
+   "type": "detail",
+   "stat": "31 JAN",
+   "stat_label": "Last Day to Comment on the Proposals",
+   "bullets": [
+    "Email onlinesafety@gov.in or use the MyGov platform",
+    "Govt's case: 66 lakh+ fraud complaints in five years",
+    "idly's maths: over 3,600 complaints a day"
+   ],
+   "credit_line": "idly's maths. Sources: PIB, Inc42, The Hindu"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "size": 80,
+  "lines": 3,
+  "overflow": false,
+  "top": 1010,
+  "credit_line": "Photo: Mika Baumeister / Unsplash, Unsplash License",
+  "slug": "idlytech-0756-whatsapp-arattai-proposal",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-25/idlytech-0756-whatsapp-arattai-proposal/01.jpg",
+  "scale": 0.45
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: PIB, The Hindu, BusinessLine, Business Standard",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-whatsapp-arattai-proposal",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlytech-0756-whatsapp-arattai-proposal/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 196,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's comparison. Sources: Meta, MacRumors, TechCrunch",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-whatsapp-arattai-proposal",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlytech-0756-whatsapp-arattai-proposal/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 276,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: PIB, Inc42, The Hindu",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-whatsapp-arattai-proposal",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlytech-0756-whatsapp-arattai-proposal/04.jpg",
+  "scale": null
+ }
+]

@@ -1,0 +1,15 @@
+The Ministry of Electronics and IT (MeitY) released a consultation paper on online safety on Thursday, 24 December. It proposes that messaging services be interoperable. IT minister Ashwini Vaishnaw said they should support this "as far as technologically possible", and gave an example: a facility to send a message from WhatsApp to an Indian app such as Zoho's Arattai (PIB, The Hindu, India Today).
+
+Other proposals include an option to opt out of algorithm-driven feeds, labels on AI-generated content, an end to tracking children for targeted ads, and VPN services registering and assisting law enforcement. Complaints would go to the platform first, then a state-level body, then the national level (PIB, Business Standard, BusinessLine).
+
+These are proposals, not rules: whether a new law is needed will be decided after the consultation. Comments are open until 31 January 2027, by email or on the MyGov platform (PIB, The Hindu).
+
+WhatsApp already lets users in Europe chat with some other apps, one-to-one since November 2025, and group chats began rolling out on 4 December 2026, under the EU's Digital Markets Act (Meta, MacRumors).
+
+Which app would you most want to message from WhatsApp?
+
+Sources: PIB, The Hindu, India Today, Business Standard, BusinessLine, Inc42, Meta, MacRumors
+
+#WhatsApp #Arattai #MeitY #OnlineSafety #idlytech
+
+Photo: Mika Baumeister / Unsplash, Unsplash License
