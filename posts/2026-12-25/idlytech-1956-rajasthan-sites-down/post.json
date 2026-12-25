@@ -1,0 +1,58 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1956-rajasthan-sites-down",
+ "date": "25 Dec 2026",
+ "sources": [
+  "Free Press Journal",
+  "Amar Ujala",
+  "Inc42",
+  "Digit"
+ ],
+ "case_ok": [],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Rajasthan's Property Registry Down a Second Day Over Suspected Ransomware",
+   "photo": "_work/2026-12-25-hourly-1956/desks/idlytech/frame/cover_source.png",
+   "photo_credit": "Photo: Rajeshjoshi12 / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.5,
+    0.57
+   ],
+   "zoom": 1.3
+  },
+  {
+   "type": "detail",
+   "stat": "100+",
+   "stat_label": "Rajasthan Govt Websites Taken Offline on 24 Dec",
+   "bullets": [
+    "IT dept: early signs of a suspected ransomware attack",
+    "Shut as a precaution; state says no data stolen",
+    "Sites return one by one after audits; no date"
+   ],
+   "credit_line": "Sources: Free Press Journal, Digit, Inc42, Amar Ujala"
+  },
+  {
+   "type": "detail",
+   "stat": "25 DEC",
+   "stat_label": "As of Friday Evening: Down vs Still Working",
+   "bullets": [
+    "Down: e-Panjiyan registry, CMO, assembly, department sites",
+    "Hit: e-filing from the Secretariat to district offices",
+    "Working: e-Mitra and Rajasthan Police websites"
+   ],
+   "credit_line": "Sources: Amar Ujala, Free Press Journal, Udaipur Kiran, Digit"
+  },
+  {
+   "type": "detail",
+   "stat": "₹55,600",
+   "stat_label": "Average Revenue per Registered Document Since April",
+   "bullets": [
+    "₹8,063.79 crore across 14.5 lakh documents, to mid-November",
+    "Or about ₹35 crore a day over 230 days",
+    "Reports put registrations at about 7,500 a day"
+   ],
+   "credit_line": "idly's maths. Sources: NationPress, Udaipur Kiran"
+  }
+ ]
+}

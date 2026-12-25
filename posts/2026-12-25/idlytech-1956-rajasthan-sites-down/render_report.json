@@ -1,0 +1,80 @@
+[
+ {
+  "size": 72,
+  "lines": 3,
+  "overflow": false,
+  "top": 1034,
+  "credit_line": "Photo: Rajeshjoshi12 / Wikimedia Commons, CC BY-SA 4.0",
+  "slug": "idlytech-1956-rajasthan-sites-down",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-25/idlytech-1956-rajasthan-sites-down/01.jpg",
+  "scale": 0.609
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Free Press Journal, Digit, Inc42, Amar Ujala",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-rajasthan-sites-down",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlytech-1956-rajasthan-sites-down/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 272,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Amar Ujala, Free Press Journal, Udaipur Kiran, Digit",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-rajasthan-sites-down",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlytech-1956-rajasthan-sites-down/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 252,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: NationPress, Udaipur Kiran",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-rajasthan-sites-down",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlytech-1956-rajasthan-sites-down/04.jpg",
+  "scale": null
+ }
+]

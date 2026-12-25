@@ -1,0 +1,15 @@
+Rajasthan took more than 100 government websites offline on Thursday, 24 December, after the cybersecurity team at the Bhamashah State Data Centre spotted early signs of a suspected ransomware attack, the state's IT and Communication Department (DoIT&C) said. It shut the systems as a precaution and linked the threat to ransomware attacks on Microsoft-based platforms around the world (Free Press Journal, Inc42, Amar Ujala, Digit).
+
+Most of the sites were still down on Friday evening, the second day. That includes e-Panjiyan, the property registration portal, and e-filing from the Secretariat to district offices. e-Mitra and the Rajasthan Police website kept working (Free Press Journal, Amar Ujala, Oneindia Hindi, Udaipur Kiran).
+
+Law Minister Jogaram Patel said an unsuccessful attempt was made on the state's cyber infrastructure, and the state says no data was stolen. Sites are coming back one by one after security audits; no date has been given for a full return (Free Press Journal, NationPress, Digit).
+
+What the registry brings in: ₹8,063.79 crore in registration revenue in the first seven and a half months of this financial year, with about 14.5 lakh documents registered by 16 November (NationPress, Udaipur Kiran). That works out to about ₹55,600 per document, or about ₹35 crore a day over the roughly 230 days from 1 April (idly's maths).
+
+Was a government website you needed down this week?
+
+Sources: Free Press Journal, Amar Ujala, Inc42, Digit, Oneindia Hindi, NationPress, Udaipur Kiran
+
+#Rajasthan #Ransomware #CyberSecurity #ePanjiyan #idlytech
+
+Photo: Rajeshjoshi12 / Wikimedia Commons, CC BY-SA 4.0
