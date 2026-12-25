@@ -1,0 +1,113 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "25 Dec 2026",
+ "format": "brief",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Bank of India",
+  "Hindustan Times",
+  "Livemint",
+  "The Indian Express",
+  "RBI",
+  "Business Today",
+  "The Hindu",
+  "The Financial Express",
+  "The News Minute",
+  "Al Jazeera",
+  "BBC",
+  "The Guardian"
+ ],
+ "case_ok": [],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Bank of India Transfers Still Halted After Suspected Cyber Incident",
+   "photo": "_work/2026-12-25-hourly-0756/desks/idlynews/frame/cover_source.png",
+   "photo_credit": "Photo: DesiBoy101 / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.42,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "24 DEC",
+   "stat_label": "What Bank of India Has Switched Off",
+   "bullets": [
+    "Net and mobile banking transfers, adding payees",
+    "QR payments; Omni Neo app shows balances only",
+    "No restoration time given, the bank says"
+   ],
+   "credit_line": "Sources: Bank of India filing via HT (PTI, ANI), Livemint, The Indian Express"
+  },
+  {
+   "type": "detail",
+   "stat": "3 DAYS",
+   "stat_label": "All Bank Branches Shut Till Monday, 28 December",
+   "bullets": [
+    "25 Dec Christmas, 26 Dec fourth Saturday, 27 Sunday",
+    "Applies to every bank, per RBI's holiday list",
+    "Branches reopen Monday, 28 December"
+   ],
+   "credit_line": "idly's maths. Sources: RBI holiday list, Livemint"
+  },
+  {
+   "type": "detail",
+   "stat": "3 IN 6 DAYS",
+   "stat_label": "Bank of India Cyber Incidents This Month",
+   "bullets": [
+    "19 Dec: Kenya app; 21 Dec: Uganda app",
+    "24 Dec: India; a few logins possibly compromised",
+    "Also reporting: CSB Bank, Punjab & Sind, SBI Life"
+   ],
+   "credit_line": "idly's count. Sources: Business Today, The Hindu, HT, Livemint, The Financial Express"
+  },
+  {
+   "type": "detail",
+   "stat": "245",
+   "stat_label": "Chennai's Kolathur: Supreme Court Stays Demolition of Homes",
+   "bullets": [
+    "Madras High Court had set a 4 January deadline",
+    "No coercive steps, Justice P.S. Narasimha's bench says",
+    "Next hearing tentatively 8 February 2027"
+   ],
+   "credit_line": "Sources: The Hindu, The News Minute"
+  },
+  {
+   "type": "detail",
+   "stat": "₹10,000",
+   "stat_label": "No GST Notice Below This, Lok Sabha Votes",
+   "bullets": [
+    "Bills scrap arrest powers; prosecution only above ₹5 crore",
+    "Pending notices under ₹10,000 to be settled",
+    "Central changes from 1 April 2027; Rajya Sabha next"
+   ],
+   "credit_line": "Sources: The Hindu, The Indian Express, Hindustan Times"
+  },
+  {
+   "type": "detail",
+   "stat": "2 MISSING",
+   "stat_label": "Indian Seafarers After Tanker Hit Off Oman",
+   "bullets": [
+    "MT Al Tarf hit off Shinas, Oman, 24 Dec",
+    "13 Indians aboard: 8 safe ashore, 3 injured",
+    "MEA condemns attack; Omani search under way"
+   ],
+   "credit_line": "Sources: MEA statement via Hindustan Times, Al Jazeera"
+  },
+  {
+   "type": "detail",
+   "stat": "48 HOURS",
+   "stat_label": "Ukraine's Christmas Ceasefire Largely Holding, Both Sides Say",
+   "bullets": [
+    "US-brokered; began 2:30 am IST Thursday",
+    "No long-range strikes; both allege frontline violations",
+    "Europe seeks extension; Kremlin says not discussed"
+   ],
+   "credit_line": "Sources: BBC, The Guardian"
+  }
+ ]
+}
