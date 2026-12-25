@@ -1,0 +1,80 @@
+[
+ {
+  "size": 96,
+  "lines": 3,
+  "overflow": false,
+  "top": 962,
+  "credit_line": "Photo: imad Clicks / Unsplash, Unsplash License",
+  "slug": "idlynews-1956-kashmir-snow-shutdown",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-25/idlynews-1956-kashmir-snow-shutdown/01.jpg",
+  "scale": 0.849
+ },
+ {
+  "stat": 272,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's status board. Sources: Rising Kashmir, IANS, Vartha Bharati, News24, Aaj Tak",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-kashmir-snow-shutdown",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlynews-1956-kashmir-snow-shutdown/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Source: MeT Srinagar, via Vartha Bharati, KNT, Daily Excelsior, Kashmir Observer",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-kashmir-snow-shutdown",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlynews-1956-kashmir-snow-shutdown/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 188,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Rising Kashmir, Kashmir Observer, Daily Excelsior, News24",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-kashmir-snow-shutdown",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlynews-1956-kashmir-snow-shutdown/04.jpg",
+  "scale": null
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-kashmir-snow-shutdown",
+ "date": "25 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Rising Kashmir",
+  "IANS",
+  "Vartha Bharati",
+  "Aaj Tak",
+  "News24",
+  "Daily Excelsior"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Snow Halts Srinagar Flights, NH-44. MeT: Peak Tonight to 27 Dec",
+   "photo": "_work/2026-12-25-hourly-1956/desks/idlynews/frame/cover_source.png",
+   "photo_credit": "Photo: imad Clicks / Unsplash, Unsplash License",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "25 DEC",
+   "stat_label": "What Snow Shut in Kashmir on Friday",
+   "bullets": [
+    "Srinagar airport: airlines cancelled all scheduled flights",
+    "NH-44 halted near Navyug tunnel; Mughal Road, Zojila shut",
+    "Gulmarg Gondola suspended; some Banihal-line trains cancelled"
+   ],
+   "credit_line": "idly's status board. Sources: Rising Kashmir, IANS, Vartha Bharati, News24, Aaj Tak"
+  },
+  {
+   "type": "detail",
+   "stat": "27 DEC",
+   "stat_label": "MeT: Main Snow Spell Lasts Until 27 Dec",
+   "bullets": [
+    "Heavy rain, snow likely: Shopian, Anantnag, Budgam, Baramulla, Kupwara",
+    "Jammu side: Ramban, Reasi, Udhampur, Rajouri, Doda, Kishtwar",
+    "Srinagar may get 4 inches to 1 foot"
+   ],
+   "credit_line": "Source: MeT Srinagar, via Vartha Bharati, KNT, Daily Excelsior, Kashmir Observer"
+  },
+  {
+   "type": "detail",
+   "stat": "29-31 DEC",
+   "stat_label": "Generally Dry, MeT Srinagar Says",
+   "bullets": [
+    "Before that, another spell likely on 28 Dec",
+    "Divisional Commissioner: travel as little as possible",
+    "Srinagar control room: 0194-2740003; emergency: 112"
+   ],
+   "credit_line": "Sources: Rising Kashmir, Kashmir Observer, Daily Excelsior, News24"
+  }
+ ]
+}
