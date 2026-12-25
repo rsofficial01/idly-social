@@ -1,0 +1,63 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-escooter-sales-record",
+ "date": "25 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Autocar Professional",
+  "Autocar India",
+  "DriveSpark",
+  "Inc42"
+ ],
+ "case_ok": [
+  "iQube"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "E-Scooter Sales Beat Last Year in 8 Months",
+   "photo": "_work/2026-12-25-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Image: Bajaj Auto",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "13.99 LAKH",
+   "stat_label": "E-Scooters Sold, April to November 2026",
+   "bullets": [
+    "All of 2025-26, April to March: 10.87 lakh",
+    "About 3.1 lakh more, with four months to go",
+    "Now 21% of all scooters sold, up from 13%"
+   ],
+   "credit_line": "idly's maths. Sales = dispatches to dealers (SIAM). Sources: Autocar Professional, Autocar India"
+  },
+  {
+   "type": "detail",
+   "stat": "3.76 LAKH",
+   "stat_label": "Bajaj Chetak, the Top-Selling E-Scooter Since April",
+   "bullets": [
+    "TVS iQube close behind at 3.68 lakh",
+    "Makers: TVS 31%, Bajaj 27%, Ather 17%, Vida 13%",
+    "Ather's share fell from 22% a year earlier"
+   ],
+   "credit_line": "April-November 2026; idly's maths on shares. Sources: Autocar Professional, Autocar India"
+  },
+  {
+   "type": "detail",
+   "stat": "₹5,000",
+   "stat_label": "Central Subsidy Cap per E-Scooter, Till March 2028",
+   "bullets": [
+    "₹2,500 per kWh of battery, up to ₹5,000",
+    "Ex-factory price must be ₹1.5 lakh or less",
+    "For e-scooters registered by 31 March 2028"
+   ],
+   "credit_line": "PM E-Drive scheme. Sources: Autocar India, DriveSpark, Inc42"
+  }
+ ]
+}

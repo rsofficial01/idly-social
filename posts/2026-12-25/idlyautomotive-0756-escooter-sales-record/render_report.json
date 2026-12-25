@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 2,
+  "overflow": false,
+  "top": 1050,
+  "credit_line": "Image: Bajaj Auto",
+  "slug": "idlyautomotive-0756-escooter-sales-record",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-25/idlyautomotive-0756-escooter-sales-record/01.jpg",
+  "scale": 1.0
+ },
+ {
+  "stat": 168,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sales = dispatches to dealers (SIAM). Sources: Autocar Professional, Autocar India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-escooter-sales-record",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlyautomotive-0756-escooter-sales-record/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 180,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "April-November 2026; idly's maths on shares. Sources: Autocar Professional, Autocar India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-escooter-sales-record",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlyautomotive-0756-escooter-sales-record/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 280,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "PM E-Drive scheme. Sources: Autocar India, DriveSpark, Inc42",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-escooter-sales-record",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlyautomotive-0756-escooter-sales-record/04.jpg",
+  "scale": null
+ }
+]

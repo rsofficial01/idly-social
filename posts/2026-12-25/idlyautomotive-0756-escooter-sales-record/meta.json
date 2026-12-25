@@ -1,0 +1,34 @@
+{
+ "story_id": null,
+ "idly_article": false,
+ "tags": ["chetak_official"],
+ "format": "news",
+ "christmas_special": false,
+ "case_ok": ["iQube"],
+ "tag_evidence": "chetak.com (Bajaj Auto's official Chetak site) footer 'FOLLOW US' links https://www.instagram.com/chetak_official (checked 25 Dec 2026)",
+ "photo_source": {
+  "page": "https://www.chetak.com/series-35",
+  "image_url": "https://www.chetak.com/-/media/chetakv2/landing-banner/3501/3501-desktop.webp",
+  "licence": "Bajaj Auto official product image (maker's own website), used credited for news",
+  "author": "Bajaj Auto Ltd",
+  "owner": "Bajaj Auto Ltd",
+  "description": "Red Bajaj Chetak 3501 electric scooter, side-on, parked against a blue textured wall on asphalt; no people, no text, no watermark",
+  "size": [1920, 1080],
+  "sha256_source": "3c82d99466274865",
+  "faces": 0,
+  "viewed": true,
+  "precrop": {
+   "file": "_work/2026-12-25-hourly-0756/desks/idlyautomotive/chetak3501_precrop.jpg",
+   "box": [861, 0, 1781, 1080],
+   "size": [920, 1080],
+   "sha256": "da468749c88724c6",
+   "why": "centre the scooter (it sits right of centre in the 16:9 banner); crop inside the original canvas, full height, no enlargement"
+  },
+  "framing": {
+   "photo": "_work/2026-12-25-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+   "focal": [0.5, 0.5],
+   "zoom": 1.0,
+   "upscale": 1.25
+  }
+ }
+}
