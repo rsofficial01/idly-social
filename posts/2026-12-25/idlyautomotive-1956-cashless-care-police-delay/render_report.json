@@ -1,0 +1,80 @@
+[
+ {
+  "size": 74,
+  "lines": 3,
+  "overflow": false,
+  "top": 1028,
+  "credit_line": "Photo: Suvidhagp / Wikimedia Commons, CC BY-SA 4.0",
+  "slug": "idlyautomotive-1956-cashless-care-police-delay",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-25/idlyautomotive-1956-cashless-care-police-delay/01.jpg",
+  "scale": 1.055
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Govt reply in Lok Sabha, 24 Dec; NHA data to 21 Dec. Sources: Lok Sabha, Autocar Professional",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-cashless-care-police-delay",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlyautomotive-1956-cashless-care-police-delay/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths on govt data to 21 Dec. Sources: Lok Sabha, Autocar Professional, Kashmir Life",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-cashless-care-police-delay",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlyautomotive-1956-cashless-care-police-delay/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 188,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "PM-RAHAT scheme, live since 13 Feb 2026. Sources: MoRTH (PIB), DD News, Lok Sabha",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-1956-cashless-care-police-delay",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-25/idlyautomotive-1956-cashless-care-police-delay/04.jpg",
+  "scale": null
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-cashless-care-police-delay",
+ "date": "25 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": ["Lok Sabha (MoRTH reply)", "Autocar Professional", "Kashmir Life"],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Police Missed the Deadline: 10,923 Crash Victims Dropped From Cashless Care",
+   "photo": "_work/2026-12-25-hourly-1956/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Photo: Suvidhagp / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [0.527, 0.5],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "24 HRS",
+   "stat_label": "Police Window to Verify a Crash Case",
+   "bullets": [
+    "48 hours if the hospital marks it life-threatening",
+    "No reply in time: 10,923 victims discharged from scheme",
+    "Police also rejected 1,777 life-threatening cases"
+   ],
+   "credit_line": "Govt reply in Lok Sabha, 24 Dec; NHA data to 21 Dec. Sources: Lok Sabha, Autocar Professional"
+  },
+  {
+   "type": "detail",
+   "stat": "1 IN 6",
+   "stat_label": "Eligible Crash Victims Dropped Over Police Delay",
+   "bullets": [
+    "10,923 of 67,042 eligible victims since 13 February",
+    "Claims paid to hospitals: 28,213 of 42,614 (66%)",
+    "9,118 processed claims still await payment"
+   ],
+   "credit_line": "idly's maths on govt data to 21 Dec. Sources: Lok Sabha, Autocar Professional, Kashmir Life"
+  },
+  {
+   "type": "detail",
+   "stat": "₹1.5 LAKH",
+   "stat_label": "Cashless Treatment per Victim, Up to 7 Days",
+   "bullets": [
+    "Dial 112 for the nearest designated hospital",
+    "Hospitals must treat first; police check runs alongside",
+    "Any road; hit-and-run and uninsured cases covered"
+   ],
+   "credit_line": "PM-RAHAT scheme, live since 13 Feb 2026. Sources: MoRTH (PIB), DD News, Lok Sabha"
+  }
+ ]
+}

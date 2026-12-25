@@ -1,0 +1,20 @@
+{
+ "story_id": null,
+ "idly_article": false,
+ "tags": [],
+ "format": "news",
+ "christmas_special": false,
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:108_Ambulance.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/108_Ambulance.jpg/1920px-108_Ambulance.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/108_Ambulance.jpg (6240x4160)",
+  "licence": "CC BY-SA 4.0",
+  "author": "Suvidhagp (own work, 19 July 2019)",
+  "description": "Jharkhand 108 ambulance (National Health Mission, Govt of India and Govt of Jharkhand), side-on; no people, no watermark",
+  "size": [1920, 1280],
+  "sha256_source": "556b67af84edca32",
+  "faces": 0,
+  "viewed": true,
+  "framing": {"photo": "_work/2026-12-25-hourly-1956/desks/idlyautomotive/frame/cover_source.png", "focal": [0.527, 0.5], "zoom": 1.0, "upscale": 1.05}
+ }
+}
