@@ -1,0 +1,101 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "26 Dec 2026",
+ "format": "brief",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "IMD",
+  "Business Today",
+  "Rural Voice",
+  "ETV Bharat",
+  "The Week",
+  "The Federal",
+  "Gujarat Samachar",
+  "Onmanorama",
+  "The Hans India",
+  "ThePrint",
+  "AP",
+  "Al Jazeera"
+ ],
+ "case_ok": [],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "IMD: Hail Possible in Delhi Today, Very Dense Fog From 28 Dec",
+   "photo": "_work/2026-12-26-hourly-0756/desks/idlynews/frame/cover_source.png",
+   "photo_credit": "Photo: Ashish Kushwaha / Unsplash, Unsplash License",
+   "focal": [
+    0.48,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "26-27 DEC",
+   "stat_label": "Rain Across Delhi, Haryana and Punjab",
+   "bullets": [
+    "Delhi, Haryana, Chandigarh: fairly widespread rain both days",
+    "Isolated hail possible in Delhi, Haryana and Punjab",
+    "Punjab: heavy rain at isolated places"
+   ],
+   "credit_line": "Sources: IMD bulletin of 25 Dec via Business Today, Rural Voice"
+  },
+  {
+   "type": "detail",
+   "stat": "6-8°C",
+   "stat_label": "Fall in North-West India's Lows After 28 Dec",
+   "bullets": [
+    "Very dense fog in Delhi, Haryana, Punjab from 28 Dec",
+    "East Uttar Pradesh: very dense fog today, 26 Dec"
+   ],
+   "credit_line": "Sources: IMD bulletin of 25 Dec via Business Today, Rural Voice"
+  },
+  {
+   "type": "detail",
+   "stat": "AT LEAST 8",
+   "stat_label": "Dead in Meghalaya Illegal Rat-Hole Mine Blast",
+   "bullets": [
+    "Near Thangsko, East Jaintia Hills, 24 Dec; several feared trapped",
+    "Five of the dead named as workers from Assam's Darrang",
+    "Second coal-mine blast in 11 days, after Bengal's Chinakuri"
+   ],
+   "credit_line": "idly's count. Sources: The Week, ETV Bharat, The Federal, Gujarat Samachar"
+  },
+  {
+   "type": "detail",
+   "stat": "28 DEC",
+   "stat_label": "Hasina's Party Sets Her Return via Benapole",
+   "bullets": [
+    "Fourth announced date; in India since August 2024",
+    "Bangladesh High Commission in Delhi: 'misleading propaganda'",
+    "BSF steps up at Petrapole; India reviewing extradition request"
+   ],
+   "credit_line": "idly's count. Sources: PTI via Onmanorama, The Hans India"
+  },
+  {
+   "type": "detail",
+   "stat": "350 OF 403",
+   "stat_label": "UP Seats the BJP's Six Yatras Will Cover",
+   "bullets": [
+    "Ayodhya, Varanasi, Mathura on 25 Dec; three more 26 Dec",
+    "Over 9,500 km planned before the 2027 election, BJP says",
+    "That is 87% of Uttar Pradesh's Assembly seats"
+   ],
+   "credit_line": "idly's maths. Sources: PTI via ThePrint, The Week"
+  },
+  {
+   "type": "detail",
+   "stat": "23 DEC",
+   "stat_label": "Finland Shoots Down Likely Russian Cruise Missile",
+   "bullets": [
+    "President Stubb: 'highly likely' an armed Russian Kh-101",
+    "Downed over central Finland; Russian ambassador summoned",
+    "Stubb sees no sign Finland was deliberately targeted"
+   ],
+   "credit_line": "Sources: AP, Al Jazeera"
+  }
+ ]
+}

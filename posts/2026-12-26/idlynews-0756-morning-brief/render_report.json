@@ -1,0 +1,146 @@
+[
+ {
+  "size": 92,
+  "lines": 3,
+  "overflow": false,
+  "top": 974,
+  "credit_line": "Photo: Ashish Kushwaha / Unsplash, Unsplash License",
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-26/idlynews-0756-morning-brief/01.jpg",
+  "scale": 0.675
+ },
+ {
+  "stat": 180,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: IMD bulletin of 25 Dec via Business Today, Rural Voice",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynews-0756-morning-brief/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: IMD bulletin of 25 Dec via Business Today, Rural Voice",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynews-0756-morning-brief/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 168,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's count. Sources: The Week, ETV Bharat, The Federal, Gujarat Samachar",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynews-0756-morning-brief/04.jpg",
+  "scale": null
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's count. Sources: PTI via Onmanorama, The Hans India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 5,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynews-0756-morning-brief/05.jpg",
+  "scale": null
+ },
+ {
+  "stat": 176,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: PTI via ThePrint, The Week",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 6,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynews-0756-morning-brief/06.jpg",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: AP, Al Jazeera",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 7,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynews-0756-morning-brief/07.jpg",
+  "scale": null
+ }
+]
