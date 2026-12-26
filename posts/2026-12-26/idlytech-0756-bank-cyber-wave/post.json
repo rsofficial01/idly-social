@@ -1,0 +1,59 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-bank-cyber-wave",
+ "date": "26 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Business Standard",
+  "Business Today",
+  "Inc42",
+  "ANI"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "5 Indian Banks Flagged Cyber Incidents in 11 Days",
+   "photo": "_work/2026-12-26-hourly-0756/desks/idlytech/frame/cover_source.png",
+   "photo_credit": "Photo: Indrajit Das / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "14-24 DEC",
+   "stat_label": "Five Indian Banks Flagged Cyber Incidents",
+   "bullets": [
+    "Kotak 14 Dec, Punjab & Sind 22 Dec: no loss",
+    "Bank of Maharashtra: police allege ₹92.54 crore siphoned; most returned",
+    "24 Dec: CSB unauthorised debits; Bank of India pauses transfers"
+   ],
+   "credit_line": "idly's count. Sources: Business Standard, Business Today, Inc42, Outlook"
+  },
+  {
+   "type": "detail",
+   "stat": "90",
+   "stat_label": "Cyber Incidents Banks Reported to Europe's Central Bank",
+   "bullets": [
+    "Double 2025's; its supervisor: keep 'a limited amount of cash'",
+    "Bank of Canada, 15 Dec: keep some cash at home",
+    "New Zealand's central bank: keep accounts at two banks"
+   ],
+   "credit_line": "Sources: France 24, Le Temps, Bloomberg, interest.co.nz"
+  },
+  {
+   "type": "detail",
+   "stat": "1930",
+   "stat_label": "India's Helpline to Report Financial Cyber Fraud",
+   "bullets": [
+    "Or file a complaint online at cybercrime.gov.in",
+    "Bank branches shut 26-27 Dec; reopen Monday, 28 Dec"
+   ],
+   "credit_line": "Sources: Kerala Police, Mumbai Police, RBI holiday list via Angel One"
+  }
+ ]
+}

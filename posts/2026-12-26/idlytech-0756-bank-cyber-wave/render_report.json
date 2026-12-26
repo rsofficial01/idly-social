@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Photo: Indrajit Das / Wikimedia Commons, CC BY-SA 4.0",
+  "slug": "idlytech-0756-bank-cyber-wave",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-26/idlytech-0756-bank-cyber-wave/01.jpg",
+  "scale": 0.938
+ },
+ {
+  "stat": 188,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's count. Sources: Business Standard, Business Today, Inc42, Outlook",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-bank-cyber-wave",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlytech-0756-bank-cyber-wave/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: France 24, Le Temps, Bloomberg, interest.co.nz",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-bank-cyber-wave",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlytech-0756-bank-cyber-wave/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Kerala Police, Mumbai Police, RBI holiday list via Angel One",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-bank-cyber-wave",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlytech-0756-bank-cyber-wave/04.jpg",
+  "scale": null
+ }
+]

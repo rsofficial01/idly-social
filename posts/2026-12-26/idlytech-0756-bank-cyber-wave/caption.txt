@@ -1,0 +1,17 @@
+Five Indian banks flagged cyber incidents in the 11 days from 14 to 24 December, by idly's count of filings, statements and police accounts.
+
+Kotak Mahindra Bank said on 14 December it had found suspicious activity in parts of its cloud. Net banking, apps and UPI were down for about 19 hours; the bank said it found no customer data compromise or financial loss (Business Today, DT Next). Bank of Maharashtra told the exchanges about a cyber security incident on 19 December; Pune Police allege ₹92.54 crore was siphoned between 14 and 17 December. Maharashtra's rural development department says the bank has since credited back its road scheme's money, and BCCI says its ₹3.92 crore was reversed (Inc42, Deccan Herald, Outlook, Upstox). Punjab & Sind Bank disclosed an attempted incident on 22 December and says it has found no loss so far (Business Today, Inc42).
+
+On 24 December, CSB Bank reported unauthorised transactions in some customer accounts that "may have resulted from a cyber incident", without saying how many or how much (Business Standard, Inc42). Bank of India paused fund transfers, new payees and QR payments on internet and mobile banking the same day, and gave no date to restore them (ANI, Business Standard).
+
+Abroad, central banks urge people to prepare. New Zealand's central bank suggested on 11 December that people keep accounts at two banks (interest.co.nz, Insurance Business). Bank of Canada governor Tiff Macklem said on 15 December that Canadians should keep some cash at home (Bloomberg, The Pioneer). ECB supervisor Anneli Tuominen said on 21 December that people should keep "a limited amount of cash at home"; banks reported 90 cyber incidents to the ECB this year, double 2025 (France 24, Le Temps).
+
+In India, money taken without consent can be reported on the 1930 helpline or at cybercrime.gov.in. Branches are shut today, the fourth Saturday, and Sunday.
+
+Do you keep any cash at home in case your bank's app goes down?
+
+Sources: Business Standard, Business Today, Inc42, ANI, Deccan Herald, Outlook, France 24, Bloomberg, interest.co.nz
+
+#CyberSecurity #Banking #UPI #DigitalPayments #idlytech
+
+Photo: Indrajit Das / Wikimedia Commons, CC BY-SA 4.0
