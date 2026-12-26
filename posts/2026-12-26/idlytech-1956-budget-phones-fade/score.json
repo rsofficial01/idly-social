@@ -1,0 +1,11 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 2,
+ "reply": 1,
+ "original": 2,
+ "alone": 2,
+ "total": 13,
+ "notes": "per-check MIN of desk (13) and blind reviewer (13). desk: reply 1: 'Would you buy a refurbished phone to stay under ₹10,000?' is a yes/no about the reader's own buying, but hypothetical, not their week. send 2 held with some doubt: it is a forecast story, but the dated Redmi A7 price (₹14,999, +₹2,000 on 16 Nov vs the A5's ₹6,499 launch) gives anyone buying a cheap phone for a parent or house help a reason to forward it today. | reviewer: reply 1: the refurbished-phone question is a fair yes/no but about general preference, not the reader's own week. Strong: a specific, surprising number on the cover (47% -> 1%), every forecast labelled, idly's 1-in-2 / 1-in-100 arithmetic and the Redmi A5 -> A7 ₹8,500 comparison with today's mi.com price; the person buying a cheap phone for a parent this month would forward it."
+}

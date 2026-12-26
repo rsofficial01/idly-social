@@ -1,0 +1,80 @@
+[
+ {
+  "size": 82,
+  "lines": 3,
+  "overflow": false,
+  "top": 1004,
+  "credit_line": "Image: Xiaomi",
+  "slug": "idlytech-1956-budget-phones-fade",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlytech-1956-budget-phones-fade/01.jpg",
+  "scale": 0.847
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Counterpoint data via Business Standard, Business Today; idly's arithmetic",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-budget-phones-fade",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlytech-1956-budget-phones-fade/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Prices: mi.com, checked 26 Dec; Beebom, Fonearena, Telangana Today; idly's arithmetic",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-budget-phones-fade",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlytech-1956-budget-phones-fade/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Counterpoint Research, Business Standard",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-1956-budget-phones-fade",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlytech-1956-budget-phones-fade/04.jpg",
+  "scale": null
+ }
+]
