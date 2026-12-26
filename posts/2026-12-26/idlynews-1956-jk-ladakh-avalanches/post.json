@@ -1,0 +1,62 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-jk-ladakh-avalanches",
+ "date": "26 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "PTI",
+  "ANI",
+  "Kashmir Life",
+  "The Tribune",
+  "The Federal",
+  "Hindusthan Samachar"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Avalanches and a Boulder Fall Kill 9 in J&K and Ladakh",
+   "photo": "_work/2026-12-26-hourly-1956/desks/idlynews/frame/cover_source.png",
+   "photo_credit": "Photo: TheAafi / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "9 DEAD",
+   "stat_label": "Officials: Where Saturday's 9 Deaths Happened",
+   "bullets": [
+    "Gurez, Bandipora, about 1:40 AM: avalanche kills 3; girl missing",
+    "NH-44 near Banihal, Ramban: boulder kills 4 Odisha tourists",
+    "Drass, Ladakh, about 3 AM: avalanche kills 2; 19 rescued"
+   ],
+   "credit_line": "idly's toll board. Sources: Bandipora IPR via ANI, PTI, Kashmir Life, The Federal"
+  },
+  {
+   "type": "detail",
+   "stat": "DAY 2",
+   "stat_label": "All Srinagar Flights Cancelled for a Second Day",
+   "bullets": [
+    "Closed: NH-44, Mughal Road, Srinagar-Leh highway",
+    "16 train services within the Valley suspended",
+    "MeT forecast: generally dry from 29 Dec, after snow till 28 Dec"
+   ],
+   "credit_line": "Status on 26 Dec. Sources: PTI, Kashmir Life, Kashmir Reader, Business Upturn, Repute Today"
+  },
+  {
+   "type": "detail",
+   "stat": "KATRA",
+   "stat_label": "Vaishno Devi: New Registrations Halted",
+   "bullets": [
+    "Registration stopped after 6 PM Friday; no restart date yet",
+    "Shrine Board cites MeT red alert; pilgrims told to stay in hotels",
+    "The Tribune: over 20,000 pilgrims waiting in Katra"
+   ],
+   "credit_line": "Sources: The Tribune, Hindusthan Samachar, Northlines, Kashmir Life"
+  }
+ ]
+}

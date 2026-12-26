@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Photo: TheAafi / Wikimedia Commons, CC BY-SA 4.0",
+  "slug": "idlynews-1956-jk-ladakh-avalanches",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlynews-1956-jk-ladakh-avalanches/01.jpg",
+  "scale": 0.806
+ },
+ {
+  "stat": 248,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's toll board. Sources: Bandipora IPR via ANI, PTI, Kashmir Life, The Federal",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-jk-ladakh-avalanches",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlynews-1956-jk-ladakh-avalanches/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 316,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Status on 26 Dec. Sources: PTI, Kashmir Life, Kashmir Reader, Business Upturn, Repute Today",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-jk-ladakh-avalanches",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlynews-1956-jk-ladakh-avalanches/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 268,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: The Tribune, Hindusthan Samachar, Northlines, Kashmir Life",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-jk-ladakh-avalanches",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlynews-1956-jk-ladakh-avalanches/04.jpg",
+  "scale": null
+ }
+]
