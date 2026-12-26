@@ -1,0 +1,65 @@
+{
+  "acct": "idlynerd",
+  "slug": "idlynerd-0756-deathloop-free",
+  "date": "26 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "Epic Games Store",
+    "Game Rant",
+    "Outputlag",
+    "Steam",
+    "Game Informer",
+    "NME",
+    "PC Gamer",
+    "Neowin"
+  ],
+  "case_ok": [],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Deathloop Is Free on Epic Till 9:30 PM Tonight",
+      "photo": "_work/2026-12-26-hourly-0756/desks/idlynerd/frame_left/cover_source.png",
+      "photo_credit": "Image: Arkane Studios/Bethesda, via Epic Games Store",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "9:30 PM",
+      "stat_label": "Deathloop Free on Epic Till Tonight",
+      "bullets": [
+        "Epic's offer ends 16:00 UTC, Saturday 26 December",
+        "Arkane's time-loop shooter, published by Bethesda",
+        "Free Epic account needed; claimed games stay yours"
+      ],
+      "credit_line": "idly's IST conversion. Sources: Epic Games Store, Game Rant"
+    },
+    {
+      "type": "detail",
+      "stat": "₹2,499",
+      "stat_label": "Deathloop's List Price on Steam in India",
+      "bullets": [
+        "₹499 in Steam's Winter Sale, which ends 4 January",
+        "Priciest of Epic's nine one-day freebies since 17 Dec",
+        "The nine list at ₹10,343 together on Steam India"
+      ],
+      "credit_line": "idly's maths. Sources: Steam, Game Rant, Outputlag"
+    },
+    {
+      "type": "detail",
+      "stat": "2021",
+      "stat_label": "Deathloop Won Two Awards at The Game Awards",
+      "bullets": [
+        "Best Game Direction and Best Art Direction",
+        "Epic last gave it away free in June 2025",
+        "Claimed it then? It's already in your library"
+      ],
+      "credit_line": "Sources: Game Informer, NME, PC Gamer, Neowin"
+    }
+  ]
+}

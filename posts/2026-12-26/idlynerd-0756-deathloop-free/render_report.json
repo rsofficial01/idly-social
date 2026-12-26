@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: Arkane Studios/Bethesda, via Epic Games Store",
+  "slug": "idlynerd-0756-deathloop-free",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-26/idlynerd-0756-deathloop-free/01.jpg",
+  "scale": 1.0
+ },
+ {
+  "stat": 232,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's IST conversion. Sources: Epic Games Store, Game Rant",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-deathloop-free",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynerd-0756-deathloop-free/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 300,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Steam, Game Rant, Outputlag",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-deathloop-free",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynerd-0756-deathloop-free/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Game Informer, NME, PC Gamer, Neowin",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-deathloop-free",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlynerd-0756-deathloop-free/04.jpg",
+  "scale": null
+ }
+]
