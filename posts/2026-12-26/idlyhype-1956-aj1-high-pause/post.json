@@ -1,0 +1,62 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-1956-aj1-high-pause",
+ "date": "26 Dec 2026",
+ "sources": [
+  "Superkicks",
+  "VegNonVeg",
+  "Hypebeast",
+  "Sneaker Bar Detroit",
+  "Sole Retriever",
+  "House of Heat",
+  "restock.gg",
+  "Deccan Herald",
+  "Free Press Journal"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Reports: Regular AJ1 Highs Pause in 2027. Today's Pair Is in India",
+   "photo": "_work/2026-12-26-hourly-1956/desks/idlyhype/frame/cover_source.png",
+   "photo_credit": "Image: VegNonVeg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "SAT 26 DEC",
+   "stat_label": "Air Jordan 1 High OG \"Antique Silver\" Drops",
+   "bullets": [
+    "Women's IX6373-005: ₹16,995 MRP, taxes included",
+    "Listed at Superkicks and VegNonVeg on 26 Dec",
+    "VegNonVeg calls the same code the \"Metal\""
+   ],
+   "credit_line": "Sources: Superkicks, VegNonVeg (checked 26 Dec), Hypebeast, Sneaker Bar Detroit"
+  },
+  {
+   "type": "detail",
+   "stat": "20 TO 13",
+   "stat_label": "AJ1 Retro High OG Colourways, 2021 vs 2026",
+   "bullets": [
+    "Reports say regular (inline) colourways stop from 2027",
+    "Collab pairs are still expected, the reports add",
+    "Jordan Brand has not confirmed the pause"
+   ],
+   "credit_line": "Sources: Sole Retriever (citing leaker MrUnloved1s), restock.gg, House of Heat"
+  },
+  {
+   "type": "detail",
+   "stat": "₹210 LESS",
+   "stat_label": "India vs US Price for the Same Pair",
+   "bullets": [
+    "US: $185 retail, about ₹17,205",
+    "India: ₹16,995 MRP, about 1% lower",
+    "US price excludes sales tax; India MRP includes taxes"
+   ],
+   "credit_line": "Sources: Hypebeast, Sneaker Bar Detroit, Superkicks, VegNonVeg; idly's maths at ₹93.00 per $ (24 Dec close)"
+  }
+ ]
+}

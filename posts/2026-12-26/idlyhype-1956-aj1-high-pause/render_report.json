@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: VegNonVeg",
+  "slug": "idlyhype-1956-aj1-high-pause",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlyhype-1956-aj1-high-pause/01.jpg",
+  "scale": 0.844
+ },
+ {
+  "stat": 164,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, VegNonVeg (checked 26 Dec), Hypebeast, Sneaker Bar Detroit",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-aj1-high-pause",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlyhype-1956-aj1-high-pause/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 224,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Sole Retriever (citing leaker MrUnloved1s), restock.gg, House of Heat",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-aj1-high-pause",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlyhype-1956-aj1-high-pause/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 192,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Hypebeast, Sneaker Bar Detroit, Superkicks, VegNonVeg; idly's maths at ₹93.00 per $ (24 Dec close)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1956-aj1-high-pause",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "/home/user/idly-social/posts/2026-12-26/idlyhype-1956-aj1-high-pause/04.jpg",
+  "scale": null
+ }
+]
