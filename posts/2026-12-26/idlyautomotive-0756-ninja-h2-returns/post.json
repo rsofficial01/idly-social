@@ -1,0 +1,60 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-ninja-h2-returns",
+ "date": "26 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Kawasaki India",
+  "Autocar India",
+  "MotorBeam",
+  "BikeWale",
+  "ZigWheels"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "The Ninja H2 Returns: Less Power, Higher Price",
+   "photo": "_work/2026-12-26-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Image: Kawasaki",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹40.80 LAKH",
+   "stat_label": "2027 Kawasaki Ninja H2, Ex-Showroom, From 25 December",
+   "bullets": [
+    "H2 Carbon: ₹43.80 lakh, for a carbon-fibre upper cowl",
+    "998cc four-cylinder: 200 PS, or 209 PS with ram air",
+    "Reworked for Euro5+; Kawasaki claims stronger low-mid pull"
+   ],
+   "credit_line": "Sources: Kawasaki India, Autocar India, MotorBeam, Motorcycle.com"
+  },
+  {
+   "type": "detail",
+   "stat": "31 PS LESS",
+   "stat_label": "Than the 2019 H2, for ₹6.3 Lakh More",
+   "bullets": [
+    "2019 model: 231 PS, ₹34.5 lakh ex-showroom",
+    "2027 model: 200 PS, ₹40.80 lakh ex-showroom",
+    "Per PS: ₹20,400 now, up from ₹14,935 (37%)"
+   ],
+   "credit_line": "idly's maths; peak power without ram air. Sources: Kawasaki, BikeWale, ZigWheels"
+  },
+  {
+   "type": "detail",
+   "stat": "₹29 LAKH",
+   "stat_label": "The First Ninja H2's India Price, April 2015",
+   "bullets": [
+    "The 2027 H2 costs ₹11.8 lakh, or 41%, more",
+    "2019 H2 Carbon: ₹41 lakh; 2027 H2 Carbon: ₹43.80 lakh"
+   ],
+   "credit_line": "idly's maths. Sources: Autocar Professional, BikeWale, ZigWheels, Autocar India"
+  }
+ ]
+}

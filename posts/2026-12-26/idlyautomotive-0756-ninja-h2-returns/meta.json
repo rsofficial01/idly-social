@@ -1,0 +1,33 @@
+{
+ "story_id": null,
+ "idly_article": false,
+ "tags": ["indiakawasaki"],
+ "format": "news",
+ "christmas_special": false,
+ "tag_evidence": "kawasaki-india.com (India Kawasaki Motors' official site) header/footer social links include https://www.instagram.com/indiakawasaki/ alongside facebook.com/IndiaKawasaki, x.com/india_kawasaki and youtube.com/@indiakawasaki (checked 26 Dec 2026)",
+ "photo_source": {
+  "page": "https://www.kawasaki-india.com/en/motorcycles/ninja/ninja-h2-2027.html",
+  "image_url": "https://www.kawasaki-india.com/content/dam/products/pim/gallery/zx/Resource_336011_27_ZX1002X_320_GY1_AC_14_C.jpg",
+  "licence": "Kawasaki official product gallery image (maker's own website), used credited for news",
+  "author": "Kawasaki",
+  "owner": "Kawasaki Motors / India Kawasaki Motors",
+  "description": "Black 2027 Ninja H2 Carbon (model code ZX1002X, carbon upper cowl) cornering on a road below a rocky hillside; rider in full black leathers and a helmet with a mirrored blue visor (not identifiable); no text, no watermark",
+  "size": [1920, 1280],
+  "sha256_source": "2edbac941e87fe1b",
+  "faces": 0,
+  "viewed": true,
+  "precrop": {
+   "file": "_work/2026-12-26-hourly-0756/desks/idlyautomotive/h2_precrop.jpg",
+   "box": [43, 0, 1067, 1280],
+   "size": [1024, 1280],
+   "sha256": "f144589e16060267",
+   "why": "centre the bike (it sits left of centre in the 3:2 frame); a 4:5 crop inside the original canvas, full height, no enlargement"
+  },
+  "framing": {
+   "photo": "_work/2026-12-26-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+   "focal": [0.5, 0.5],
+   "zoom": 1.0,
+   "upscale": 1.05
+  }
+ }
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: Kawasaki",
+  "slug": "idlyautomotive-0756-ninja-h2-returns",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-26/idlyautomotive-0756-ninja-h2-returns/01.jpg",
+  "scale": 1.055
+ },
+ {
+  "stat": 144,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Kawasaki India, Autocar India, MotorBeam, Motorcycle.com",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-ninja-h2-returns",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlyautomotive-0756-ninja-h2-returns/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 180,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths; peak power without ram air. Sources: Kawasaki, BikeWale, ZigWheels",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-ninja-h2-returns",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlyautomotive-0756-ninja-h2-returns/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 192,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Autocar Professional, BikeWale, ZigWheels, Autocar India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-ninja-h2-returns",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-26/idlyautomotive-0756-ninja-h2-returns/04.jpg",
+  "scale": null
+ }
+]
