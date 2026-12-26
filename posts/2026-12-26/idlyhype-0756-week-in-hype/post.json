@@ -1,0 +1,74 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-week-in-hype",
+ "date": "26 Dec 2026",
+ "format": "list",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Indian Retailer",
+  "Fashion Industry",
+  "Nicobar",
+  "Adgully",
+  "Images BoF",
+  "Complex",
+  "Sneaker News"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Week in Hype: Nicobar's First-Ever Shoe, Only About 1,000 Pairs",
+   "photo": "_work/2026-12-26-hourly-0756/desks/idlyhype/frame_NBI055972_8/cover_source.png",
+   "photo_credit": "Image: Nicobar",
+   "focal": [
+    0.4805,
+    1.0
+   ],
+   "zoom": 1.2
+  },
+  {
+   "type": "detail",
+   "stat": "21 DEC",
+   "stat_label": "Nicobar x Gully Labs' OOO Sneakers Drop",
+   "bullets": [
+    "₹8,990 for Leopard's Trail, ₹9,990 for Rhodo Bloom",
+    "Run capped at about 1,000 pairs, the brands say",
+    "Listed in stock on Nicobar's Indian site on 26 Dec"
+   ],
+   "credit_line": "Sources: Indian Retailer, Fashion Industry, Nicobar (checked 26 Dec)"
+  },
+  {
+   "type": "detail",
+   "stat": "₹4,495",
+   "stat_label": "Less in India Than on Nicobar's Global Store",
+   "bullets": [
+    "Leopard's Trail: ₹8,990 vs $145 (about ₹13,485)",
+    "Rhodo Bloom: ₹9,990 vs $160 (₹14,880), ₹4,890 less",
+    "Nicobar's global prices include import duties"
+   ],
+   "credit_line": "idly's maths at the rupee's 24 Dec close of ₹93/$. Sources: Nicobar, Free Press Journal, PTI"
+  },
+  {
+   "type": "detail",
+   "stat": "25 DEC",
+   "stat_label": "SNITCH's First Licensed Collection Is Harry Potter",
+   "bullets": [
+    "Made with Warner Bros.; tees and fleece",
+    "₹1,199 to ₹2,199 on SNITCH's site and stores",
+    "Platform 9¾ installation at its Bandra store"
+   ],
+   "credit_line": "Sources: Adgully, Images BoF, Passionate in Marketing"
+  },
+  {
+   "type": "detail",
+   "stat": "12 MAR",
+   "stat_label": "Shai Gilgeous-Alexander's First Nike Shoe Gets a Date",
+   "bullets": [
+    "Nike unveiled the SHAI 002 on 25 December",
+    "One-piece moulded upper inspired by work boots",
+    "Out 12 March 2027; no India date or price yet"
+   ],
+   "credit_line": "Sources: Complex, Sneaker News"
+  }
+ ]
+}
