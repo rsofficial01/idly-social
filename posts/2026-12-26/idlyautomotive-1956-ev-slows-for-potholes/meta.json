@@ -1,0 +1,19 @@
+{
+ "story_id": null,
+ "idly_article": false,
+ "tags": ["mahindraelectricsuvs"],
+ "format": "news",
+ "christmas_special": false,
+ "photo_source": {
+  "page": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html",
+  "image_url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwa37ad367/XEVD/KV_2_Vertical.jpg",
+  "licence": "Manufacturer press/product image (Mahindra & Mahindra), credited",
+  "author": "Mahindra",
+  "description": "XEV 9e key visual on Mahindra's XEV 9e STILUXE product page; side profile, dark studio, orange back-light; no people, no text, no watermark",
+  "size": [1080, 1800],
+  "precrop": "4:5 window y=330..1680 (1080x1350) -> desks/idlyautomotive/xev9e_cover_45.jpg",
+  "faces": 0,
+  "viewed": true,
+  "framing": {"photo": "_work/2026-12-26-hourly-1956/desks/idlyautomotive/frame/cover_source.png", "focal": [0.5, 0.5], "zoom": 1.0, "upscale": 1.0}
+ }
+}

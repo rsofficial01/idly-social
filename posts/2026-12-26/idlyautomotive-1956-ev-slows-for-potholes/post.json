@@ -1,0 +1,62 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-ev-slows-for-potholes",
+ "date": "26 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Rushlane",
+  "Business Today",
+  "Autocar Professional",
+  "AutoGuide India",
+  "evo India",
+  "Dynamite News"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Anand Mahindra Says This EV Can Slow for Potholes by Itself",
+   "photo": "_work/2026-12-26-hourly-1956/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Image: Mahindra",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "2,011",
+   "stat_label": "Deaths in Pothole Crashes on India's Roads in 2025",
+   "bullets": [
+    "About 5.5 deaths a day, by idly's maths",
+    "Down from 2,385 in 2024",
+    "Counted in MoRTH's Road Accidents in India 2025 report"
+   ],
+   "credit_line": "MoRTH data. Sources: Rushlane, Dynamite News"
+  },
+  {
+   "type": "detail",
+   "stat": "APRIL 2027",
+   "stat_label": "SixthSense Drive Arrives on XEV 9e STILUXE by OTA",
+   "bullets": [
+    "Slows ahead of speed breakers and curves, using fleet data",
+    "The driver still steers and stays responsible",
+    "Not yet confirmed: pothole slowing in the April update"
+   ],
+   "credit_line": "Mahindra, 8 Dec launch and 25 Dec message. Sources: Autocar Professional, evo India, Rushlane"
+  },
+  {
+   "type": "detail",
+   "stat": "₹25.50 LAKH",
+   "stat_label": "Cheapest XEV 9e STILUXE With SixthSense Drive",
+   "bullets": [
+    "The TWO, 70 kWh: ₹2.75 lakh above the base ONE",
+    "Needs a MAIA subscription, free 12 months from activation",
+    "Deliveries begin January 2027"
+   ],
+   "credit_line": "Ex-showroom; idly's maths. Sources: Autocar Professional, AutoGuide India"
+  }
+ ]
+}
