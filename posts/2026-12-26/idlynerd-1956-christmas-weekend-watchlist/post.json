@@ -1,0 +1,59 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-1956-christmas-weekend-watchlist",
+ "date": "26 Dec 2026",
+ "sources": [
+  "JioHotstar",
+  "The Hans India",
+  "Esquire India",
+  "Sacnilk",
+  "Koimoi",
+  "Business Today"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Harry Potter in Hindi, KING's ₹45 Crore Record: Your Weekend Watchlist",
+   "photo": "_work/2026-12-26-hourly-1956/desks/idlynerd/frame/cover_source.png",
+   "photo_credit": "Image: HBO, via harrypotter.com",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "6",
+   "stat_label": "Languages for HBO's Harry Potter on JioHotstar, Hindi Included",
+   "bullets": [
+    "English, Hindi, Tamil, Telugu, Kannada, Malayalam",
+    "Episodes 1 and 2 of 8 are streaming now",
+    "Then one every Monday, 6:30 AM, 4 Jan to 8 Feb"
+   ],
+   "credit_line": "Sources: JioHotstar, The Hans India, Esquire India"
+  },
+  {
+   "type": "detail",
+   "stat": "₹45 Cr+",
+   "stat_label": "KING's Christmas Day in India Beat Dangal's 2016 Record",
+   "bullets": [
+    "Dangal made ₹42.41 crore net on 25 Dec 2016",
+    "KING: ₹95 crore+ net in India in two days",
+    "In cinemas in Hindi, Tamil and Telugu"
+   ],
+   "credit_line": "India net, trade estimates. Sources: Sacnilk, Koimoi, Business Today"
+  },
+  {
+   "type": "detail",
+   "stat": "51%",
+   "stat_label": "Avengers: Doomsday's Christmas Day Jump in India, Despite KING",
+   "bullets": [
+    "₹17.75 crore net on 25 Dec, up from ₹11.70 crore",
+    "₹445 crore+ net in India in nine days",
+    "Doomsday + KING: ₹63 crore+ net on 25 Dec"
+   ],
+   "credit_line": "India net, trade estimates. Sources: Sacnilk, Koimoi; idly's maths"
+  }
+ ]
+}
