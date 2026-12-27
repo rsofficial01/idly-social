@@ -1,0 +1,48 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-1956-mahindra-ev-7-seater",
+ "headline": "Mahindra's EV Sales Nearly Doubled. Without Its New 7-Seater, They Fell",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "christmas_special": false,
+ "tags": [
+  "mahindraelectricsuvs"
+ ],
+ "tag_evidence": "Image owner is Mahindra. instagram.com/mahindraelectricsuvs is linked from Mahindra's own eSUV site (https://www.mahindraelectricsuv.com/xev-9s.html) and listed as the Instagram handle in Mahindra's own Electric Origin SUV press release; the same handle was tagged on the 26 Dec @idlyautomotive post (state/posted.json 'tagged'). Verified badge not checked from this session.",
+ "sources": [
+  "https://www.autocarpro.in/analysis-sales/mahindra-sells-74578-electric-origin-suvs-this-year-xev-9s-captures-54-percent-share-with-40267-units-136813",
+  "https://www.v3cars.com/mahindra-cars/xev-9s/monthly-sales",
+  "https://www.v3cars.com/mahindra-cars/xev-9e/monthly-sales",
+  "https://www.v3cars.com/mahindra-cars/be-6-2024-2026/monthly-sales",
+  "https://www.v3cars.com/mahindra-cars/be-6/monthly-sales",
+  "https://www.cartoq.com (27 Dec 2026: '1 In 2 Electric SUVs Sold By Mahindra Is The XEV 9s: Nearly 75,000 EVs Sold In 2026', headline via Google News RSS; site blocks automated fetch)",
+  "https://www.autocarpro.in/analysis/mahindra-be-6-xev-9e-production-crosses-40000-sales-race-past-36000-units-since-january-129690",
+  "https://www.rushlane.com/mahindra-sales-breakup-nov-2025-scorpio-xuv3xo-bolero-thar-xuv700-12536130.html",
+  "https://www.mahindraelectricsuv.com/xev-9s.html",
+  "https://www.mahindra.com/news-room/press-release/en/mahindra-unveils-xev-9s-indias-big-new-electric-7-seater-suv-starting-at-rupees-19.95-lakh",
+  "https://www.autocarindia.com/car-news/mahindra-xev-9s-launched-at-rs-1995-lakh-438516"
+ ],
+ "photo_source": {
+  "page": "https://www.mahindraelectricsuv.com/xev-9s.html",
+  "image_url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw71d93ad7/XEV-9s/mobile_latest/DIGITAL_Ride_Quality_2314X4500.jpg",
+  "licence": "Manufacturer product/press image (Mahindra & Mahindra), credited 'Image: Mahindra'",
+  "author": "Mahindra",
+  "size": [
+   2314,
+   4500
+  ],
+  "subject": "Mahindra XEV 9S (white), front three-quarter on a road at dusk; 'XEV 9S' badge on the grille plate; no people, no watermark",
+  "faces": 0,
+  "viewed": true,
+  "framing": {
+   "photo": "_work/2026-12-27-hourly-1956/desks/idlyautomotive/frame/cover_source.png",
+   "focal": [
+    0.477,
+    0.392
+   ],
+   "zoom": 1.4,
+   "note": "framing.py default was focal 0.5/0.5 zoom 1.0; per G1/G2G3 zoomed to 1.4 on the car and moved it down (roof ~370 px, wheels ~870 px) so only a short stretch of road sits above the headline"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-mahindra-ev-7-seater",
+ "date": "27 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Autocar Professional",
+  "V3Cars",
+  "Cartoq"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Mahindra's EV Sales Nearly Doubled. Without Its New 7-Seater, They Fell",
+   "photo": "_work/2026-12-27-hourly-1956/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Image: Mahindra",
+   "focal": [
+    0.477,
+    0.392
+   ],
+   "zoom": 1.4
+  },
+  {
+   "type": "detail",
+   "stat": "92%",
+   "stat_label": "Rise in Mahindra's EV Dispatches, Jan-Nov 2026",
+   "bullets": [
+    "About 74,600 sent to dealers, up from 38,841 a year ago",
+    "XEV 9S 40,267, XEV 9e 20,505, BE 6 about 13,800",
+    "Wholesales, not registrations; December not yet in"
+   ],
+   "credit_line": "Wholesale (SIAM dispatch) data. Sources: Autocar Professional, V3Cars, Cartoq"
+  },
+  {
+   "type": "detail",
+   "stat": "-11.7%",
+   "stat_label": "Without the 7-Seat XEV 9S, Mahindra's EVs Fell",
+   "bullets": [
+    "XEV 9e and BE 6 together: 38,841 to about 34,300",
+    "The XEV 9S, launched November 2025, added 40,267",
+    "About 120 XEV 9S a day, by idly's maths"
+   ],
+   "credit_line": "Jan-Nov 2025 vs 2026; % is idly's maths. Sources: Autocar Professional, V3Cars, Rushlane"
+  },
+  {
+   "type": "detail",
+   "stat": "₹21.40 LAKH",
+   "stat_label": "Where the Mahindra XEV 9S Price Starts Today",
+   "bullets": [
+    "Ex-showroom, 59 kWh Pack One Above",
+    "Launched at ₹19.95 lakh in November 2025",
+    "Best month so far: 4,865 dispatched in October"
+   ],
+   "credit_line": "Sources: Mahindra, Autocar Professional, Autocar India, V3Cars"
+  }
+ ]
+}
