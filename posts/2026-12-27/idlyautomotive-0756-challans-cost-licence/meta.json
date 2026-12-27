@@ -1,0 +1,35 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-0756-challans-cost-licence",
+ "headline": "Too Many Challans Could Soon Cost You Your Driving Licence",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "tags": [],
+ "tag_evidence": "No tag: the cover is an independent photographer's Unsplash photo, not a brand/maker image; drivers and riders are private individuals (never tagged).",
+ "sources": [
+  "https://www.business-standard.com/india-news/repeat-traffic-offenders-may-lose-dl-under-revised-motor-vehicles-act-126122500248_1.html",
+  "https://dailypioneer.com/india/motor-vehicles-act-to-get-tougher-penalty-rules",
+  "https://www.businesstoday.in/india/story/govt-proposes-changes-to-motor-vehicles-act-repeat-offenders-may-lose-dl-renewed-driving-tests-for-75-and-above-575661-2026-12-25",
+  "https://www.business-standard.com/india-news/traffic-rules-repeat-offenders-driving-licence-suspension-motor-vehicles-bill-126122500294_1.html",
+  "https://www.team-bhp.com/news/negative-points-could-get-dl-cancelled-under-revised-mv-act",
+  "https://www.autocarindia.com/industry/power-and-weight-limits-for-low-speed-electric-two-wheelers-under-scrutiny-439907",
+  "https://www.deccanherald.com/india/karnataka/bengaluru/licence-free-but-are-they-safe-legal-loophole-lets-e-scooter-brands-pitch-their-vehicles-to-minors-4161960",
+  "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330",
+  "https://www.outlookindia.com/national/parliament-winter-session-from-dec-21-to-dec-30-christmas-holiday-to-be-taken-care-of-rijiju-2"
+ ],
+ "photo_source": {
+  "page": "https://unsplash.com/photos/IqAe30PIoFM",
+  "image_url": "https://images.unsplash.com/photo-1672084305848-b151e89a8a78?fm=jpg&q=85&w=3000",
+  "licence": "Unsplash License",
+  "author": "Prem Pradeep",
+  "size": [3000, 4500],
+  "subject": "Vehicles queued at a red traffic light in Bengaluru, Karnataka (Unsplash location tag): cars, a truck and helmeted scooter riders seen from behind",
+  "faces": 0,
+  "viewed": true,
+  "local": "_work/2026-12-27-hourly-0756/desks/idlyautomotive/prem_signal.jpg",
+  "edited": "_work/2026-12-27-hourly-0756/desks/idlyautomotive/prem_signal_edit.jpg",
+  "edits": "idly blurred the reflection in the truck's mirror and two number-plate areas; no other change",
+  "framing": {"photo": "_work/2026-12-27-hourly-0756/desks/idlyautomotive/frame/cover_source.png", "focal_suggested": [0.5, 0.5], "zoom_suggested": 1.0, "upscale": 0.36, "faces": 0, "focal_used": [0.5, 1.0], "zoom_used": 1.1, "why": "moves the red signal, riders and lit tail-lamp above the headline block"}
+ }
+}

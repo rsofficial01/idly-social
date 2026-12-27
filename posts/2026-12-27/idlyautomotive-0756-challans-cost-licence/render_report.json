@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Photo: Prem Pradeep / Unsplash",
+  "slug": "idlyautomotive-0756-challans-cost-licence",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-27/idlyautomotive-0756-challans-cost-licence/01.jpg",
+  "scale": 0.396
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Proposed Motor Vehicles Amendment Bill. Sources: PTI, The Pioneer",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-challans-cost-licence",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlyautomotive-0756-challans-cost-licence/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 224,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Proposed Motor Vehicles Amendment Bill. Sources: PTI, The Pioneer, Business Today",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-challans-cost-licence",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlyautomotive-0756-challans-cost-licence/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 248,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: PTI, The Pioneer, Autocar India, Deccan Herald, Outlook",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-challans-cost-licence",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlyautomotive-0756-challans-cost-licence/04.jpg",
+  "scale": null
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-challans-cost-licence",
+ "date": "27 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": ["PTI", "The Pioneer", "Business Today", "Autocar India", "Deccan Herald"],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Too Many Challans Could Soon Cost You Your Driving Licence",
+   "photo": "_work/2026-12-27-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Photo: Prem Pradeep / Unsplash",
+   "focal": [0.5, 1.0],
+   "zoom": 1.1
+  },
+  {
+   "type": "detail",
+   "stat": "75+",
+   "stat_label": "Age From Which Drivers Would Need a Driving Test",
+   "bullets": [
+    "Penalty points past a set limit could suspend or cancel a licence",
+    "A challan history would also mean a test, even renewing early",
+    "Medical certificate needed from age 60, not 40"
+   ],
+   "credit_line": "Proposed Motor Vehicles Amendment Bill. Sources: PTI, The Pioneer"
+  },
+  {
+   "type": "detail",
+   "stat": "5 YEARS",
+   "stat_label": "Your Car Could Stay in Another State Before Re-Registering",
+   "bullets": [
+    "Up from one year today",
+    "An RC's 15-year validity would count from purchase, not issue",
+    "A hearing would be mandatory before any RC suspension"
+   ],
+   "credit_line": "Proposed Motor Vehicles Amendment Bill. Sources: PTI, The Pioneer, Business Today"
+  },
+  {
+   "type": "detail",
+   "stat": "1,500 W",
+   "stat_label": "EV Motor Power Proposed for Drivers Aged 16 and Up",
+   "bullets": [
+    "Top speed up to 40 km/h",
+    "6x the power of today's licence-free e-scooter limit (250 W, 25 km/h)",
+    "Not law until Parliament passes it; the session ends 30 Dec"
+   ],
+   "credit_line": "idly's maths. Sources: PTI, The Pioneer, Autocar India, Deccan Herald, Outlook"
+  }
+ ]
+}
