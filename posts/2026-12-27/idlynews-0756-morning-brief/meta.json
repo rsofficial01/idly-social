@@ -1,0 +1,35 @@
+{
+ "story_id": null,
+ "idly_article": false,
+ "tags": [],
+ "format": "brief",
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Khadak_vasla_dam.JPG",
+  "image_url": "https://commons.wikimedia.org/w/thumb.php?f=Khadak_vasla_dam.JPG&w=3000",
+  "licence": "CC BY-SA 3.0",
+  "author": "Arnova",
+  "size": [
+   3000,
+   1865
+  ],
+  "original_size": [
+   3991,
+   2481
+  ],
+  "faces": 0,
+  "viewed": true,
+  "framing": {
+   "ok": true,
+   "photo": "_work/2026-12-27-hourly-0756/desks/idlynews/frame/cover_source.png",
+   "focal": [
+    0.65,
+    0.42
+   ],
+   "zoom": 1.0,
+   "upscale": 0.72,
+   "faces": 0,
+   "note": "framing tool default focal [0.5,0.5]; moved to [0.65,0.42] to keep the dam wall in frame"
+  }
+ },
+ "tag_evidence": "no tag: Wikimedia Commons photo by an individual, no brand owner"
+}

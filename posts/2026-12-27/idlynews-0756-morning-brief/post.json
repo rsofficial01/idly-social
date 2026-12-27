@@ -1,0 +1,106 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "27 Dec 2026",
+ "format": "brief",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "The Indian Express",
+  "Free Press Journal",
+  "ANI",
+  "Pune City Live",
+  "The Hindu",
+  "Outlook",
+  "The Week",
+  "ETV Bharat",
+  "PTI",
+  "Rediff",
+  "AFP",
+  "Reuters",
+  "Dawn",
+  "The Times of India",
+  "Khaleej Times",
+  "Arab Times"
+ ],
+ "case_ok": [],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "From 30 December, Pune Gets Tap Water Only Every Other Day",
+   "photo": "_work/2026-12-27-hourly-0756/desks/idlynews/frame/cover_source.png",
+   "photo_credit": "Photo: Arnova, 2012 / Wikimedia Commons, CC BY-SA 3.0",
+   "focal": [
+    0.65,
+    0.42
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "30 DEC",
+   "stat_label": "Pune Switches to Alternate-Day Tap Water",
+   "bullets": [
+    "Across PMC areas, on even- and odd-date schedules",
+    "PMC cites low dam levels and IMD's El Niño outlook",
+    "Reserves must last 8 months, to 31 August 2027"
+   ],
+   "credit_line": "idly's maths. Sources: The Indian Express, Free Press Journal, ANI"
+  },
+  {
+   "type": "detail",
+   "stat": "₹10,000",
+   "stat_label": "Fine for Using PMC Water in Construction, Pools, Car Washes",
+   "bullets": [
+    "Repeat violators face criminal cases, the PMC says",
+    "Area-wise timetable is on the PMC website",
+    "PMC water helpline: 1800-1030-222"
+   ],
+   "credit_line": "Sources: The Indian Express, Free Press Journal, Pune City Live"
+  },
+  {
+   "type": "detail",
+   "stat": "18 OF 35",
+   "stat_label": "Chandigarh Wards Won by the BJP-SAD Alliance",
+   "bullets": [
+    "BJP 17, SAD 1, Congress 12, AAP 2, independents 2",
+    "2021 result: AAP 14, BJP 12, Congress 8, SAD 1",
+    "One Ward 19 booth votes again today after an EVM fault"
+   ],
+   "credit_line": "State Election Commission. Sources: The Hindu, Outlook, The Week"
+  },
+  {
+   "type": "detail",
+   "stat": "28 DEC",
+   "stat_label": "BSF Restricts Movement Near Petrapole Before Hasina's Planned Return",
+   "bullets": [
+    "Barricades about 200 m from the border, officials say",
+    "Hasina says she will return on Monday; Dhaka dismisses it",
+    "Benapole side won't take goods Sunday or Monday, traders say"
+   ],
+   "credit_line": "Sources: ETV Bharat, PTI via Rediff, AFP and Reuters via Dawn"
+  },
+  {
+   "type": "detail",
+   "stat": "2034",
+   "stat_label": "When Japan's Next Bullet Train May Be Ready, Vaishnaw Says",
+   "bullets": [
+    "So Mumbai-Ahmedabad will open with India-made B28 trains, he says",
+    "Most of the line due by 2029, bar Mumbai's undersea tunnel",
+    "That is five years before Japan's E10, by idly's maths"
+   ],
+   "credit_line": "idly's maths. Sources: The Indian Express, The Times of India (26 Dec)"
+  },
+  {
+   "type": "detail",
+   "stat": "24",
+   "stat_label": "Hurt by Houthi Missile Debris in Riyadh, Indians Among Them",
+   "bullets": [
+    "Two women killed, an Egyptian and a Syrian, Saudi Civil Defence says",
+    "Injured: 8 Saudis and 16 from India, Bangladesh and 5 more nations",
+    "Debris fell after an interception on Saturday, 26 December"
+   ],
+   "credit_line": "Saudi Civil Defence. Sources: Reuters, Khaleej Times, Arab Times"
+  }
+ ]
+}
