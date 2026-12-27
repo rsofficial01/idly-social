@@ -1,0 +1,58 @@
+{
+  "acct": "idlynerd",
+  "slug": "idlynerd-1956-bgis-2027-sign-ups",
+  "date": "27 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "FoneArena",
+    "MobiGyaan"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "BGIS 2027 Sign-Ups Close 10 January",
+      "photo": "_work/2026-12-27-hourly-1956/desks/idlynerd/frame2/cover_source.png",
+      "photo_credit": "Image: KRAFTON India Esports",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "10 JAN",
+      "stat_label": "The Last Day to Register a Squad for BGIS 2027",
+      "bullets": [
+        "KRAFTON India's open-to-all BGMI series, sixth edition",
+        "Registration runs 27 December to 10 January, a 15-day window",
+        "Sign-ups go through the KRAFTON India Esports website"
+      ],
+      "credit_line": "Sources: FoneArena, MobiGyaan"
+    },
+    {
+      "type": "detail",
+      "stat": "₹2 CRORE",
+      "stat_label": "BGIS 2027's Base Prize Pool, Set to Grow",
+      "bullets": [
+        "It rises with viewer participation, KRAFTON India says",
+        "How viewers add to it is not announced yet",
+        "BGIS 2026 peaked at over 6 lakh viewers at once"
+      ],
+      "credit_line": "Sources: FoneArena, MobiGyaan"
+    },
+    {
+      "type": "detail",
+      "stat": "1 IN 68",
+      "stat_label": "Squads in Round 1 and The Grind Who Reach Surat",
+      "bullets": [
+        "Entries verified 11–14 January, then qualifiers 15–21 January",
+        "1,024 qualifier squads, plus 64 invited teams, play on",
+        "Only 16 teams reach BGIS 2027's Grand Finals, Surat, 2–4 April"
+      ],
+      "credit_line": "idly's maths. Sources: FoneArena, MobiGyaan"
+    }
+  ]
+}

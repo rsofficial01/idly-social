@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 2,
+  "overflow": false,
+  "top": 1050,
+  "credit_line": "Image: KRAFTON India Esports",
+  "slug": "idlynerd-1956-bgis-2027-sign-ups",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-27/idlynerd-1956-bgis-2027-sign-ups/01.jpg",
+  "scale": 1.0
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: FoneArena, MobiGyaan",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-bgis-2027-sign-ups",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlynerd-1956-bgis-2027-sign-ups/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 184,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: FoneArena, MobiGyaan",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-bgis-2027-sign-ups",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlynerd-1956-bgis-2027-sign-ups/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 280,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: FoneArena, MobiGyaan",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-1956-bgis-2027-sign-ups",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlynerd-1956-bgis-2027-sign-ups/04.jpg",
+  "scale": null
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "account": "idlynerd",
+ "slug": "idlynerd-1956-bgis-2027-sign-ups",
+ "headline": "BGIS 2027 Sign-Ups Close 10 January",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "tags": [
+  "kraftonindiaesports"
+ ],
+ "tag_evidence": "KRAFTON India Esports' own site kraftonindiaesports.com (app bundle /assets/App-BevWfS4g.js, fetched 27 Dec 2026) links https://www.instagram.com/kraftonindiaesports alongside its YouTube channel https://www.youtube.com/@kraftonindiaesports (the uploader of the cover image) and X @KIEOFFICIAL_.",
+ "sources": [
+  "https://www.fonearena.com/blog/499299/krafton-india-bgis-2027.html",
+  "https://www.mobigyaan.com/krafton-india-bgis-2027-grand-finals-surat",
+  "https://www.youtube.com/watch?v=DmeT0oc5s9M"
+ ],
+ "photo_source": {
+  "page": "https://www.youtube.com/watch?v=DmeT0oc5s9M",
+  "image_url": "https://i.ytimg.com/vi/DmeT0oc5s9M/maxresdefault.jpg",
+  "licence": "Official organiser key art: thumbnail of KRAFTON India Esports' own 'BGIS 2027 | #1OrNothing | Official Teaser' (oEmbed author https://www.youtube.com/@kraftonindiaesports), used with credit for editorial coverage of the tournament",
+  "author": "KRAFTON India Esports",
+  "size": [
+   1280,
+   720
+  ],
+  "subject": "BGIS 2027 key art: green BGMI Level 3 helmets with one gold helmet (game art, no people)",
+  "faces": 0,
+  "viewed": true,
+  "framing": {
+   "ok": true,
+   "photo": "_work/2026-12-27-hourly-1956/desks/idlynerd/frame2/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 1.88,
+   "faces": 0,
+   "note": "enlarged and sharpened; source pre-cropped to the 4:5 window x 494-1070 of the 1280x720 thumbnail (helmets only: removes the 'BGIS IS BACK' text, the logo top-left and the '#1 OR NOTHING' badge)"
+  }
+ }
+}
