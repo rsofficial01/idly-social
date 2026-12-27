@@ -1,0 +1,32 @@
+{
+ "story_id": null,
+ "idly_article": false,
+ "tags": [],
+ "format": "news",
+ "christmas_special": false,
+ "photo_source": {
+  "page": "https://store.steampowered.com/app/2240620/UNBEATABLE/",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_2966ad41a3c35b7c00dae022718585ed2c0b412c.1920x1080.jpg",
+  "licence": "Official publisher store screenshot (Steam store page; same image on playstack.com/games/unbeatable as 7.BdjuNJ3J.jpg), used with credit for editorial coverage of the giveaway",
+  "author": "D-Cell Games/Playstack",
+  "size": [
+   1920,
+   1080
+  ],
+  "faces": 0,
+  "viewed": true,
+  "framing": {
+   "ok": true,
+   "photo": "_work/2026-12-27-hourly-0756/desks/idlynerd/frame/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 1.28,
+   "faces": 0,
+   "note": "enlarged and sharpened; source pre-cropped: black bars removed (y 14-1068), 4:5 window x 577-1420 of the 1920x1054 frame"
+  }
+ },
+ "tag_evidence": "No tag: playstack.com (home and /games/unbeatable) links only X (PlaystackGames) and YouTube (@Playstack); D-Cell's Steam page links X, TikTok, Bluesky, Discord. No Instagram handle confirmed on either site."
+}

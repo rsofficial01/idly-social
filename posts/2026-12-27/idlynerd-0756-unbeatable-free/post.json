@@ -1,0 +1,62 @@
+{
+  "acct": "idlynerd",
+  "slug": "idlynerd-0756-unbeatable-free",
+  "date": "27 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "Epic Games Store",
+    "Steam",
+    "Notebookcheck",
+    "Steam Deck HQ",
+    "GameRant",
+    "Beebom"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "A Rhythm Game Where Music Is Illegal Is Free Till 9:30 PM Tonight",
+      "photo": "_work/2026-12-27-hourly-0756/desks/idlynerd/frame/cover_source.png",
+      "photo_credit": "Image: D-Cell Games/Playstack, via Steam",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "9:30 PM",
+      "stat_label": "UNBEATABLE Is Free on Epic Till Tonight",
+      "bullets": [
+        "Epic's offer ends 16:00 UTC, Sunday 27 December",
+        "You play Beat, a musician on the run with her band",
+        "Needs a free Epic account; a claimed game stays yours"
+      ],
+      "credit_line": "idly's IST conversion. Sources: Epic Games Store, Notebookcheck"
+    },
+    {
+      "type": "detail",
+      "stat": "₹1,215",
+      "stat_label": "UNBEATABLE's List Price on Steam in India",
+      "bullets": [
+        "₹729 in Steam's Winter Sale, which ends 4 January",
+        "98% of 572 Steam reviews in the last 30 days are positive",
+        "By D-Cell Games, for Windows PC, out 9 December 2025"
+      ],
+      "credit_line": "Sources: Steam, Notebookcheck, Steam Deck HQ"
+    },
+    {
+      "type": "detail",
+      "stat": "₹11,558",
+      "stat_label": "Epic's Ten One-Day Freebies at Steam India List Prices",
+      "bullets": [
+        "One free game a day since 17 December, UNBEATABLE the tenth",
+        "Deathloop the priciest at ₹2,499, Fortune Seller cheapest at ₹345",
+        "UNBEATABLE, at ₹1,215, is the fourth priciest of the ten"
+      ],
+      "credit_line": "idly's maths. Sources: Steam, GameRant, Epic Games Store"
+    }
+  ]
+}
