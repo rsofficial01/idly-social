@@ -1,0 +1,61 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-hasina-petrapole",
+ "date": "27 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "AFP",
+  "PTI",
+  "The Wire",
+  "Business Today",
+  "The Tribune"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Bengal Offers Hasina Security to the Border. Bangladesh's Prosecutor Warns of Arrest",
+   "photo": "_work/2026-12-27-hourly-1956/desks/idlynews/frame/cover_source.png",
+   "photo_credit": "Photo: Biswarup Ganguly, CC BY 3.0",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "28 DEC",
+   "stat_label": "Hasina Plans to Cross Into Bangladesh at Petrapole",
+   "bullets": [
+    "By road via Benapole on Monday, the Awami League says",
+    "Bengal CM: police cover to the 'zero point' if she travels from Kolkata",
+    "In India since 5 Aug 2024: 875 days by Monday, idly's count"
+   ],
+   "credit_line": "Cover: Jessore Road, Petrapole (2015), Wikimedia Commons. Sources: PTI, Business Today, FPJ, The Wire"
+  },
+  {
+   "type": "detail",
+   "stat": "17 NOV 2025",
+   "stat_label": "Bangladesh Tribunal Sentenced Hasina to Death in Absentia",
+   "bullets": [
+    "Over the 2024 protest crackdown; Hasina calls it politically motivated",
+    "ICT chief prosecutor: convicts will be 'arrested immediately'",
+    "Dhaka wants India to return her under the extradition treaty"
+   ],
+   "credit_line": "Sources: AFP, The Wire, Business Today, The Kathmandu Post, Reuters"
+  },
+  {
+   "type": "detail",
+   "stat": "₹83 CRORE",
+   "stat_label": "Trade a Day Through Petrapole at 2023-24's Pace",
+   "bullets": [
+    "₹30,500 crore in 2023-24 (Home Ministry) over 366 days: idly's maths",
+    "Trade halted Sunday and Monday before Hasina's planned crossing, agents say",
+    "Passengers can still cross, officials on both sides say"
+   ],
+   "credit_line": "Sources: Home Ministry via Elets, PTI via The Tribune, Millennium Post, The Wire"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "size": 72,
+  "lines": 3,
+  "overflow": false,
+  "top": 1034,
+  "credit_line": "Photo: Biswarup Ganguly, CC BY 3.0",
+  "slug": "idlynews-1956-hasina-petrapole",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-27/idlynews-1956-hasina-petrapole/01.jpg",
+  "scale": 1.015
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Cover: Jessore Road, Petrapole (2015), Wikimedia Commons. Sources: PTI, Business Today, FPJ, The Wire",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-hasina-petrapole",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlynews-1956-hasina-petrapole/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 156,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: AFP, The Wire, Business Today, The Kathmandu Post, Reuters",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-hasina-petrapole",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlynews-1956-hasina-petrapole/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 164,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Home Ministry via Elets, PTI via The Tribune, Millennium Post, The Wire",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-hasina-petrapole",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-27/idlynews-1956-hasina-petrapole/04.jpg",
+  "scale": null
+ }
+]

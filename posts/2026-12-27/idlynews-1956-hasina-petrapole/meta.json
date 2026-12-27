@@ -1,0 +1,40 @@
+{
+ "account": "idlynews",
+ "slug": "idlynews-1956-hasina-petrapole",
+ "headline": "Bengal Offers Hasina Security to the Border. Bangladesh's Prosecutor Warns of Arrest",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "tags": [],
+ "tag_evidence": "No tag: the cover is a Wikimedia Commons photo by an individual photographer, not a brand's own image.",
+ "christmas_special": false,
+ "sources": [
+  "https://www.businesstoday.in/india/story/complete-security-bengal-cms-assurance-as-sheikh-hasina-eyes-bangladesh-return-575793-2026-12-27",
+  "https://www.freepressjournal.in/india/bengal-govt-will-provide-security-to-sheikh-hasina-till-bangla-border-if-she-visits-kolkata-cm-suvendu-adhikari",
+  "https://m.thewire.in/article/south-asia/sheikh-hasina-plans-to-return-on-dec-28-bangladesh",
+  "https://kathmandupost.com/world/2026/12/27/hasina-supporters-take-to-streets-as-bangladesh-tightens-border-security",
+  "https://www.tribuneindia.com/news/india/trade-at-petrapole-border-closed-as-bangladesh-agents-refuse-goods-amid-hasinas-planned-return",
+  "https://www.millenniumpost.in/nation/sheikh-hasina-return-stir-halts-petrapolebenapole-trade-688477",
+  "https://khaleejtimes.com/world/asia/bangladesh-vows-to-arrest-ex-pm-hasina-if-she-returns-from-india",
+  "https://www.aljazeera.com/features/2025/11/18/why-india-likely-wont-return-hasina-to-face-bangladesh-death-penalty",
+  "https://egov.eletsonline.com/2024/10/union-home-minister-amit-shah-inaugurates-landmark-border-infrastructure-in-west-bengal/",
+  "https://www.fiinews.com/2024/10/28/export-india-bangladesh-trade-totalled-rs-30500cr-in-2023-24/",
+  "https://www.khaleejtimes.com/world/asia/bangladesh-sheikh-hasina-return-december-28-petrapole-benapole-land-port"
+ ],
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Jessore_Road_-_Petrapole_-_North_24_Parganas_2015-05-29_1329.JPG",
+  "image_url": "https://commons.wikimedia.org/w/thumb.php?f=Jessore_Road_-_Petrapole_-_North_24_Parganas_2015-05-29_1329.JPG&w=2000",
+  "licence": "CC BY 3.0 (dual-licensed GFDL 1.2+; CC BY 3.0 chosen)",
+  "author": "Biswarup Ganguly",
+  "size": "original 6016x4000; downloaded 2000x1330",
+  "subject": "Jessore Road at Petrapole (Indian side of the Petrapole-Benapole crossing), 29 May 2015: Kolkata-Dhaka coaches, money-changer signs",
+  "faces": 0,
+  "viewed": true,
+  "framing": {
+   "photo": "_work/2026-12-27-hourly-1956/desks/idlynews/frame/cover_source.png",
+   "focal": [0.5, 0.5],
+   "zoom": 1.0,
+   "upscale": 1.02
+  }
+ }
+}
