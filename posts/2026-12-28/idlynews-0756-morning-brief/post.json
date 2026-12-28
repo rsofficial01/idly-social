@@ -1,0 +1,98 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "28 Dec 2026",
+ "format": "brief",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Ministry of Communications",
+  "Gizbot",
+  "The Hacker News",
+  "Internet Freedom Foundation",
+  "Deccan Herald",
+  "Reuters",
+  "Khaleej Times",
+  "Digit",
+  "ANI",
+  "Business Today",
+  "WION",
+  "The Daily Jagran",
+  "The Tribune",
+  "Devdiscourse",
+  "Deccan Chronicle",
+  "The Times of India",
+  "India Today",
+  "NDTV",
+  "Scroll"
+ ],
+ "case_ok": [],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "WhatsApp's SIM Check Starts 1 January. No Overnight Cut-Off",
+   "photo": "_work/2026-12-28-hourly-0756/desks/idlynews/frame_z/cover_source.png",
+   "photo_credit": "Photo: Mourizal Zativa / Unsplash",
+   "focal": [
+    0.55,
+    0.537
+   ],
+   "zoom": 1.5
+  },
+  {
+   "type": "detail",
+   "stat": "31 DEC",
+   "stat_label": "Deadline for Apps to Check Your Phone's SIM",
+   "bullets": [
+    "Named: WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh, JioChat",
+    "Existing users: warnings first, then phased limits, the ministry says",
+    "WhatsApp's new setting: Account > SIM Permission > Allow"
+   ],
+   "credit_line": "Sources: Ministry of Communications via Gizbot, The Hacker News; Deccan Herald"
+  },
+  {
+   "type": "detail",
+   "stat": "3",
+   "stat_label": "Phones That Will See SIM-Check Notices, Ministry Says",
+   "bullets": [
+    "Phones with no SIM inside, like a Wi-Fi-only spare",
+    "Phones whose SIM isn't the account's registered number",
+    "Dual-SIM phones get a notice too"
+   ],
+   "credit_line": "Sources: Ministry of Communications via The Hacker News; Internet Freedom Foundation"
+  },
+  {
+   "type": "detail",
+   "stat": "1.5-2 CRORE",
+   "stat_label": "WhatsApp Offered SIM Checks for Only These Users",
+   "bullets": [
+    "WhatsApp offered checks only for 'high-risk' users: 3-4%",
+    "That is 1.5-2 crore of its 50 crore-plus Indian users",
+    "A home ministry panel rejected the offer, Reuters reported"
+   ],
+   "credit_line": "idly's maths. Sources: Reuters via Khaleej Times, Digit"
+  },
+  {
+   "type": "detail",
+   "stat": "~500",
+   "stat_label": "Awami League Leaders to Join Hasina, Ex-MP Says",
+   "bullets": [
+    "Party says she landed in Kolkata, heading for Petrapole",
+    "Indian authorities haven't officially confirmed her movement",
+    "Bangladesh's prosecutors say she'll be arrested if she enters"
+   ],
+   "credit_line": "As of 8:30 am IST. Sources: ANI via Business Today, WION, The Tribune"
+  },
+  {
+   "type": "detail",
+   "stat": "2030",
+   "stat_label": "Delhi Colonies and Slums Shielded Until 31 Dec 2030",
+   "bullets": [
+    "Parliament passed it: Rajya Sabha 22 Dec, Lok Sabha 23 Dec",
+    "The old shield was due to lapse on 31 Dec 2026",
+    "Also covers some schools and religious and cultural institutions"
+   ],
+   "credit_line": "Sources: ANI via Devdiscourse, Deccan Chronicle"
+  }
+ ]
+}

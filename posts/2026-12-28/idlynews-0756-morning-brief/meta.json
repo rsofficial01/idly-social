@@ -1,0 +1,58 @@
+{
+ "account": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "headline": "WhatsApp's SIM Check Starts 1 January. No Overnight Cut-Off",
+ "story_id": null,
+ "idly_article": false,
+ "format": "brief",
+ "tags": [],
+ "tag_evidence": "no tag: Unsplash photo by an individual photographer; no brand handle tagged (WhatsApp is the story subject, not the image owner)",
+ "sources": [
+  "https://www.gizbot.com/apps/sim-binding-graded-rollout-whatsapp-telegram-dot-130281.html",
+  "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+  "https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/",
+  "https://www.inc42.com/buzz/whatsapp-telegram-sim-binding-mandate-to-take-effect-from-january-1-report/",
+  "https://www.deccanherald.com/technology/whatsapp-rolls-out-sim-binding-feature-ahead-of-dec-31-deadline-in-india-heres-how-to-activate-it-4259228",
+  "https://www.voiceofsikkim.com/whatsapp-sim-binding-rolls-out-in-india-ahead-of-december-31-deadline-heres-how-to-activate-it/",
+  "https://www.khaleejtimes.com/world/asia/whatsapp-resists-indias-sim-card-rule-for-messaging-apps-in-latest-regulatory-row",
+  "https://www.digit.in/news/general/whatsapp-vs-govt-centre-rejects-demands-to-limit-sim-binding-rules-to-select-users-check-details.html",
+  "https://www.businesstoday.in/world/story/standoff-at-petrapole-sheikh-hasina-lands-in-kolkata-500-party-leaders-set-to-cross-bangladesh-border-today-575817-2026-12-28",
+  "https://www.wionews.com/world/sheikh-hasina-in-kolkata-bangladesh-on-edge-army-deployed-in-jashore-benapole-area-1798422611673",
+  "https://www.thedailyjagran.com/world/sheikh-hasina-bangladesh-return-live-updates-petrapole-benapole-india-border-kolkata-dhaka-extradition-awami-league-bnp-security-lb-30000384",
+  "https://news24online.com/world/sheikh-hasina-bangladesh-return-live-petrapole-benapole-border-west-bengal-awami-league-bnp-tarique-rahman-exile-dhaka-india-latest/966517",
+  "https://www.devdiscourse.com/article/politics/4025156-parliament-passes-bill-extending-protection-from-punitive-action-for-delhi-slums-unauthorised-structures-till-2030",
+  "https://www.deccanchronicle.com/nation/current-affairs/delhi-unauthorised-structures-get-protection-till-2030-as-parliament-passes-bill-2016830",
+  "https://timesofindia.indiatimes.com/india/congress-seals-alliance-with-gfp-rgp-for-2027-goa-assembly-elections/articleshow/137084614.cms",
+  "https://www.indiatoday.in/elections/assembly/story/goa-assembly-elections-2027-congress-gfp-rgp-finalise-alliance-ptag-3069593-2026-12-27",
+  "https://www.ndtv.com/india-news/karnataka-cm-shivakumar-finalises-congress-alliance-with-goa-forward-party-revolutionary-goans-party-12518830",
+  "https://www.tribuneindia.com/news/india/bdesh-on-the-brink-as-hasina-eyes-return-via-petrapole-crossing-today/",
+  "https://scroll.in/latest/1097946/cricketer-mohammad-shami-joins-bjp-ally-rld-ahead-of-uttar-pradesh-polls",
+  "https://sports.ndtv.com/cricket/mohammed-shami-joins-rashtriya-lok-dal-days-after-meeting-pm-narendra-modi-sparks-election-speculation-12517943",
+  "https://timesofindia.indiatimes.com/india/mohammed-shami-likely-to-join-rld-during-jayant-chaudharys-visit-to-his-native-village/articleshow/137075097.cms"
+ ],
+ "photo_source": {
+  "page": "https://unsplash.com/photos/bNBl5cHclMA",
+  "image_url": "https://images.unsplash.com/photo-1632435499152-18838be77960?fm=jpg&q=85&w=3000",
+  "licence": "Unsplash License",
+  "author": "Mourizal Zativa",
+  "size": [
+   3000,
+   2000
+  ],
+  "subject": "a smartphone on a blue surface with the WhatsApp logo on its screen (published 23 Sep 2021)",
+  "faces": 0,
+  "viewed": true,
+  "framing": {
+   "ok": true,
+   "photo": "_work/2026-12-28-hourly-0756/desks/idlynews/frame_z/cover_source.png",
+   "focal": [
+    0.55,
+    0.537
+   ],
+   "zoom": 1.5,
+   "upscale": 0.78,
+   "faces": 0,
+   "note": "framing tool gave [0.5,0.431] z1.16; moved to [0.55,0.537] z1.5 so the WhatsApp logo sits above the headline block and the dated 'from FACEBOOK' splash text is cropped out (reviewer G2G3)"
+  }
+ }
+}
