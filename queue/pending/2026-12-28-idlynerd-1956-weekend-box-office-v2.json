@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-28-idlynerd-1956-weekend-box-office-v2",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "Weekend Box Office 24-27 Dec: Dune: Part Three passes Part Two's India run, 54% from IMAX; KING ₹162-170 cr net in 4 days, 2.9x Doomsday",
+  "headline": "Dune: Part Three Has Already Beaten Part Two's Whole India Run",
+  "caption": "Weekend Box Office, the Christmas weekend: Thursday 24 to Sunday 27 December. Every figure here is a trade tracker's estimate, not the producers' numbers, and the trackers differ.\n\nDune: Part Three has already made more in India than Dune: Part Two did in its whole run. Sacnilk puts Part Three at ₹40.23 crore net up to Sunday, against Part Two's lifetime ₹30.13 crore net; Koimoi has Part Three at ₹43.51 crore in 10 days, 44% ahead of Part Two. It passed Part Two's whole India run on 23 December (Sacnilk, The Week).\n\nMore than half of that money came from IMAX. Of Bollywood Hungama's ₹41.05 crore count, IMAX brought in ₹22.27 crore from just 2,114 of the film's 19,575 shows: by idly's maths, about ₹1.05 lakh per IMAX show against about ₹10,755 per show in other formats. Sacnilk's advance-sales split showed the same pattern before release: ₹9.27 crore from 759 IMAX shows against ₹3.23 crore from 3,580 regular 2D shows. IMAX seats cost more, so this is money per show, not people per show.\n\nShah Rukh Khan's KING made ₹169.55 crore net in India in its first four days by Sacnilk's estimate, and ₹161.96 crore by Bollywood Hungama's. On both counts, Sunday beat Saturday. Overseas, KING made about $13.4 million, roughly ₹125 crore, in its opening weekend (Bollywood Hungama, Sacnilk; Koimoi puts it at nearly $14 million), for a worldwide gross of ₹328.32 crore (Sacnilk) to ₹332.51 crore (Bollywood Hungama).\n\nOver the same four days, Avengers: Doomsday, in its second week, made ₹57.55 crore net in India (Sacnilk), or ₹56.38 crore (Bollywood Hungama). By idly's maths, KING earned about 2.9 times Doomsday's take on either count.\n\nDid you watch a film in IMAX this year?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, The Week\n\n#DunePartThree #KING #IMAX #BoxOffice #idlynerd",
+  "alt_text": "An official still from a Warner Bros. Pictures promo video for Dune: Part Three, under the headline \"Dune: Part Three Has Already Beaten Part Two's Whole India Run\".",
+  "sources": [
+    "Sacnilk",
+    "Bollywood Hungama",
+    "Koimoi",
+    "The Week"
+  ],
+  "detail_slides": [
+    {
+      "stat": "₹10 CR+",
+      "stat_label": "Dune: Part Three's Lead on Part Two's Run",
+      "bullets": [
+        "Sacnilk: ₹40.23 crore net to 27 Dec vs Part Two's ₹30.13 crore",
+        "Koimoi: ₹43.51 crore in 10 days, 44% ahead of Part Two",
+        "Part Three passed Part Two's whole India run on 23 Dec"
+      ],
+      "credit_line": "idly's comparison. India net, trade estimates. Sources: Sacnilk, Koimoi, The Week"
+    },
+    {
+      "stat": "54%",
+      "stat_label": "Of Dune's India Takings Came From IMAX",
+      "bullets": [
+        "Bollywood Hungama: ₹22.27 crore from 2,114 of 19,575 shows, 16-27 Dec",
+        "idly's maths: ₹1.05 lakh per IMAX show, ₹10,755 for other formats",
+        "Sacnilk pre-sales: 759 IMAX shows ₹9.27 crore; 3,580 2D shows ₹3.23 crore"
+      ],
+      "credit_line": "idly's maths. Sources: Bollywood Hungama, Sacnilk"
+    },
+    {
+      "stat": "₹162-170 CR",
+      "stat_label": "KING's India Net in Its First Four Days",
+      "bullets": [
+        "Sacnilk ₹169.55 crore; Bollywood Hungama ₹161.96 crore",
+        "Sunday 27 Dec: ₹36-38 crore by tracker, up on Saturday",
+        "KING overseas: about $13.4 million, roughly ₹125 crore"
+      ],
+      "credit_line": "Trade estimates, 24-27 Dec. Sources: Sacnilk, Bollywood Hungama, Koimoi"
+    },
+    {
+      "stat": "2.9x",
+      "stat_label": "KING vs Doomsday Over the Same Four Days",
+      "bullets": [
+        "Sacnilk: KING ₹169.55 crore, Avengers: Doomsday ₹57.55 crore",
+        "Same dates, 24-27 Dec: KING's days 1-4, Doomsday's days 8-11",
+        "Bollywood Hungama's counts also give 2.9x: ₹161.96 vs ₹56.38 crore"
+      ],
+      "credit_line": "idly's maths. India net, trade estimates. Sources: Sacnilk, Bollywood Hungama"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=TKiLsEVRPzc",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=JXOazY01qEI"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=l2Kih6LaPao"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=PaxCyyEp59M"
+      }
+    ]
+  },
+  "story": false,
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 1,
+      "keep": 1,
+      "reply": 2,
+      "original": 2,
+      "alone": 2,
+      "total": 12,
+      "notes": "send 1: trade numbers; KING and Doomsday fans saw totals today, the IMAX per-show angle is for film buffs, not a specific person who must see it today. keep 1: no price, date or deadline a reader acts on (the ₹881 IMAX average is context, not a buy price). hook 2 (borderline): a clear milestone, Part Three beat Part Two's whole India run in under two weeks, but no number on the cover. original 2: idly's Part Two comparison, per-show IMAX maths and the same-tracker KING/Doomsday ratio on both trackers. reply 2: yes/no about the reader's own year. read/alone 2: cover -> Dune vs Part Two -> IMAX -> KING -> KING vs Doomsday, every slide names its film; the switch to KING relies on the caption's Weekend Box Office line."
+    }
+  },
+  "notes": "idlynerd desk, hourly 1956 (Mon 28 Dec). v2 of 2026-12-28-idlynerd-1956-weekend-box-office (v1 rejected at framing: all three WB full trailers). Main cleared ONE v2 with official 16:9 WB TV spots: each ref checked 20:33 IST, oEmbed author_url https://www.youtube.com/@WarnerBros, 200x113 landscape player, /shorts/<id> 303 (not a Short). Copy unchanged from G2 PASS 202328 (G1 200948, G2G3 201917). Monday special Weekend Box Office.",
+  "created_at": "2026-12-28T20:33:46+05:30"
+}
