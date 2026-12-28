@@ -1,0 +1,95 @@
+{
+  "slug": "2026-12-28-idlynerd-0756-king-christmas-weekend",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "Weekend Box Office, Christmas weekend 24-27 Dec: KING ₹168.30 cr India net in 4 days, nearly 3x Doomsday's ₹57.55 cr over the same days",
+  "headline": "KING Earned Nearly Triple Doomsday's Take Over Christmas Weekend",
+  "caption": "Weekend Box Office, Thursday 24 to Sunday 27 December. All figures are trade-tracker estimates, not the producers' numbers, and the trackers differ.\n\nShah Rukh Khan's KING made ₹168.30 crore net in India over its first four days, Sacnilk estimates: ₹49.25 crore on Thursday, ₹45.75 crore on Friday, ₹36.55 crore on Saturday and ₹36.75 crore on Sunday. Bollywood Hungama's count is about ₹162 crore, with Sunday still provisional. Worldwide, KING has grossed ₹326.82 crore by Sacnilk's count (₹201.82 crore India gross, ₹125 crore overseas) and ₹313 crore by Bollywood Hungama's. Bollywood Hungama says more than ₹15 crore today, Monday, would signal a strong weekday run.\n\nAvengers: Doomsday, in its second week, made ₹57.55 crore net in India over the same four days, Sacnilk estimates, taking its 11-day India net to ₹476.50 crore; Bollywood Hungama had about ₹456 crore after 10 days. By idly's maths, KING earned about 2.9 times Doomsday's take over the Christmas weekend. The flip side: Doomsday's own first four days, 17 to 20 December, brought ₹357.65 crore net, about 2.1 times KING's.\n\nIn its fourth week, Shraddha Kapoor's Eetha has grossed ₹177.37 crore worldwide in 23 days (Koimoi, Bollywood Hungama).\n\nKING or Doomsday: which did you see in a cinema this Christmas?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, Times of India\n\n#KING #AvengersDoomsday #BoxOffice #Bollywood #idlynerd",
+  "alt_text": "An official still of KING from Red Chillies Entertainment, under the headline \"KING Earned Nearly Triple Doomsday's Take Over Christmas Weekend\". Slide 2: KING's India net, ₹168.30 crore from Thursday 24 to Sunday 27 December by Sacnilk (Bollywood Hungama about ₹162 crore), day by day, and Bollywood Hungama's ₹15 crore Monday mark. Slide 3: idly's maths, KING made 2.9 times Doomsday's India net over the same four days, though Doomsday's own first four days were 2.1 times KING's. Slide 4: KING's ₹326.82 crore worldwide gross in four days. Slide 5: Doomsday's ₹476.50 crore India net after 11 days, ₹23.50 crore short of ₹500 crore, and its ₹414-419 crore first week.",
+  "sources": [
+    "Sacnilk",
+    "Bollywood Hungama"
+  ],
+  "detail_slides": [
+    {
+      "stat": "₹168.30 CR",
+      "stat_label": "KING's India Net, Thursday 24 to Sunday 27 Dec",
+      "bullets": [
+        "Thu ₹49.25 cr, Fri ₹45.75 cr, Sat ₹36.55 cr, Sun ₹36.75 cr",
+        "Bollywood Hungama's count is lower: about ₹162 crore",
+        "Bollywood Hungama: ₹15 crore+ on Mon 28 Dec signals strong weekdays"
+      ],
+      "credit_line": "India net, trade estimates. Sources: Sacnilk, Bollywood Hungama"
+    },
+    {
+      "stat": "2.9x",
+      "stat_label": "KING Out-Earned Doomsday Over the Same Four Days",
+      "bullets": [
+        "KING, its 1st week: ₹168.30 crore India net, 24-27 Dec",
+        "Doomsday, its 2nd week: ₹57.55 crore India net, same days",
+        "Flip side: Doomsday's own first 4 days made 2.1x KING's"
+      ],
+      "credit_line": "idly's maths. India net, trade estimates. Sources: Sacnilk, Bollywood Hungama"
+    },
+    {
+      "stat": "₹326.82 CR",
+      "stat_label": "KING's Worldwide Gross in Four Days",
+      "bullets": [
+        "India gross ₹201.82 crore, overseas gross ₹125 crore",
+        "Bollywood Hungama's count: ₹313 crore worldwide gross",
+        "In cinemas in Hindi, Tamil and Telugu"
+      ],
+      "credit_line": "Worldwide gross, trade estimates. Sources: Sacnilk, Bollywood Hungama"
+    },
+    {
+      "stat": "₹476.50 CR",
+      "stat_label": "Doomsday's India Net After 11 Days",
+      "bullets": [
+        "₹23.50 crore short of ₹500 crore net, by idly's maths",
+        "Bollywood Hungama: about ₹456 crore after 10 days",
+        "First week, 17-23 Dec: ₹414-419 crore, by tracker"
+      ],
+      "credit_line": "India net, trade estimates. Sources: Sacnilk, Bollywood Hungama"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=BmDNNqG1mso",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=xvHl1ZcDTDQ"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=7lB4pRQ4Z0E"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=32pgUpqmZks"
+      },
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=dv3aIPY6nG0"
+      }
+    ]
+  },
+  "story": false,
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 1,
+      "reply": 2,
+      "original": 2,
+      "alone": 2,
+      "total": 13,
+      "notes": "keep: day-by-day nets with dates and BH's Monday 28 Dec mark are on slide 2, but box-office totals are not something a reader acts on or needs later: 1. hook: same-four-days ratio KING vs Doomsday, not a plain number. send: SRK and Marvel fans who argued all December whether KING could dent Doomsday. reply: one-word answer (KING/Doomsday/both) about the reader's own Christmas. original: idly's 2.9x / 2.1x / 23.50 maths slide."
+    }
+  },
+  "notes": "idlynerd desk, hourly 0756 (Mon 28 Dec). Monday special: Weekend Box Office. G1 080521 BUILD C1; G2G3 080850 FIX (Eetha bullet, BH attribution) -> G2 080953 PASS. Lane list: only Red Chillies uploads of 25-27 Dec never tried before; fan/crowd, BTS and song videos excluded. If every attempt fails framing or G4, nothing of KING ships (reviewer: no Doomsday fallback).",
+  "created_at": "2026-12-28T08:10:21+05:30"
+}
