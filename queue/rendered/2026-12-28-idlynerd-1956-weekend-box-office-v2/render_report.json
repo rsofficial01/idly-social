@@ -1,0 +1,186 @@
+{
+  "slug": "2026-12-28-idlynerd-1956-weekend-box-office-v2",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-28T15:04:25+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=TKiLsEVRPzc",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=TKiLsEVRPzc",
+    "source_url": "https://www.youtube.com/watch?v=TKiLsEVRPzc",
+    "image_url": "https://i.ytimg.com/vi/TKiLsEVRPzc/maxresdefault.jpg",
+    "credit": "Image: Warner Bros. Pictures (official video)",
+    "organisation": "Warner Bros. Pictures",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=TKiLsEVRPzc: author 'Warner Bros.' https://www.youtube.com/@WarnerBros, title 'Dune: Part Three | IMAX 70MM Tickets'",
+      "thumbnail https://i.ytimg.com/vi/TKiLsEVRPzc/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@WarnerBros",
+    "video_title": "Dune: Part Three | IMAX 70MM Tickets"
+  },
+  "faces": [],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      352.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [],
+    "logo_saliency": 0.23,
+    "notes": [
+      "0 face(s) detected"
+    ],
+    "faces_src": [],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 4 known items, 2 needing care (minister-sarathkumar-video-inquiry-2026: alleged, rs2500-full-cost: single_source); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Warner Bros. Pictures (official video)",
+      "idly's comparison. India net, trade estimates. Sources: Sacnilk, Koimoi, The Week",
+      "idly's maths. Sources: Bollywood Hungama, Sacnilk",
+      "Trade estimates, 24-27 Dec. Sources: Sacnilk, Bollywood Hungama, Koimoi",
+      "idly's maths. India net, trade estimates. Sources: Sacnilk, Bollywood Hungama"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 96,
+      "lines": 3,
+      "overflow": false,
+      "top": 962,
+      "credit_line": "Image: Warner Bros. Pictures (official video)",
+      "slug": "2026-12-28-idlynerd-1956-weekend-box-office-v2",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 240,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's comparison. India net, trade estimates. Sources: Sacnilk, Koimoi, The Week",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-28-idlynerd-1956-weekend-box-office-v2",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. Sources: Bollywood Hungama, Sacnilk",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-28-idlynerd-1956-weekend-box-office-v2",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 160,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Trade estimates, 24-27 Dec. Sources: Sacnilk, Bollywood Hungama, Koimoi",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-28-idlynerd-1956-weekend-box-office-v2",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. India net, trade estimates. Sources: Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-28-idlynerd-1956-weekend-box-office-v2",
+      "slide": 5,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "caption_final": "Weekend Box Office, the Christmas weekend: Thursday 24 to Sunday 27 December. Every figure here is a trade tracker's estimate, not the producers' numbers, and the trackers differ.\n\nDune: Part Three has already made more in India than Dune: Part Two did in its whole run. Sacnilk puts Part Three at ₹40.23 crore net up to Sunday, against Part Two's lifetime ₹30.13 crore net; Koimoi has Part Three at ₹43.51 crore in 10 days, 44% ahead of Part Two. It passed Part Two's whole India run on 23 December (Sacnilk, The Week).\n\nMore than half of that money came from IMAX. Of Bollywood Hungama's ₹41.05 crore count, IMAX brought in ₹22.27 crore from just 2,114 of the film's 19,575 shows: by idly's maths, about ₹1.05 lakh per IMAX show against about ₹10,755 per show in other formats. Sacnilk's advance-sales split showed the same pattern before release: ₹9.27 crore from 759 IMAX shows against ₹3.23 crore from 3,580 regular 2D shows. IMAX seats cost more, so this is money per show, not people per show.\n\nShah Rukh Khan's KING made ₹169.55 crore net in India in its first four days by Sacnilk's estimate, and ₹161.96 crore by Bollywood Hungama's. On both counts, Sunday beat Saturday. Overseas, KING made about $13.4 million, roughly ₹125 crore, in its opening weekend (Bollywood Hungama, Sacnilk; Koimoi puts it at nearly $14 million), for a worldwide gross of ₹328.32 crore (Sacnilk) to ₹332.51 crore (Bollywood Hungama).\n\nOver the same four days, Avengers: Doomsday, in its second week, made ₹57.55 crore net in India (Sacnilk), or ₹56.38 crore (Bollywood Hungama). By idly's maths, KING earned about 2.9 times Doomsday's take on either count.\n\nDid you watch a film in IMAX this year?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, The Week\n\n#DunePartThree #KING #IMAX #BoxOffice #idlynerd\n\nImage: Warner Bros. Pictures (official video)",
+  "story": {
+    "status": "off",
+    "reasons": [
+      "the spec says \"story\": false"
+    ],
+    "file": null
+  }
+}
