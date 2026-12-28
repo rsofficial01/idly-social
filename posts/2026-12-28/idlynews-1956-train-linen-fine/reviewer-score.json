@@ -1,0 +1,13 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 1,
+ "keep": 1,
+ "reply": 2,
+ "original": 2,
+ "alone": 2,
+ "notes": "send 1: the ₹2,000 and ₹3,000 fines were already reported by PTI on 26 Dec, so today's news is the introduction, and the forward is a joke to a friend rather than something someone must know today. keep 1: the fines are proposed, not in force, and the bill may go to a committee, so there is no date to keep. hook 2: a concrete ₹ stake on an everyday act, with 'New Bill' signalling status. original 2: idly's per-day maths (10,600+ a day in 2025 vs about 6,800 in 2022) from the RTI totals is on slide 4. reply 2: a number about the reader's own year.",
+ "layout": "PASS: all 4 slides opened at full size. The new cover (Unsplash, 4000 px, downscaled, sharp) is full-bleed with no letterbox or blur. It shows an Indian Railways AC bay with railway pillows and the bilingual bottle-holder sign, and the pillows sit clear of the logo and the headline block. The headline is white, 3 lines, one left edge. Slides 2-4: one left edge, nothing cut off or touching, source lines above the footer rule. Slide 4's 10,600+ stat and its 54-of-69 bullet are in place.",
+ "gate": "G4 PASS",
+ "total": 12
+}

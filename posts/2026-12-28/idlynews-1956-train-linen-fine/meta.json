@@ -1,0 +1,50 @@
+{
+ "account": "idlynews",
+ "slug": "idlynews-1956-train-linen-fine",
+ "headline": "New Bill: ₹2,000 Fine for Taking Train Linen Home",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none: a news carousel (cover + 3 detail slides); no special applies tonight",
+ "tags": [],
+ "tag_evidence": "",
+ "sources": [
+  "https://www.thehansindia.com/news/cities/new-delhi/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-1156105",
+  "https://www.millenniumpost.in/business/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-688444",
+  "https://swarajyamag.com/news-brief/indias-railways-amendment-bill-2026-proposes-2000-on-the-spot-fine-for-stealing-train-bedsheets-and-blankets",
+  "https://kashmirreader.com/2026/12/27/railway-bill-to-slap-rs-2000-fine-after-1-27-crore-bedsheets-towels-blankets-pillows-stolen-from-trains/",
+  "https://dailypioneer.com/india/railways-amendment-bill-introduced-in-rajya-sabha-amid-opposition-protest",
+  "https://www.orissapost.com/railways-amendment-bill-introduced-in-rajya-sabha/",
+  "https://particle.news/story/railways-amendment-bill-introduced-in-rajya-sabha-passage-deferred",
+  "https://www.vibesofindia.com/indian-railways-linen-theft-ac-coaches-rti-report/",
+  "https://timelinedaily.com/india/rs-104-crore-worth-of-blankets-pillows-towels-and-more-stolen-from-trains-in-4-years",
+  "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-28-lok-sabha-rajya-sabha-tribal-rights-railways-amendment-bill-debate-bjp-congress-nda-india-alliance-enn26122801155",
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288887"
+ ],
+ "photo_source": {
+  "page": "https://unsplash.com/photos/two-beds-inside-a-train-cabin-zsBEekyptsA",
+  "image_url": "https://images.unsplash.com/photo-1743947830163-27abdc527c1d?ixlib=rb-4.1.0&q=90&fm=jpg&w=4000",
+  "licence": "Unsplash License (free; not Unsplash+)",
+  "author": "Aryaman Agarwal (@captainthanda)",
+  "owner": "Aryaman Agarwal",
+  "size": [
+   4000,
+   2299
+  ],
+  "subject": "An Indian Railways AC coach bay: two lower berths with railway pillows (railway-marked covers) and folded railway blankets, curtained window, bilingual 'बोतल होल्डर / BOTTLE HOLDER' sign; no people. Published on Unsplash 6 Apr 2025, titled 'Train Sleeper Cabin'.",
+  "framing": {
+   "photo": "_work/2026-12-28-hourly-1956/desks/idlynews/frame_cabin/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.59,
+   "faces": 0
+  },
+  "credit": "Photo: Aryaman Agarwal / Unsplash",
+  "replaced": "krebsmaus07 / Commons CC BY 2.0 1024px Flickr copy (reviewer G3 FIX: soft); Commons original blocked by Wikimedia robot-policy 429 from this machine",
+  "viewed": true
+ },
+ "g4_packet": "202842-idlynews-G4"
+}

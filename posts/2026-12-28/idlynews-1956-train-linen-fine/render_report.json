@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Photo: Aryaman Agarwal / Unsplash",
+  "slug": "idlynews-1956-train-linen-fine",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-28/idlynews-1956-train-linen-fine/01.jpg",
+  "scale": 0.587
+ },
+ {
+  "stat": 272,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: PTI, Swarajya, Kashmir Reader",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-train-linen-fine",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-28/idlynews-1956-train-linen-fine/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 276,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: PTI, Millennium Post, Swarajya, The Pioneer",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-train-linen-fine",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-28/idlynews-1956-train-linen-fine/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 244,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: The Indian Express (RTI), Vibes of India, Kashmir Reader",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1956-train-linen-fine",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-28/idlynews-1956-train-linen-fine/04.jpg",
+  "scale": null
+ }
+]
