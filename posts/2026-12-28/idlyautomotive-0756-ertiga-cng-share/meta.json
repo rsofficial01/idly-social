@@ -1,0 +1,49 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-0756-ertiga-cng-share",
+ "headline": "3 Out of 4 Ertigas Sold in November Were CNG",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "tags": [],
+ "tag_evidence": "No tag: Maruti Suzuki's Instagram handle could not be confirmed on its own site in this run (the Ertiga page's HTML carries no Instagram link; footer links load by script).",
+ "sources": [
+  "https://www.rushlane.com/top-20-cng-cars-nov-2026-ertiga-brezza-nexon-aura-exter-12564002.html",
+  "https://www.autopunditz.com/post/cng-penetration-in-indian-cars-november-2026-hyundai-aura-leads-at-97-ertiga-at-77",
+  "https://www.aajtak.in/auto/news/story/best-selling-cng-cars-november-2026-ertiga-dzire-wagonr-punch-auam-dskc-2729635-2026-12-24",
+  "https://www.businesstoday.in/fuel-price/petrol-price-in-delhi-today",
+  "https://www.aajtak.in/fuel-price/petrol-price-in-new-delhi-today",
+  "https://www.businesstoday.in/fuel-price/cng-price-in-delhi-today",
+  "https://www.oneindia.com/business/delhi-cng-price-hike-cng-gets-3-89-kg-costlier-from-august-29-check-new-rates-in-delhi-ncr-8189997.html",
+  "https://www.marutisuzuki.com/ertiga",
+  "https://www.carwale.com/maruti-suzuki-cars/ertiga/",
+  "https://www.autocarindia.com/cars/maruti-suzuki/ertiga/1.5-cng-vxi-mt",
+  "https://www.v3cars.com/news/oct-2026-maruti-suzuki-ertiga-price-change",
+  "https://www.cars24.com/news/auto/maruti-suzuki-ertiga-price-hike-in-october-2026-up-to-rs-10000-costlier/"
+ ],
+ "photo_source": {
+  "page": "https://www.marutisuzuki.com/ertiga",
+  "image_url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:25689afa-3e3d-4980-913f-03f695a1a37f/as/Key-Visual_2000x1171.jpg?height=1171&width=2000",
+  "licence": "Official maker product image from Maruti Suzuki's own Ertiga page, used with credit for editorial coverage of the model's sales",
+  "author": "Maruti Suzuki",
+  "size": [
+   2000,
+   1171
+  ],
+  "subject": "Red Maruti Suzuki Ertiga, front three-quarter, on a stone terrace by a modern house (no people)",
+  "faces": 0,
+  "viewed": true,
+  "framing": {
+   "ok": true,
+   "photo": "_work/2026-12-28-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 1.35,
+   "faces": 0,
+   "note": "enlarged and sharpened; source pre-cropped to the 4:5 window x 790-1590, y 171-1171 of the 2000x1171 key visual (cropA.png, 800x1000) so the grille and ERTIGA plate sit higher in the frame; the whole front three-quarter and front wheel stay in, the cut falls at the front door"
+  }
+ }
+}

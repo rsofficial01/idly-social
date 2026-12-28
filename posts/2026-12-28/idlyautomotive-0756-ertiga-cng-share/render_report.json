@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: Maruti Suzuki",
+  "slug": "idlyautomotive-0756-ertiga-cng-share",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-28/idlyautomotive-0756-ertiga-cng-share/01.jpg",
+  "scale": 1.0
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "November dispatches. Sources: Rushlane, Autopunditz, Aaj Tak",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-ertiga-cng-share",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-28/idlyautomotive-0756-ertiga-cng-share/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 260,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "November dispatches. Sources: Rushlane, Autopunditz, Aaj Tak",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-ertiga-cng-share",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-28/idlyautomotive-0756-ertiga-cng-share/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 312,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Maruti Suzuki, CarWale, Business Today, Aaj Tak, V3Cars, Cars24",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyautomotive-0756-ertiga-cng-share",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-28/idlyautomotive-0756-ertiga-cng-share/04.jpg",
+  "scale": null
+ }
+]

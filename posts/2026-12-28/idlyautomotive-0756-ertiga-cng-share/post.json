@@ -1,0 +1,59 @@
+{
+  "acct": "idlyautomotive",
+  "slug": "idlyautomotive-0756-ertiga-cng-share",
+  "date": "28 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "Rushlane",
+    "Autopunditz",
+    "Aaj Tak"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "3 Out of 4 Ertigas Sold in November Were CNG",
+      "photo": "_work/2026-12-28-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+      "photo_credit": "Image: Maruti Suzuki",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "14,793",
+      "stat_label": "Ertiga CNGs Sold in November, Top in India",
+      "bullets": [
+        "Up 33% on November 2025's 11,109",
+        "It passed the Dzire CNG, down 17% to 12,434",
+        "77% of all 19,186 Ertigas; Hyundai Aura's CNG share: 97%"
+      ],
+      "credit_line": "November dispatches. Sources: Rushlane, Autopunditz, Aaj Tak"
+    },
+    {
+      "type": "detail",
+      "stat": "1,14,467",
+      "stat_label": "CNG Cars Sold in India in November",
+      "bullets": [
+        "Up 21% from 94,286 in November 2025",
+        "Maruti sold 2 in 3; Tata 17,686, Hyundai 11,773",
+        "In the 29 models offering CNG, 41% of sales were CNG"
+      ],
+      "credit_line": "November dispatches. Sources: Rushlane, Autopunditz, Aaj Tak"
+    },
+    {
+      "type": "detail",
+      "stat": "₹1,648",
+      "stat_label": "Ertiga CNG's Fuel Saving Every 1,000 Kilometres",
+      "bullets": [
+        "Petrol: ARAI-rated 20.51 km/l at Delhi's ₹102.12 a litre = ₹4,979",
+        "CNG: ARAI-rated 26.11 km/kg at Delhi's ₹86.98 a kg = ₹3,331",
+        "VXi CNG costs ₹98,500 more ex-showroom: about 60,000 km to recover"
+      ],
+      "credit_line": "idly's maths. Sources: Maruti Suzuki, CarWale, Business Today, Aaj Tak, V3Cars, Cars24"
+    }
+  ]
+}
