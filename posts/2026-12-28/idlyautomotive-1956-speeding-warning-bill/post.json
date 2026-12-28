@@ -1,0 +1,59 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-speeding-warning-bill",
+ "date": "28 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "PTI",
+  "Autocar Professional",
+  "DriveSpark"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Bill Tabled Today: 20% Over the Limit, Only a Warning",
+   "photo": "_work/2026-12-28-hourly-1956/desks/idlyautomotive/frame1/cover_source.png",
+   "photo_credit": "Photo: Karthick Gislen / Unsplash",
+   "focal": [
+    0.4963,
+    0.7454
+   ],
+   "zoom": 1.6
+  },
+  {
+   "type": "detail",
+   "stat": "20%",
+   "stat_label": "Over the Speed Limit: Only a Recorded Warning",
+   "bullets": [
+    "Motor Vehicles (Amendment) Bill introduced in Lok Sabha on 28 December",
+    "Today's Act: a car pays ₹1,000-2,000, with no warning band",
+    "Not law yet: Parliament still has to pass it"
+   ],
+   "credit_line": "Sources: PTI, Autocar Professional, MoRTH"
+  },
+  {
+   "type": "detail",
+   "stat": "₹1,000-2,000",
+   "stat_label": "Bill's Car Fine at 20-50% Over the Limit",
+   "bullets": [
+    "Bikes ₹500-1,000; trucks, buses ₹2,000-4,000; over 50%: doubled",
+    "Repeats: cars ₹3,000-6,000; licence impounded from the 3rd, not 2nd",
+    "The bill would also let authorities detain uninsured vehicles"
+   ],
+   "credit_line": "Sources: Autocar Professional, DriveSpark, PTI"
+  },
+  {
+   "type": "detail",
+   "stat": "120 KM/H",
+   "stat_label": "Bill's Warning-Only Ceiling Where the Limit Is 100",
+   "bullets": [
+    "A car above 120, up to 150 km/h: ₹1,000-2,000 fine",
+    "Above 150 km/h: doubled, so ₹2,000-4,000",
+    "On a 50 km/h city road, the warning band ends at 60"
+   ],
+   "credit_line": "idly's maths. Sources: PTI, Autocar Professional, DriveSpark"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 1,
+ "reply": 2,
+ "original": 2,
+ "alone": 2,
+ "notes": "keep 1: the ₹ bands and km/h ceilings are on slides, but they are a bill's proposal with no date in force and may change in committee, so this is unsettled (learnings: keep 1). send 2 (earned, not given): tabled today and the bands only surfaced this evening, it touches every driver rather than a narrow buyer, and the friend with expressway speed-camera challans is a specific person to forward it to tonight. If main sees the bands were already all over feeds by 20:30, cut send to 1 (total 12). hook 2: the stake is on the cover with 'Bill Tabled Today'. original 2: idly's worked km/h table on slide 4 plus the today-vs-bill line.",
+ "layout": "PASS: all 4 slides opened at full size. The cover is full-bleed (Unsplash 3000 px source downscaled, sharp, no letterbox or blur), the speed-limit sign is clear of the logo and the headline block, and the headline is white, 3 lines, one left edge, legible over the darkened leaves. The busy foliage under the headline is the weakest visual point but it reads at phone size. Slides 2-4: one left edge, nothing cut off or touching, source lines above the footer rule, no collisions (render_report). Slides 3 and 4 now name the bill.",
+ "gate": "G4 PASS",
+ "total": 13
+}

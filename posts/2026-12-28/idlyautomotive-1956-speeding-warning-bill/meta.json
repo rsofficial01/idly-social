@@ -1,0 +1,52 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-1956-speeding-warning-bill",
+ "headline": "Bill Tabled Today: 20% Over the Limit, Only a Warning",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "Monday 'Launches This Week' not built: no India launch with a maker-confirmed date 28 Dec-3 Jan, and only Mercedes GLE/GLS (7 Jan) in the first week of January",
+ "tags": [],
+ "tag_evidence": "Unsplash photographer (a person): no tag",
+ "sources": [
+  "https://thefederal.com/category/news/relief-for-motorists-tougher-appeal-rules-highlights-of-new-transport-bills-267754",
+  "https://www.orissapost.com/highways-motor-vehicles-amendment-bills-highlights-of-proposed-overhaul-of-road-transport-national-highway-laws/",
+  "https://www.autocarpro.in/news/centre-proposes-overhaul-of-traffic-enforcement-with-points-system-graded-speeding-penalties-136846",
+  "https://www.drivespark.com/four-wheelers/2026/motor-vehicles-amendment-bill-2026-proposesals-explained-088751.html",
+  "https://www.tribuneindia.com/news/driving-licence-reform/motor-vehicles-bill-2026-proposes-driving-licence-suspension-for-repeated-traffic-violations",
+  "https://newsable.asianetnews.com/business/nitin-gadkari-tables-motor-vehicles-amendment-bill-2026-in-lok-sabha-articleshow-0zkrthq",
+  "https://static.pib.gov.in/WriteReadData/userfiles/MVA.pdf"
+ ],
+ "photo_source": {
+  "page": "https://unsplash.com/photos/FJPTAb5DWRM",
+  "image_url": "https://images.unsplash.com/photo-1695910773367-901adc1b88bd?fm=jpg&q=90&w=3000",
+  "licence": "Unsplash License",
+  "author": "Karthick Gislen",
+  "owner": "Karthick Gislen",
+  "size": [
+   3000,
+   4824
+  ],
+  "subject": "Red-and-white 'GO SLOW SPEED 35 KMPH' speed-limit sign on a post among bushes and eucalyptus trees (Unsplash keywords: Ooty, Tamil Nadu, India); no people, no vehicles, no plates",
+  "faces": 0,
+  "viewed": true,
+  "local": "_work/2026-12-28-hourly-1956/desks/idlyautomotive/ooty_sign.jpg",
+  "framing": {
+   "photo": "_work/2026-12-28-hourly-1956/desks/idlyautomotive/frame1/cover_source.png",
+   "focal_suggested": [
+    0.5,
+    0.5
+   ],
+   "zoom_suggested": 1.0,
+   "upscale": 0.36,
+   "faces": 0,
+   "focal_used": [
+    0.4963,
+    0.7454
+   ],
+   "zoom_used": 1.6,
+   "why": "framing default put the sign at 62-76% of the frame, inside the headline block; zoom 1.6 with the crop moved down puts the sign at about y 300-716 of 1350 (clear of the logo band and the bottom 45%), still a 1875x2344 px source window (downscaled, no upscale)"
+  }
+ },
+ "g4_packet": "202011-idlyautomotive-G4"
+}
