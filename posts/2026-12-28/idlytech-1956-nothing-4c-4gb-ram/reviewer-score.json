@@ -1,0 +1,13 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 1,
+ "keep": 2,
+ "reply": 2,
+ "original": 2,
+ "alone": 2,
+ "notes": "send 1: Nothing fans saw the launch today, and a sub-₹25,000 buyer helping a family member is a narrow buyer, not a specific person forwarding it TODAY. read is a soft 2: the retailer-list bullet on slide 2 is the weakest line. hook 2: brand + price + spec shortfall is a clear stake, not a bare price or model code. original 2: the launch-price comparison with the (4a) (₹8,000 less, 75% of the price, half the RAM) is on slide 3 and labelled idly's maths.",
+ "layout": "PASS: all 4 slides opened at full size. The cover is full-bleed (Nothing render, no letterbox or blur), the lenses sit clear of the logo and headline, the headline is white, 3 lines, one left edge, no overlap, and the credit is vertical on the right edge. Slides 2-4: stat, label and bullets share one left edge, nothing is cut off or touching, source lines sit above the footer rule with no collision (render_report confirms). The top band on the detail slides is the house template, same as the 26 Dec post.",
+ "gate": "G4 PASS",
+ "total": 13
+}

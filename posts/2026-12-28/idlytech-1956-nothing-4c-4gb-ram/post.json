@@ -1,0 +1,62 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1956-nothing-4c-4gb-ram",
+ "date": "28 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Flipkart",
+  "Gizbot",
+  "Beebom",
+  "TalkAndroid",
+  "Digit",
+  "Nothing"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Nothing's ₹23,999 Phone Has 4GB RAM and an HD+ Screen",
+   "photo": "_work/2026-12-28-hourly-1956/desks/idlytech/frame1/cover_source.png",
+   "photo_credit": "Image: Nothing",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹23,999",
+   "stat_label": "Nothing's New Phone Goes on Sale 8 January",
+   "bullets": [
+    "₹21,999 with a ₹2,000 bank-card offer",
+    "Flipkart, Croma, Reliance Digital and Vijay Sales",
+    "Phone (4c): one variant, in black, white or blue"
+   ],
+   "credit_line": "Sources: Flipkart, Gizbot, Beebom, TalkAndroid"
+  },
+  {
+   "type": "detail",
+   "stat": "₹8,000",
+   "stat_label": "Less Than the Phone (4a) Cost at Launch",
+   "bullets": [
+    "Phone (4a), 5 March: ₹31,999 with 8GB RAM",
+    "Phone (4a): AMOLED screen and 50W charging",
+    "Phone (4c): 4GB RAM, HD+ LCD and 18W charging"
+   ],
+   "credit_line": "idly's maths. Sources: Beebom, Digit, Gizbot, Nothing"
+  },
+  {
+   "type": "detail",
+   "stat": "5,200mAh",
+   "stat_label": "What Nothing's New Phone Does Give You",
+   "bullets": [
+    "2 years of Android updates, 4 of security patches",
+    "120Hz screen, stereo speakers, 3.5mm headphone jack",
+    "microSD up to 2TB; no Glyph lights"
+   ],
+   "credit_line": "Sources: Nothing, Gizbot, Beebom"
+  }
+ ]
+}

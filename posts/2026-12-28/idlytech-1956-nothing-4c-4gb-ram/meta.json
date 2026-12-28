@@ -1,0 +1,48 @@
+{
+ "account": "idlytech",
+ "slug": "idlytech-1956-nothing-4c-4gb-ram",
+ "headline": "Nothing's ₹23,999 Phone Has 4GB RAM and an HD+ Screen",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "Not 'Launching This Week in India': the Phone (4c) is the only brand-confirmed India launch from 28 Dec to 3 Jan (next: Redmi Note 17 Aura 5 Jan, iQOO 16 / Xiaomi 18 Pro 7 Jan, Redmi A8 Pro 5G 11 Jan).",
+ "tags": [
+  "nothing"
+ ],
+ "tag_evidence": "Nothing's own India website footer (https://in.nothing.tech/) links https://www.instagram.com/nothing (checked 28 Dec 2026, 20:2x IST). Cover image is Nothing's own render.",
+ "sources": [
+  "https://in.nothing.tech/products/phone-4c",
+  "https://www.flipkart.com/nothing-phone-4c-white-128-gb/p/itm8a7954d604246",
+  "https://www.gizbot.com/mobile/news/nothing-phone-4c-launched-in-india-at-rs-23-999-check-price-specs-and-all-details-130709.html",
+  "https://gadgets.beebom.com/news/nothing-phone-4c-launched-in-india-key-specs-price-availability",
+  "https://www.talkandroid.com/545369-nothing-phone-4c-india-launch-price-specs/",
+  "https://gadgets.beebom.com/news/nothing-phone-4a-launched-in-india-key-specifications-price-availability",
+  "https://www.digit.in/news/mobile-phones/nothing-phone-4a-pro-and-phone-4a-launched-in-india-check-price-specs-availability-and-more.html",
+  "https://www.businesstoday.in/technology/news/story/nothing-phone-4a-phone-4a-pro-launched-in-india-price-starts-at-just-rs-31999-519280-2026-03-05"
+ ],
+ "photo_source": {
+  "page": "https://in.nothing.tech/products/phone-4c",
+  "image_url": "https://cdn.sanity.io/images/gtd4w1cq/production/a07e8560d83842e1f7b397a6e2704d0bb1d8d8bd-2000x2000.webp?fm=jpg&q=95",
+  "licence": "Maker's own official product image on its product page, credited 'Image: Nothing'",
+  "author": "Nothing",
+  "owner": "Nothing Technology Limited",
+  "size": [
+   2000,
+   2000
+  ],
+  "subject": "Rear of a white Nothing Phone (4c), low angle, close-up of the two-lens camera module and flash on a blue gradient; no people, no lettering, no watermark",
+  "viewed": true,
+  "framing": {
+   "tool": "pipeline.framing",
+   "photo": "_work/2026-12-28-hourly-1956/desks/idlytech/frame1/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.68,
+   "faces": 0
+  }
+ },
+ "g4_packet": "201501-idlytech-G4"
+}
