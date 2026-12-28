@@ -1,0 +1,61 @@
+{
+  "acct": "idlyhype",
+  "slug": "idlyhype-0756-p9000-india-first",
+  "date": "28 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "Superkicks",
+    "Nike",
+    "Sneaker Bar Detroit",
+    "Captain Creps",
+    "House of Heat"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Nike's New Dad Sneaker Reaches India Before the US",
+      "photo": "_work/2026-12-28-hourly-0756/desks/idlyhype/frame7/cover_source.png",
+      "photo_credit": "Image: Nike",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "₹10,995",
+      "stat_label": "What a P-9000 Costs at Superkicks in India",
+      "bullets": [
+        "Five colourways listed, men's and women's, at one price",
+        "Sizes were in stock when idly checked on 28 December",
+        "Nike says it's inspired by its Pegasus running line"
+      ],
+      "credit_line": "Sources: Superkicks (checked 28 Dec), Nike"
+    },
+    {
+      "type": "detail",
+      "stat": "1 JAN",
+      "stat_label": "When the First P-9000 Pairs Reach US Stores",
+      "bullets": [
+        "Due at select retailers: women's Black and Light Iron Ore",
+        "$115 in the US, before sales tax",
+        "More colourways are due in spring 2027"
+      ],
+      "credit_line": "Sources: Sneaker Bar Detroit, House of Heat, Captain Creps"
+    },
+    {
+      "type": "detail",
+      "stat": "₹300",
+      "stat_label": "P-9000: India's MRP vs US Price Before Tax",
+      "bullets": [
+        "$115 at the rupee's 24 Dec close of ₹93.00 = ₹10,695",
+        "India's ₹10,995 MRP includes GST; the US price excludes sales tax",
+        "The P-9000 is ₹1,300 more than a ₹9,695 P-6000"
+      ],
+      "credit_line": "idly's maths. Sources: Superkicks, Sneaker Bar Detroit, House of Heat, Deccan Herald, Free Press Journal"
+    }
+  ]
+}

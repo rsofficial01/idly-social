@@ -1,0 +1,67 @@
+{
+ "account": "idlyhype",
+ "slug": "idlyhype-0756-p9000-india-first",
+ "headline": "Nike's New Dad Sneaker Reaches India Before the US",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "monday_special": false,
+ "special": "Monday 'Drops This Week' not built: only one release this week (P-9000) had an India price; G1 reviewer approved a single-shoe story instead",
+ "tags": [],
+ "tag_evidence": "No tag: Nike's own Instagram handle was not confirmed on the product page used; skipped for time.",
+ "sources": [
+  "https://www.superkicks.in/products/nike-p-9000-black-white-particle-grey-volt",
+  "https://www.superkicks.in/products/nike-p-9000-black-metallic-silver-dark-grey",
+  "https://www.superkicks.in/products/nike-p-9000-lt-iron-ore-pencil-point-enigma-stone",
+  "https://www.superkicks.in/products/nike-p-9000-black-dark-grey-metallic-silver",
+  "https://www.superkicks.in/products/nike-p-9000-summit-white-black-lt-khaki-team-red",
+  "https://www.nike.com/sg/t/p-9000-mens-shoes-Og7yZU1f/IZ4752-004",
+  "https://sneakerbardetroit.com/nike-p-9000-release-date/",
+  "https://captaincreps.com/nikes-p-9000-keeps-the-p-6000s-best-trick-a-sensible-price/",
+  "https://houseofheat.co/nike/p-9000-retro-runner-releases",
+  "https://www.sneakerjagers.com/en/n/nike-p-9000-successor-p-6000/8317",
+  "https://www.highsnobiety.com/p/nike-p-9000-sneakers/",
+  "https://www.superkicks.in/products/nike-p-6000-grey-fog-newsprint-photon-dust",
+  "https://www.nike.com/in/t/p-6000-shoes-LWgdnudu",
+  "https://www.deccanherald.com/business/markets/rupee-falls-21-paise-to-close-at-9300-against-us-dollar-4266321",
+  "https://freepressjournal.in/business/rupee-sinks-21-paise-to-93-dollar-strength-casts-a-shadow-over-christmas-celebrations",
+  "https://www.dtnext.in/news/business/rupee-falls-21-paise-to-close-at-9300-against-us-dollar"
+ ],
+ "photo_source": {
+  "page": "https://www.nike.com/sg/t/p-9000-mens-shoes-Og7yZU1f/IZ4752-004",
+  "image_url": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/79eb84bc-4967-4ac5-a424-5170d6416e38/NIKE+P-9000.png",
+  "licence": "Nike's own official product imagery for the Nike P-9000 (IZ4752-004) on its own Singapore product page (brand imagery, editorial use), credited Image: Nike",
+  "author": "Nike",
+  "owner": "Nike",
+  "size": [
+   1728,
+   2160
+  ],
+  "subject": "Nike's studio close-up of the heel of a Nike P-9000 'Black/Particle Grey/Volt/White' (IZ4752-004): volt heel panel with 'P-9000' lettering, Cushlon midsole and outsole, on a light grey underlay; no people, no watermark",
+  "faces": 0,
+  "viewed": true,
+  "sha256": "6653590b165d8cda53d09277de982acc73b21e69439a1b364c9cad79b62b32dc",
+  "local": "_work/2026-12-28-hourly-0756/desks/idlyhype/p9_7.jpg",
+  "framing": {
+   "tool": "python3 -m pipeline.framing",
+   "photo": "_work/2026-12-28-hourly-0756/desks/idlyhype/frame7/cover_source.png",
+   "planned": {
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 0.62,
+    "faces": 0
+   },
+   "used": {
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "why": "full-frame close-up fills the 4:5 card with no empty band (G2G3 FIX 4); 'P-9000' lettering and heel Swoosh sit at about y 250-470 of 1350, clear of the logo and above the headline; the outsole runs under the headline gradient"
+  }
+ }
+}
