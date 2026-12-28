@@ -1,0 +1,209 @@
+{
+  "slug": "2026-12-28-idlynerd-0756-king-christmas-weekend",
+  "account": "idlynerd",
+  "rendered_at": "2026-12-28T02:42:10+00:00",
+  "resolver": "youtube_official",
+  "attempts": [
+    {
+      "resolver": "youtube_official",
+      "ref": "https://www.youtube.com/watch?v=BmDNNqG1mso",
+      "ok": true
+    }
+  ],
+  "source": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=BmDNNqG1mso",
+    "source_url": "https://www.youtube.com/watch?v=BmDNNqG1mso",
+    "image_url": "https://i.ytimg.com/vi/BmDNNqG1mso/maxresdefault.jpg",
+    "credit": "Image: Red Chillies Entertainment (official video)",
+    "organisation": "Red Chillies Entertainment",
+    "image_size": [
+      1280,
+      720
+    ],
+    "log": [
+      "oEmbed https://www.youtube.com/watch?v=BmDNNqG1mso: author 'Red Chillies Entertainment' https://www.youtube.com/@RedChilliesEntertainment, title 'Sau deshon mein badnaam, har sheher mein bas ek hi naam... KING! 👑'",
+      "thumbnail https://i.ytimg.com/vi/BmDNNqG1mso/maxresdefault.jpg (1280x720)"
+    ],
+    "channel": "https://www.youtube.com/@RedChilliesEntertainment",
+    "video_title": "Sau deshon mein badnaam, har sheher mein bas ek hi naam... KING! 👑"
+  },
+  "faces": [
+    [
+      552.9,
+      112.4,
+      72.0,
+      85.0,
+      0.918
+    ]
+  ],
+  "framing": {
+    "mode": "cover",
+    "focal": [
+      0.4601,
+      0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 1.875,
+    "crop": [
+      301.0,
+      0.0,
+      576.0,
+      720.0
+    ],
+    "band_top": null,
+    "band_height": null,
+    "faces_out": [
+      [
+        456,
+        192,
+        624,
+        389
+      ]
+    ],
+    "logo_saliency": 1.16,
+    "notes": [
+      "1 face(s) detected"
+    ],
+    "faces_src": [
+      [
+        552.9,
+        112.4,
+        72.0,
+        85.0,
+        0.918
+      ]
+    ],
+    "frame": "cover",
+    "out_h": 1350
+  },
+  "upscale": 1.875,
+  "checks": {
+    "caption_errors": [],
+    "caption_warnings": [
+      "baseline (tn): this caption touches 2 known items, 1 needing care (minister-sarathkumar-video-inquiry-2026: alleged); run: python3 -m pipeline.baseline check --region tn --file <caption file>"
+    ],
+    "jpeg": "ok",
+    "overflow": false,
+    "credit_lines": [
+      "Image: Red Chillies Entertainment (official video)",
+      "India net, trade estimates. Sources: Sacnilk, Bollywood Hungama",
+      "idly's maths. India net, trade estimates. Sources: Sacnilk, Bollywood Hungama",
+      "Worldwide gross, trade estimates. Sources: Sacnilk, Bollywood Hungama",
+      "India net, trade estimates. Sources: Sacnilk, Bollywood Hungama"
+    ],
+    "max_upscale": 2.0
+  },
+  "slides": [
+    {
+      "size": 84,
+      "lines": 3,
+      "overflow": false,
+      "top": 998,
+      "credit_line": "Image: Red Chillies Entertainment (official video)",
+      "slug": "2026-12-28-idlynerd-0756-king-christmas-weekend",
+      "slide": 1,
+      "type": "cover",
+      "scale": 1.0
+    },
+    {
+      "stat": 176,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "India net, trade estimates. Sources: Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-28-idlynerd-0756-king-christmas-weekend",
+      "slide": 2,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 320,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "idly's maths. India net, trade estimates. Sources: Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-28-idlynerd-0756-king-christmas-weekend",
+      "slide": 3,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 172,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "Worldwide gross, trade estimates. Sources: Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-28-idlynerd-0756-king-christmas-weekend",
+      "slide": 4,
+      "type": "detail",
+      "scale": null
+    },
+    {
+      "stat": 176,
+      "label": 54,
+      "bullet": 44,
+      "overflow": false,
+      "credit_line": "India net, trade estimates. Sources: Sacnilk, Bollywood Hungama",
+      "credit_injected": false,
+      "credit_collision": [],
+      "credit_truncated": false,
+      "credit_inside": true,
+      "credit_rect": [
+        72,
+        1180,
+        1008,
+        1200
+      ],
+      "slug": "2026-12-28-idlynerd-0756-king-christmas-weekend",
+      "slide": 5,
+      "type": "detail",
+      "scale": null
+    }
+  ],
+  "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "caption_final": "Weekend Box Office, Thursday 24 to Sunday 27 December. All figures are trade-tracker estimates, not the producers' numbers, and the trackers differ.\n\nShah Rukh Khan's KING made ₹168.30 crore net in India over its first four days, Sacnilk estimates: ₹49.25 crore on Thursday, ₹45.75 crore on Friday, ₹36.55 crore on Saturday and ₹36.75 crore on Sunday. Bollywood Hungama's count is about ₹162 crore, with Sunday still provisional. Worldwide, KING has grossed ₹326.82 crore by Sacnilk's count (₹201.82 crore India gross, ₹125 crore overseas) and ₹313 crore by Bollywood Hungama's. Bollywood Hungama says more than ₹15 crore today, Monday, would signal a strong weekday run.\n\nAvengers: Doomsday, in its second week, made ₹57.55 crore net in India over the same four days, Sacnilk estimates, taking its 11-day India net to ₹476.50 crore; Bollywood Hungama had about ₹456 crore after 10 days. By idly's maths, KING earned about 2.9 times Doomsday's take over the Christmas weekend. The flip side: Doomsday's own first four days, 17 to 20 December, brought ₹357.65 crore net, about 2.1 times KING's.\n\nIn its fourth week, Shraddha Kapoor's Eetha has grossed ₹177.37 crore worldwide in 23 days (Koimoi, Bollywood Hungama).\n\nKING or Doomsday: which did you see in a cinema this Christmas?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, Times of India\n\n#KING #AvengersDoomsday #BoxOffice #Bollywood #idlynerd\n\nImage: Red Chillies Entertainment (official video)",
+  "story": {
+    "status": "off",
+    "reasons": [
+      "the spec says \"story\": false"
+    ],
+    "file": null
+  }
+}

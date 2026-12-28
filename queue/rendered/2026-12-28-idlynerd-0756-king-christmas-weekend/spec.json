@@ -91,5 +91,14 @@
     }
   },
   "notes": "idlynerd desk, hourly 0756 (Mon 28 Dec). Monday special: Weekend Box Office. G1 080521 BUILD C1; G2G3 080850 FIX (Eetha bullet, BH attribution) -> G2 080953 PASS. Lane list: only Red Chillies uploads of 25-27 Dec never tried before; fan/crowd, BTS and song videos excluded. If every attempt fails framing or G4, nothing of KING ships (reviewer: no Doomsday fallback).",
-  "created_at": "2026-12-28T08:10:21+05:30"
+  "created_at": "2026-12-28T08:10:21+05:30",
+  "caption_final": "Weekend Box Office, Thursday 24 to Sunday 27 December. All figures are trade-tracker estimates, not the producers' numbers, and the trackers differ.\n\nShah Rukh Khan's KING made ₹168.30 crore net in India over its first four days, Sacnilk estimates: ₹49.25 crore on Thursday, ₹45.75 crore on Friday, ₹36.55 crore on Saturday and ₹36.75 crore on Sunday. Bollywood Hungama's count is about ₹162 crore, with Sunday still provisional. Worldwide, KING has grossed ₹326.82 crore by Sacnilk's count (₹201.82 crore India gross, ₹125 crore overseas) and ₹313 crore by Bollywood Hungama's. Bollywood Hungama says more than ₹15 crore today, Monday, would signal a strong weekday run.\n\nAvengers: Doomsday, in its second week, made ₹57.55 crore net in India over the same four days, Sacnilk estimates, taking its 11-day India net to ₹476.50 crore; Bollywood Hungama had about ₹456 crore after 10 days. By idly's maths, KING earned about 2.9 times Doomsday's take over the Christmas weekend. The flip side: Doomsday's own first four days, 17 to 20 December, brought ₹357.65 crore net, about 2.1 times KING's.\n\nIn its fourth week, Shraddha Kapoor's Eetha has grossed ₹177.37 crore worldwide in 23 days (Koimoi, Bollywood Hungama).\n\nKING or Doomsday: which did you see in a cinema this Christmas?\n\nSources: Sacnilk, Bollywood Hungama, Koimoi, Times of India\n\n#KING #AvengersDoomsday #BoxOffice #Bollywood #idlynerd\n\nImage: Red Chillies Entertainment (official video)",
+  "image_credit": "Image: Red Chillies Entertainment (official video)",
+  "lane": {
+    "spec_sha256": "6653c16eac69ac1dfd4c982c3c80a08374b402724690b62fc0e99853dffa8542",
+    "rendered_at": "2026-12-28T02:42:10+00:00",
+    "resolver": "youtube_official",
+    "source_url": "https://www.youtube.com/watch?v=BmDNNqG1mso",
+    "image_url": "https://i.ytimg.com/vi/BmDNNqG1mso/maxresdefault.jpg"
+  }
 }
