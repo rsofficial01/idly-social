@@ -1,0 +1,59 @@
+{
+  "acct": "idlynerd",
+  "slug": "idlynerd-0756-free-fire-tops-bgmi",
+  "date": "28 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "AppBrain",
+    "Inven Global",
+    "TechCrunch"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Two Free Fires Now Out-Rank BGMI on Google Play India",
+      "photo": "_work/2026-12-28-hourly-0756/desks/idlynerd/r2/frame/cover_source.png",
+      "photo_credit": "Image: Garena (Free Fire)",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "NO. 3",
+      "stat_label": "BGMI's Rank in Google Play India's Top-Grossing Games",
+      "bullets": [
+        "On 27 Dec: Free Fire MAX 1st, Free Fire India 2nd",
+        "Free Fire India, out 28 Oct, traded No. 2 with BGMI",
+        "Free Fire India was back at No. 2 from 22 Dec"
+      ],
+      "credit_line": "Google Play top-grossing games, India. Sources: AppBrain, Inven Global"
+    },
+    {
+      "type": "detail",
+      "stat": "NO. 1",
+      "stat_label": "Free Fire India's Rank in Top Free Games",
+      "bullets": [
+        "BGMI Air 8th, Free Fire MAX 20th, BGMI 78th, on 27 Dec",
+        "Free Fire India's Play Store count: 5 crore+ downloads in 61 days",
+        "BGMI shows 10 crore+, Free Fire MAX 50 crore+"
+      ],
+      "credit_line": "Sources: AppBrain, Inven Global, Google Play listings (28 Dec)"
+    },
+    {
+      "type": "detail",
+      "stat": "3.7x",
+      "stat_label": "Free Fire Series vs BGMI Monthly Players, June",
+      "bullets": [
+        "Free Fire series about 7.74 crore; BGMI about 2.08 crore",
+        "Sensor Tower's estimate, made before Free Fire India launched",
+        "Original Free Fire was blocked in Feb 2022, with 53 other apps"
+      ],
+      "credit_line": "idly's maths. Sources: TechCrunch, Inven Global (Sensor Tower data)"
+    }
+  ]
+}

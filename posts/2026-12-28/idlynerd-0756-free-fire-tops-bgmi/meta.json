@@ -1,0 +1,47 @@
+{
+ "account": "idlynerd",
+ "slug": "idlynerd-0756-free-fire-tops-bgmi",
+ "headline": "Two Free Fires Now Out-Rank BGMI on Google Play India",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "tags": [],
+ "tag_evidence": "",
+ "sources": [
+  "https://www.appbrain.com/stats/google-play-rankings/top_grossing/game/in",
+  "https://www.appbrain.com/stats/google-play-rankings/top_free/game/in",
+  "https://www.invenglobal.com/articles/30465/bgmi-ranks-no-3-by-revenue-on-google-play-in-india",
+  "https://techcrunch.com/2026/10/28/free-fire-returns-to-india-as-garena-launches-localized-version-four-years-after-ban/",
+  "https://play.google.com/store/apps/details?id=com.garena.game.ffi",
+  "https://play.google.com/store/apps/details?id=com.pubg.imobile",
+  "https://play.google.com/store/apps/details?id=com.dts.freefiremax",
+  "https://www.business-standard.com/s/2gA9Fgr",
+  "https://gadgets.beebom.com/news/free-fire-india-launches-android-ios-with-diwali-events-parental-controls"
+ ],
+ "photo_source": {
+  "page": "https://ff.garena.com/en/",
+  "image_url": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/2ba317bc4e183644994ee9e2309e626d.jpg",
+  "licence": "Official publisher key art (Free Fire 'Winterlands: Before Dawn' event, 16 Dec 2026) from Garena's own Free Fire website, used with credit for editorial coverage of the game. The same artwork is Screenshot 1 of Free Fire India's Google Play listing (with the Free Fire India logo).",
+  "author": "Garena",
+  "size": [
+   1920,
+   1080
+  ],
+  "subject": "Free Fire key art: the game's fictional character Kelly (illustrated 3D game character, not a real person) running through snow by a crystal ice castle; no text in this version (the text-free banner)",
+  "faces": 1,
+  "faces_note": "dl.py --allow-faces: YuNet finds the illustrated character Kelly's face; no real person in the image",
+  "viewed": true,
+  "framing": {
+   "ok": true,
+   "photo": "_work/2026-12-28-hourly-0756/desks/idlynerd/r2/frame/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 1.25,
+   "faces": 1,
+   "note": "enlarged and sharpened"
+  }
+ }
+}
