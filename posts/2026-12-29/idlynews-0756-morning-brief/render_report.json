@@ -1,0 +1,168 @@
+[
+ {
+  "size": 94,
+  "lines": 3,
+  "overflow": false,
+  "top": 968,
+  "credit_line": "Photo: Rahul Ranjan / Unsplash",
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-29/idlynews-0756-morning-brief/01.jpg",
+  "scale": 0.844
+ },
+ {
+  "stat": 200,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Hindustan Times, Deccan Herald (PTI), The Hans India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynews-0756-morning-brief/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "As of Monday. Sources: Hindustan Times, ThePrint (PTI)",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynews-0756-morning-brief/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: The Hindu, Greater Kashmir, Indian Express, The Statesman, Deccan Herald",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynews-0756-morning-brief/04.jpg",
+  "scale": null
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Indian Express, Hindustan Times, The Hindu",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 5,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynews-0756-morning-brief/05.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Hindustan Times, Indian Express, India.com",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 6,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynews-0756-morning-brief/06.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Rajya Sabha reply, 28 Dec; idly's maths. Sources: Deccan Herald, The Wire",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 7,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynews-0756-morning-brief/07.jpg",
+  "scale": null
+ },
+ {
+  "stat": 232,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "10 am New York time. Sources: The Hindu, ANI, Hindustan Times",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-0756-morning-brief",
+  "slide": 8,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynews-0756-morning-brief/08.jpg",
+  "scale": null
+ }
+]

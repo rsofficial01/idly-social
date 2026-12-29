@@ -1,0 +1,74 @@
+{
+ "account": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "headline": "Avalanche Alert in Five Uttarakhand Districts Till 5 PM Tuesday",
+ "story_id": null,
+ "idly_article": false,
+ "format": "brief",
+ "special": "morning-brief",
+ "tags": [],
+ "tag_evidence": "no tag: Unsplash photo by an individual photographer; no brand or official handle is the image owner",
+ "sources": [
+  "https://www.hindustantimes.com/india-news/orange-alert-issued-for-avalanches-in-5-uttarakhand-districts-till-tuesday-evening-101798471295655.html",
+  "https://deccanherald.com/india/6-more-bodies-taken-out-in-avalanche-hit-jammu-kashmir-as-flights-resume-delhi-records-seasons-coldest-day-4270541",
+  "https://www.thehansindia.com/news/national/orange-alert-for-avalanches-issued-for-five-districts-of-uttarakhand-1156912",
+  "https://www.hindustantimes.com/india-news/himachal-cold-wave-schools-shut-in-parts-of-chamba-lahaul-spiti-over-200-roads-blocked-101798467038684.html",
+  "https://theprint.in/india/snowfall-disrupts-normal-life-in-himachal-over-200-roads-schools-shut-in-many-parts/3138593/",
+  "https://www.hindustantimes.com/india-news/cold-wave-dense-fog-to-follow-himalayan-snowfall-northwest-india-braces-for-chilly-new-year-101798455391224.html",
+  "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
+  "https://www.greaterkashmir.com/kashmir/4-army-personnel-dead-in-machil-avalanche-12958366",
+  "https://indianexpress.com/article/india/srinagar-airport-signals-flight-resumption-snowfall-batters-kashmir-dead-11023885/",
+  "https://www.thestatesman.com/india/mata-vaishno-devi-yatra-resumes-after-3-day-suspension-thousands-of-devotees-head-to-shrine-1503679548.html",
+  "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-border-return-india-extradition-11024768/",
+  "https://www.hindustantimes.com/india-news/sheikh-hasina-acted-on-her-own-says-india-after-border-turn-back-cites-legitimate-precautions-101798449991340.html",
+  "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+  "https://www.hindustantimes.com/india-news/7-killed-in-gunfire-in-manipur-s-kamjong-district-says-police-official-101798471194134.html",
+  "https://indianexpress.com/article/india/seven-naga-men-killed-as-suspected-militants-ambush-vehicles-in-manipur-11024696/",
+  "https://www.india.com/news/india/manipur-7-nagas-killed-in-suspected-militant-ambush-in-kamjong-district-kamjong-chatric-road-second-deadly-attack-in-five-days-on-kuki-8557613/",
+  "https://www.deccanherald.com/india/govt-says-18-airports-under-udan-do-not-have-scheduled-flights-now-4269961",
+  "https://m.thewire.in/article/travel/18-udan-airports-have-no-scheduled-flights-after-subsidies-end-govt-tells-rajya-sabha",
+  "https://www.hindustantimes.com/india-news/no-scheduled-flights-at-18-udan-airports-191-rcs-routes-discontinued-after-3-yr-tenure-aviation-minister-tells-rajya-sabha-101798508838049.html",
+  "https://www.hindustantimes.com/india-news/deeply-concerning-india-urges-restrain-and-dialogue-in-first-reaction-to-us-strikes-in-cuba-101798465212880.html",
+  "https://indianexpress.com/article/india/india-calls-for-restraint-dialogue-after-us-strikes-cuba-havana-port-mea-11024523/",
+  "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+  "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+  "https://newsable.asianetnews.com/world/un-security-council-sets-emergency-meeting-after-us-military-strikes-articleshow-akbuho5",
+  "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+ ],
+ "photo_source": {
+  "page": "https://unsplash.com/photos/snow-covered-mountain-under-blue-sky-during-daytime-zYpfHpdV7q8",
+  "image_url": "https://images.unsplash.com/photo-1623727705498-51a6a4154384?fm=jpg&q=85&w=3000",
+  "licence": "Unsplash License",
+  "author": "Rahul Ranjan (@rhlr)",
+  "owner": "Rahul Ranjan",
+  "size": [
+   3000,
+   2000
+  ],
+  "subject": "snow-covered Himalayan peaks and pine slopes seen from Auli, Chamoli district, Uttarakhand (Unsplash location tag: Auli, Uttarakhand, India; published 15 Jun 2021); no people",
+  "faces": 0,
+  "viewed": true,
+  "credit": "Photo: Rahul Ranjan / Unsplash",
+  "framing": {
+   "ok": true,
+   "photo": "_work/2026-12-29-hourly-0756/desks/idlynews/frame_auli/cover_source.png",
+   "tool": {
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "upscale": 0.68,
+    "faces": 0
+   },
+   "used": {
+    "focal": [
+     0.47,
+     0.6
+    ],
+    "zoom": 1.25
+   },
+   "note": "moved focal down and zoomed 1.25x so the peaks sit in the upper-middle band, clear of the logo and the headline block"
+  }
+ }
+}

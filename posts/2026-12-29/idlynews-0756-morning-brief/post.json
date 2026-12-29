@@ -1,0 +1,113 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "29 Dec 2026",
+ "format": "brief",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Hindustan Times",
+  "Deccan Herald",
+  "The Hans India",
+  "ThePrint",
+  "The Hindu",
+  "Greater Kashmir",
+  "Indian Express",
+  "The Statesman",
+  "India.com",
+  "The Wire",
+  "ANI",
+  "Al Jazeera"
+ ],
+ "case_ok": [],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Avalanche Alert in Five Uttarakhand Districts Till 5 PM Tuesday",
+   "photo": "_work/2026-12-29-hourly-0756/desks/idlynews/frame_auli/cover_source.png",
+   "photo_credit": "Photo: Rahul Ranjan / Unsplash",
+   "focal": [
+    0.47,
+    0.6
+   ],
+   "zoom": 1.25
+  },
+  {
+   "type": "detail",
+   "stat": "5 PM TUE",
+   "stat_label": "Uttarakhand Avalanche Alert Above 2,900 Metres",
+   "bullets": [
+    "Uttarkashi, Chamoli, Rudraprayag, Pithoragarh, Bageshwar: areas above 2,900 m",
+    "Orange alert from DGRE, valid 5 PM Monday to 5 PM Tuesday",
+    "State asks tourists to avoid unnecessary high-altitude travel"
+   ],
+   "credit_line": "Sources: Hindustan Times, Deccan Herald (PTI), The Hans India"
+  },
+  {
+   "type": "detail",
+   "stat": "201",
+   "stat_label": "Roads Blocked in Himachal; 154 in Lahaul-Spiti",
+   "bullets": [
+    "That's about 3 in every 4 blocked roads, by idly's maths",
+    "Shut: Rohtang Pass-Darchu and Losar-Gramphu national highways",
+    "IMD: a fresh western disturbance is likely from 2 January"
+   ],
+   "credit_line": "As of Monday. Sources: Hindustan Times, ThePrint (PTI)"
+  },
+  {
+   "type": "detail",
+   "stat": "4",
+   "stat_label": "Soldiers Killed in Kupwara Avalanche, Army Says",
+   "bullets": [
+    "Avalanche hit an Army post in Machil sector, near the LoC",
+    "Vaishno Devi yatra resumed Monday after a three-day halt",
+    "Srinagar flights resumed Monday after three days of cancellations"
+   ],
+   "credit_line": "Sources: The Hindu, Greater Kashmir, Indian Express, The Statesman, Deccan Herald"
+  },
+  {
+   "type": "detail",
+   "stat": "28 DEC",
+   "stat_label": "Bangladesh Denies Hasina Entry at Petrapole Border",
+   "bullets": [
+    "Dhaka says she can return only through extradition",
+    "She sought to return of her own will, Indian sources say",
+    "Hasina says she will try again"
+   ],
+   "credit_line": "Sources: Indian Express, Hindustan Times, The Hindu"
+  },
+  {
+   "type": "detail",
+   "stat": "7",
+   "stat_label": "Killed in Ambush in Manipur's Kamjong District",
+   "bullets": [
+    "Two vehicles fired on Monday evening; two injured, police say",
+    "The dead are from the Naga community, officials say",
+    "No group had claimed the attack at the time of reporting"
+   ],
+   "credit_line": "Sources: Hindustan Times, Indian Express, India.com"
+  },
+  {
+   "type": "detail",
+   "stat": "18",
+   "stat_label": "UDAN Airports With No Scheduled Flights Now",
+   "bullets": [
+    "₹707.91 crore spent on 16 of them: about ₹44 crore each",
+    "Six are in UP; others include Pakyong, Pathankot, Bathinda, Bidar",
+    "191 UDAN routes stopped after their 3-year subsidy ended"
+   ],
+   "credit_line": "Rajya Sabha reply, 28 Dec; idly's maths. Sources: Deccan Herald, The Wire"
+  },
+  {
+   "type": "detail",
+   "stat": "8:30 PM",
+   "stat_label": "IST, 29 Dec: UN Security Council on Cuba",
+   "bullets": [
+    "US strikes hit a naval shipyard in Havana on Monday",
+    "Cuba has cut diplomatic ties with the US",
+    "India's MEA: 'deeply concerning'; it urges restraint and dialogue"
+   ],
+   "credit_line": "10 am New York time. Sources: The Hindu, ANI, Hindustan Times"
+  }
+ ]
+}
