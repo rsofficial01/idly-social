@@ -1,0 +1,61 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1956-crypto-tax-stays",
+ "date": "29 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "The Tribune (ANI)",
+  "Inc42",
+  "TokenPost",
+  "ThePrint",
+  "Business Today"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Centre: No Crypto Rulebook. Your 2026 Trades Still Go to the Taxman",
+   "photo": "_work/2026-12-29-hourly-1956/desks/idlytech/frame_titus/cover_source.png",
+   "photo_credit": "Photo: Jen Titus / Unsplash",
+   "focal": [
+    0.407,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "31 May 2027",
+   "stat_label": "Exchanges' First Yearly Report of Users' Trades Due",
+   "bullets": [
+    "Each user's 2026 trades go to the tax department",
+    "Crypto filers: 1.75 to 6.92 lakh in two years",
+    "Crypto tax recovered: ₹1 per ₹204 demanded since 2022-23"
+   ],
+   "credit_line": "idly's maths. Sources: Finance Committee report via ThePrint, Nation Press; Taxguru; The Tribune"
+  },
+  {
+   "type": "detail",
+   "stat": "29 Dec",
+   "stat_label": "What the Finance Ministry Told the Rajya Sabha",
+   "bullets": [
+    "No plan for a full rulebook for exchanges",
+    "Crypto, stablecoins included, stays unregulated in India",
+    "Same day, a House panel sought a tax-impact study"
+   ],
+   "credit_line": "Sources: MoS Finance's written reply via ANI/The Tribune, Inc42; House panel via ThePrint, Nation Press"
+  },
+  {
+   "type": "detail",
+   "stat": "₹31,200",
+   "stat_label": "Tax on a ₹1 Lakh Crypto Profit",
+   "bullets": [
+    "30% tax unchanged, the reply says; plus 4% cess",
+    "1% TDS on the sale value, even at a loss",
+    "Extra TDS is refunded; losses can't offset other income"
+   ],
+   "credit_line": "idly's maths. Sources: MoS Finance's reply via ANI/The Tribune; Business Today, Cointelegraph, Angel One"
+  }
+ ]
+}

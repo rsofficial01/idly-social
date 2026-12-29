@@ -1,0 +1,11 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 2,
+ "reply": 1,
+ "original": 2,
+ "alone": 2,
+ "total": 13,
+ "notes": "per-check MIN of desk (13) and reviewer (13). desk: v2 (cover leads with the exchanges' reporting of 2026 trades). reply 1: one-word answer but about the reader's year, not week, and a tax post makes public answers less likely. send 2 but borderline: crypto traders are a defined group, though 'your 2026 trades still go to the taxman' plus the 31 May 2027 date is what a trader forwards to trading friends today. hook 2: stake on the cover, attributed. | reviewer: v2 lifts send to 2: the cover now carries a reason a crypto-trading friend gets forwarded this today ('Your 2026 Trades Still Go to the Taxman', with 31 May 2027 on slide 2), sourced to ThePrint/Taxguru/Tribune/Business Today. reply stays 1: 'Did you buy or sell any crypto in 2026?' is about the reader's year, not week, and few will answer it publicly under a tax-tracking post. hook 2 (direct personal stake), read 2 (cover -> reporting -> reply -> tax maths in order), keep 2 (31 May 2027, ₹31,200 worked example, TDS refund rule), original 2 (idly's ₹31,200 and ₹1-per-₹204 maths, reply + House panel synthesis), alone 2."
+}

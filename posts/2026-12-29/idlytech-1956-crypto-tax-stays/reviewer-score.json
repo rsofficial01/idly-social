@@ -1,0 +1,11 @@
+{
+ "hook": 2,
+ "read": 2,
+ "send": 2,
+ "keep": 2,
+ "reply": 1,
+ "original": 2,
+ "alone": 2,
+ "total": 13,
+ "notes": "v2 lifts send to 2: the cover now carries a reason a crypto-trading friend gets forwarded this today ('Your 2026 Trades Still Go to the Taxman', with 31 May 2027 on slide 2), sourced to ThePrint/Taxguru/Tribune/Business Today. reply stays 1: 'Did you buy or sell any crypto in 2026?' is about the reader's year, not week, and few will answer it publicly under a tax-tracking post. hook 2 (direct personal stake), read 2 (cover -> reporting -> reply -> tax maths in order), keep 2 (31 May 2027, ₹31,200 worked example, TDS refund rule), original 2 (idly's ₹31,200 and ₹1-per-₹204 maths, reply + House panel synthesis), alone 2."
+}

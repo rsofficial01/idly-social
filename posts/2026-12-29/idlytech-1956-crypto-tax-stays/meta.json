@@ -1,0 +1,128 @@
+{
+ "account": "idlytech",
+ "slug": "idlytech-1956-crypto-tax-stays",
+ "headline": "Centre: No Crypto Rulebook. Your 2026 Trades Still Go to the Taxman",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none: news carousel (cover + 3 detail slides); no special today",
+ "tags": [],
+ "tag_evidence": "No tag: the cover is an Unsplash photo by an independent photographer (Jen Titus), not a brand/maker image; no people.",
+ "sources": [
+  "https://www.tribuneindia.com/news/business/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges",
+  "https://www.aninews.in/news/business/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges20261229145842/",
+  "https://inc42.com/buzz/centre-says-no-plans-to-introduce-regulatory-framework-for-cryptocurrency/",
+  "https://inshorts.com/en/news/govt-has-no-plans-for-comprehensive-crypto-regulation-in-india-1798544885441",
+  "https://www.tokenpost.com/news/regulation/83466",
+  "https://www.tradingview.com/news/financemagnates:f91df28e0094b:0-india-keeps-crypto-unregulated-retains-existing-30-tax-regime/",
+  "https://theprint.in/tech/demand-raised-for-rs-287-cr-but-only-rs-1-4-cr-recovered-in-crypto-tax-evasion-says-house-panel/3139370/",
+  "https://www.nationpress.com/business/house-panel-says-no-to-crypto-legalisation",
+  "https://www.businesstoday.in/union-budget/story/union-budget-2027-will-indias-1-crypto-tds-stay-nearly-fourfold-rise-in-tax-disclosures-offers-a-clue-576265-2026-12-29",
+  "https://taxguru.in/finance/indian-bitcoin-investors-track-tighter-crypto-reporting-section-509.html",
+  "https://www.businesstoday.in/personal-finance/tax/story/for-every-rs-100-lost-in-crypto-you-still-owe-rs-30-in-tax-why-you-pay-30-tax-even-on-crypto-losses-497146-2025-10-07",
+  "https://cointelegraph.com/learn/articles/crypto-tax-in-india",
+  "https://www.angelone.in/news/taxation/crypto-tax-refund-on-excess-tds-what-investors-should-check-before-itr-filing",
+  "https://www.cryptact.com/en/blog/194-s-tds-on-crypto-thresholds-who-deducts-and-how-to-claim-credit-in-india-ay-2026-27"
+ ],
+ "facts": {
+  "MoS Finance Pankaj Chaudhary, written Rajya Sabha reply, Tue 29 Dec 2026: no plans for a comprehensive regulatory framework for crypto exchanges/VDASPs": [
+   "https://www.tribuneindia.com/news/business/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges",
+   "https://inc42.com/buzz/centre-says-no-plans-to-introduce-regulatory-framework-for-cryptocurrency/",
+   "https://inshorts.com/en/news/govt-has-no-plans-for-comprehensive-crypto-regulation-in-india-1798544885441"
+  ],
+  "Crypto assets including stablecoins are unregulated in India": [
+   "https://www.tribuneindia.com/news/business/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges",
+   "https://www.tradingview.com/news/financemagnates:f91df28e0094b:0-india-keeps-crypto-unregulated-retains-existing-30-tax-regime/",
+   "https://www.tokenpost.com/news/regulation/83466"
+  ],
+  "Brought under PMLA AML/CFT rules by notification of 7 March 2023": [
+   "https://www.tribuneindia.com/news/business/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges",
+   "https://www.tokenpost.com/news/regulation/83466"
+  ],
+  "Exchanges serving Indian users must register with FIU-IND": [
+   "https://www.tokenpost.com/news/regulation/83466",
+   "https://www.tradingview.com/news/financemagnates:f91df28e0094b:0-india-keeps-crypto-unregulated-retains-existing-30-tax-regime/"
+  ],
+  "30% tax on VDA gains and 1% TDS stay": [
+   "https://www.tribuneindia.com/news/business/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges",
+   "https://inc42.com/buzz/centre-says-no-plans-to-introduce-regulatory-framework-for-cryptocurrency/",
+   "https://www.tokenpost.com/news/regulation/83466"
+  ],
+  "1% TDS is on the transaction value (consideration), deducted even on a loss": [
+   "https://www.tradingview.com/news/financemagnates:f91df28e0094b:0-india-keeps-crypto-unregulated-retains-existing-30-tax-regime/",
+   "https://www.angelone.in/news/taxation/crypto-tax-refund-on-excess-tds-what-investors-should-check-before-itr-filing",
+   "https://www.businesstoday.in/personal-finance/tax/story/for-every-rs-100-lost-in-crypto-you-still-owe-rs-30-in-tax-why-you-pay-30-tax-even-on-crypto-losses-497146-2025-10-07"
+  ],
+  "Excess TDS can be claimed as a refund when filing the return": [
+   "https://www.angelone.in/news/taxation/crypto-tax-refund-on-excess-tds-what-investors-should-check-before-itr-filing",
+   "https://www.cryptact.com/en/blog/194-s-tds-on-crypto-thresholds-who-deducts-and-how-to-claim-credit-in-india-ay-2026-27"
+  ],
+  "30% plus 4% cess; losses can't be set off against other income or carried forward": [
+   "https://cointelegraph.com/learn/articles/crypto-tax-in-india",
+   "https://www.businesstoday.in/personal-finance/tax/story/for-every-rs-100-lost-in-crypto-you-still-owe-rs-30-in-tax-why-you-pay-30-tax-even-on-crypto-losses-497146-2025-10-07"
+  ],
+  "idly's maths: ₹1 lakh gain x 30% = ₹30,000 + 4% cess ₹1,200 = ₹31,200 (before any surcharge)": [
+   "https://cointelegraph.com/learn/articles/crypto-tax-in-india"
+  ],
+  "Taxpayers disclosing VDA transactions: 1.75 lakh (AY 2023-24) to 6.92 lakh (AY 2025-26)": [
+   "https://www.tribuneindia.com/news/business/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges",
+   "https://theprint.in/tech/demand-raised-for-rs-287-cr-but-only-rs-1-4-cr-recovered-in-crypto-tax-evasion-says-house-panel/3139370/",
+   "https://www.businesstoday.in/union-budget/story/union-budget-2027-will-indias-1-crypto-tds-stay-nearly-fourfold-rise-in-tax-disclosures-offers-a-clue-576265-2026-12-29"
+  ],
+  "Finance committee report tabled 29 Dec: ₹287 crore demanded in crypto cases since 2022-23, ₹1.41 crore recovered (idly's maths: 287/1.41 = 203.5, about ₹1 per ₹204)": [
+   "https://theprint.in/tech/demand-raised-for-rs-287-cr-but-only-rs-1-4-cr-recovered-in-crypto-tax-evasion-says-house-panel/3139370/",
+   "https://www.nationpress.com/business/house-panel-says-no-to-crypto-legalisation"
+  ],
+  "Crypto platforms' first yearly statements of users' transactions (calendar 2026) due 31 May 2027 (Section 509, Income-tax Act 2025)": [
+   "https://theprint.in/tech/demand-raised-for-rs-287-cr-but-only-rs-1-4-cr-recovered-in-crypto-tax-evasion-says-house-panel/3139370/",
+   "https://taxguru.in/finance/indian-bitcoin-investors-track-tighter-crypto-reporting-section-509.html",
+   "https://www.businesstoday.in/union-budget/story/union-budget-2027-will-indias-1-crypto-tds-stay-nearly-fourfold-rise-in-tax-disclosures-offers-a-clue-576265-2026-12-29"
+  ],
+  "Finance committee asked CBDT to assess, within a set time, the 30% tax and 1% TDS's effect on compliance, domestic trading and offshore migration": [
+   "https://theprint.in/tech/demand-raised-for-rs-287-cr-but-only-rs-1-4-cr-recovered-in-crypto-tax-evasion-says-house-panel/3139370/",
+   "https://www.nationpress.com/business/house-panel-says-no-to-crypto-legalisation",
+   "https://www.businesstoday.in/union-budget/story/union-budget-2027-will-indias-1-crypto-tds-stay-nearly-fourfold-rise-in-tax-disclosures-offers-a-clue-576265-2026-12-29"
+  ]
+ },
+ "photo_source": {
+  "page": "https://unsplash.com/photos/Vwp8jU1vdF8",
+  "image_url": "https://images.unsplash.com/photo-1761171720673-a056c26cab31?fm=jpg&q=85&w=2400",
+  "licence": "Unsplash Licence (free photo, not Unsplash+)",
+  "author": "Jen Titus",
+  "owner": "Jen Titus (Unsplash)",
+  "size": [
+   2400,
+   1800
+  ],
+  "subject": "A gold-coloured physical Bitcoin token standing on top of a gold bar, plain beige background; no people, no watermark, no text other than the coin's own engraving.",
+  "framing": {
+   "photo": "_work/2026-12-29-hourly-1956/desks/idlytech/frame_titus/cover_source.png",
+   "focal": [
+    0.407,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.75,
+   "faces": 0,
+   "crop_source_px": [
+    257,
+    0,
+    1440,
+    1800
+   ],
+   "subject_on_cover_px": [
+    344,
+    292,
+    736,
+    688
+   ]
+  },
+  "credit": "Photo: Jen Titus / Unsplash",
+  "viewed": true
+ },
+ "g4_packet": "202343-idlytech-G4",
+ "g4_packets_all": [
+  "202106-idlytech-G4 (PASS 12, v1 cover '... 30% Tax and 1% TDS Stay'; send 1)",
+  "202343-idlytech-G4 (PASS 13, v2 cover '... Your 2026 Trades Still Go to the Taxman'; slide 4 bullet 1 reworded after, per the reviewer's optional note)"
+ ]
+}
