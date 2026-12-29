@@ -1,0 +1,13 @@
+Sony's PlayStation privacy policy now says it may use players' personal information to develop and train artificial intelligence and machine-learning models, and the India version carries the same line. PlayStation has emailed players a "Global Privacy Policy Update" saying the change took effect on 29 September 2026 and that "No action is needed from you" (Inven Global, IGN).
+
+idly read PlayStation's India privacy policy, Version 10, dated August 2026. It lists seven privacy choices, from personalised ads to voice data, and none of them is about AI training. On a PS5, the device-data choice is "Limited" or "Full" (PlayStation, IGN), and none of the listed controls is explicitly tied to AI training (GadgetReview, Inven Global). GadgetReview notes that the policy's exceptions for children's data don't include AI model development.
+
+The previous US policy, last revised in March 2026, didn't mention AI or machine learning (Inven Global, GadgetReview). The policy says Sony "may" use personal information this way; it doesn't say which data would be used (GadgetReview, Inven Global). Players can review their privacy settings on PlayStation.com under Account Settings, in the PS5's Settings menu or in the PlayStation App (PlayStation).
+
+Which do you mostly play on: PS5, PC or phone?
+
+Sources: PlayStation, IGN, Inven Global, GadgetReview
+
+#PlayStation #PS5 #Privacy #Gaming #idlynerd
+
+Image: Sony Interactive Entertainment

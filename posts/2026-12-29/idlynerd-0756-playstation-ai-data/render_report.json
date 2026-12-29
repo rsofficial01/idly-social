@@ -1,0 +1,80 @@
+[
+ {
+  "size": 96,
+  "lines": 3,
+  "overflow": false,
+  "top": 962,
+  "credit_line": "Image: Sony Interactive Entertainment",
+  "slug": "idlynerd-0756-playstation-ai-data",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-29/idlynerd-0756-playstation-ai-data/01.jpg",
+  "scale": 0.675
+ },
+ {
+  "stat": 280,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: PlayStation India privacy policy, Inven Global, IGN",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-playstation-ai-data",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynerd-0756-playstation-ai-data/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's count of the India policy. Sources: PlayStation, GadgetReview, IGN",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-playstation-ai-data",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynerd-0756-playstation-ai-data/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 188,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: GadgetReview, Inven Global, PlayStation",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynerd-0756-playstation-ai-data",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-29/idlynerd-0756-playstation-ai-data/04.jpg",
+  "scale": null
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "account": "idlynerd",
+ "slug": "idlynerd-0756-playstation-ai-data",
+ "headline": "Your PlayStation Data Can Now Train Sony's AI, With No AI Opt-Out",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none: a news carousel (cover + 3 detail slides); no special on Tuesday",
+ "tags": [
+  "playstationin"
+ ],
+ "tag_evidence": "PlayStation's own India site links https://www.instagram.com/playstationin in its footer on https://www.playstation.com/en-in/ps5/, https://www.playstation.com/en-in/legal/privacy-policy/ and https://www.playstation.com/en-in/privacy-security-safety/ (checked 29 Dec 2026). The cover is PlayStation's own product image.",
+ "sources": [
+  "https://www.playstation.com/en-in/legal/privacy-policy/",
+  "https://www.playstation.com/en-in/privacy-security-safety/",
+  "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+  "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai",
+  "https://www.gadgetreview.com/playstations-privacy-policy-reveals-sony-may-use-your-personal-data-to-train-ai"
+ ],
+ "photo_source": {
+  "page": "https://www.playstation.com/en-us/ps5/ps5-pro/",
+  "image_url": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-pro-overview-hero-mobile-background-01-en-v2-13feb25?$1600px$",
+  "licence": "Official product/hero image on PlayStation's own site (Sony Interactive Entertainment), used with credit for editorial coverage of a PlayStation policy story",
+  "author": "Sony Interactive Entertainment",
+  "owner": "Sony Interactive Entertainment",
+  "size": [
+   1600,
+   3640
+  ],
+  "subject": "PlayStation 5 Pro console (vertical) and DualSense controller on a dark blue background with coloured light streaks; no people, no text",
+  "framing": {
+   "photo": "_work/2026-12-29-hourly-0756/desks/idlynerd/frame_ps5-pro-overview-hero-mobile-background-01-en-v2-13feb25/cover_source.png",
+   "focal": [
+    0.5,
+    0.27
+   ],
+   "zoom": 1.0,
+   "upscale": 0.68,
+   "faces": 0,
+   "note": "framing.py ok (0 faces) but suggested focal [0.5,0.5], which would crop the console out; desk set focal y 0.27 so the 4:5 window is the top 1600x2000 of the 1600x3640 source"
+  },
+  "credit": "Image: Sony Interactive Entertainment",
+  "viewed": true
+ },
+ "g4_packet": "081809-idlynerd-G4",
+ "gates": {
+  "G1": "080715-idlynerd-G1 BUILD (candidate A)",
+  "G2G3": "081529-idlynerd-G2G3 PASS (one bullet reworded as asked)",
+  "G4": "081809-idlynerd-G4 PASS, reviewer 12/14 (send 1, keep 1)"
+ },
+ "post_score": {
+  "hook": 2,
+  "read": 2,
+  "send": 1,
+  "keep": 1,
+  "reply": 2,
+  "original": 2,
+  "alone": 2,
+  "total": 12,
+  "rule": "lower per check of desk self-score and reviewer G4"
+ }
+}

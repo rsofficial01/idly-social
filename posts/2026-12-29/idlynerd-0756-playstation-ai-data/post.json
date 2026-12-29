@@ -1,0 +1,60 @@
+{
+  "acct": "idlynerd",
+  "slug": "idlynerd-0756-playstation-ai-data",
+  "date": "29 Dec 2026",
+  "format": "news",
+  "story_id": null,
+  "idly_article": false,
+  "sources": [
+    "PlayStation",
+    "IGN",
+    "Inven Global",
+    "GadgetReview"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Your PlayStation Data Can Now Train Sony's AI, With No AI Opt-Out",
+      "photo": "_work/2026-12-29-hourly-0756/desks/idlynerd/frame_ps5-pro-overview-hero-mobile-background-01-en-v2-13feb25/cover_source.png",
+      "photo_credit": "Image: Sony Interactive Entertainment",
+      "focal": [
+        0.5,
+        0.27
+      ],
+      "zoom": 1.0
+    },
+    {
+      "type": "detail",
+      "stat": "29 SEP",
+      "stat_label": "Sony's New PlayStation Privacy Policy Took Effect",
+      "bullets": [
+        "India's version says Sony may use your data to train AI",
+        "The email reached players about three months later",
+        "Its line: \"No action is needed from you\""
+      ],
+      "credit_line": "Sources: PlayStation India privacy policy, Inven Global, IGN"
+    },
+    {
+      "type": "detail",
+      "stat": "7",
+      "stat_label": "Privacy Choices in the Policy, None for AI",
+      "bullets": [
+        "Seven: ads, recommendations, emails, social, sharing, voice, device data",
+        "Device data on PS5: only \"Limited\" or \"Full\"",
+        "No AI exclusion listed for child accounts"
+      ],
+      "credit_line": "idly's count of the India policy. Sources: PlayStation, GadgetReview, IGN"
+    },
+    {
+      "type": "detail",
+      "stat": "MAR 2026",
+      "stat_label": "Sony's Last US Policy Without an AI Mention",
+      "bullets": [
+        "Version 10, dated August 2026, adds AI model training",
+        "Policy says Sony \"may\" use data, not which data",
+        "Privacy settings: PlayStation.com, PS5 Settings or PlayStation App"
+      ],
+      "credit_line": "Sources: GadgetReview, Inven Global, PlayStation"
+    }
+  ]
+}
