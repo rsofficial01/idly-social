@@ -1,0 +1,62 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1956-jk-snow-toll",
+ "date": "29 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "The Hindu",
+  "Hindustan Times",
+  "The Indian Express",
+  "Greater Kashmir",
+  "Kashmir Observer",
+  "Rising Kashmir"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "J&K Snow Toll Hits 23. More Snow Forecast for 3-4 January",
+   "photo": "_work/2026-12-29-hourly-1956/desks/idlynews/frame/cover_source.png",
+   "photo_credit": "Photo: Sneha Chatterjee / Unsplash",
+   "focal": [
+    0.55,
+    0.395
+   ],
+   "zoom": 1.25
+  },
+  {
+   "type": "detail",
+   "stat": "23",
+   "stat_label": "Dead in J&K's Snow and Rain, Officials Say",
+   "bullets": [
+    "Gurez, Bandipora: 11 bodies recovered; search now over",
+    "Sonamarg: about 500 evacuated overnight, 300 more due Tuesday",
+    "Over 10 feet of snow recorded at Sonamarg"
+   ],
+   "credit_line": "Sources: PTI via The Hindu, Hindustan Times; GNS via Greater Kashmir"
+  },
+  {
+   "type": "detail",
+   "stat": "283",
+   "stat_label": "Roads Shut in Himachal, 154 in Lahaul-Spiti",
+   "bullets": [
+    "Chamba: 100 roads shut, five labourers missing",
+    "Kinnaur: two Delhi-NCR tourists killed in gorge fall",
+    "1,192 power transformers disrupted across the state"
+   ],
+   "credit_line": "Sources: Himachal SEOC via Hindustan Times, The Indian Express; The New Indian Express"
+  },
+  {
+   "type": "detail",
+   "stat": "3-4 Jan",
+   "stat_label": "Rain and Snow Likely Across Kashmir, MeT Says",
+   "bullets": [
+    "Mostly cold and dry till 2 January",
+    "Heavy snow possible at a few higher reaches",
+    "Srinagar flights resumed, NH-44 partly reopened Monday"
+   ],
+   "credit_line": "Sources: MeT Srinagar via Kashmir Observer, Rising Kashmir; The Indian Express"
+  }
+ ]
+}

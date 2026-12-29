@@ -1,0 +1,105 @@
+{
+ "account": "idlynews",
+ "slug": "idlynews-1956-jk-snow-toll",
+ "headline": "J&K Snow Toll Hits 23. More Snow Forecast for 3-4 January",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none: news carousel (cover + 3 detail slides); no special this evening",
+ "tags": [],
+ "tag_evidence": "No tag: cover is a freelance Unsplash photo (no brand/official owner account).",
+ "sources": [
+  "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
+  "https://www.hindustantimes.com/india-news/sonamarg-avalanche-tourists-evacuation-underway-jammu-and-kashmir-cm-omar-abdullah-on-rescue-operation-101798538887962.html",
+  "https://www.greaterkashmir.com/kashmir/gurez-avalanche-tragedy-search-operation-concludes-11-bodies-recovered-12961117",
+  "https://kashmirlife.net/gurez-avalanche-search-operation-ends-11-bodies-recovered-467766/",
+  "https://www.greaterkashmir.com/kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated-12959313",
+  "https://www.greaterkashmir.com/srinagar/evacuation-of-tourists-travellers-from-sonamarg-continues-situation-under-control-omar-abdullah-12959831",
+  "https://www.hindustantimes.com/india-news/five-feared-trapped-under-glacier-avalanche-in-himachal-pradeshs-chamba-churah-rescue-teams-rushed-to-spot-101798541005794.html",
+  "https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/",
+  "https://www.newindianexpress.com/india/2026/Dec/29/five-forest-corporation-workers-feared-buried-in-chamba-avalanche-283-roads-blocked-across-himachal",
+  "https://www.hindustantimes.com/india-news/2-tourists-from-delhi-ncr-killed-as-car-skids-on-black-ice-falls-into-gorge-in-himachal-101798528665448.html",
+  "https://kashmirobserver.net/2026/12/28/nh-44-partially-reopens-flights-resume-in-kashmir/",
+  "https://kashmirobserver.net/2026/12/29/cold-wave-to-continue-for-next-5-days-light-to-moderate-rain-snow-likely-on-jan-3-4-met/",
+  "https://risingkashmir.com/weather/weathercolddrykashmirdec-12959554",
+  "https://indianexpress.com/article/india/srinagar-airport-signals-flight-resumption-snowfall-batters-kashmir-dead-11023885/"
+ ],
+ "facts": {
+  "J&K toll from snow and rain-related incidents rose to 23 on Tuesday 29 Dec after six bodies were recovered in Gurez, Bandipora (officials, PTI)": [
+   "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
+   "https://www.hindustantimes.com/india-news/sonamarg-avalanche-tourists-evacuation-underway-jammu-and-kashmir-cm-omar-abdullah-on-rescue-operation-101798538887962.html"
+  ],
+  "Gurez search operation concluded on 29 Dec with 11 bodies recovered there (officials to GNS)": [
+   "https://www.greaterkashmir.com/kashmir/gurez-avalanche-tragedy-search-operation-concludes-11-bodies-recovered-12961117",
+   "https://kashmirlife.net/gurez-avalanche-search-operation-ends-11-bodies-recovered-467766/"
+  ],
+  "Sonamarg: about 500 stranded people evacuated overnight; remaining 300 to be evacuated during Tuesday (police spokesperson)": [
+   "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
+   "https://www.greaterkashmir.com/kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated-12959313"
+  ],
+  "Over 10 feet of snow recorded at Sonamarg (HT: 10-13 ft; IE: about 13 ft of snow cover)": [
+   "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
+   "https://www.hindustantimes.com/india-news/sonamarg-avalanche-tourists-evacuation-underway-jammu-and-kashmir-cm-omar-abdullah-on-rescue-operation-101798538887962.html"
+  ],
+  "CM Omar Abdullah's office: people in avalanche-susceptible hotels shifted to safer accommodation": [
+   "https://www.greaterkashmir.com/srinagar/evacuation-of-tourists-travellers-from-sonamarg-continues-situation-under-control-omar-abdullah-12959831",
+   "https://www.hindustantimes.com/india-news/sonamarg-avalanche-tourists-evacuation-underway-jammu-and-kashmir-cm-omar-abdullah-on-rescue-operation-101798538887962.html"
+  ],
+  "Himachal: 283 roads shut incl. 2 NHs; 154 in Lahaul-Spiti, 100 in Chamba (SEOC)": [
+   "https://www.hindustantimes.com/india-news/five-feared-trapped-under-glacier-avalanche-in-himachal-pradeshs-chamba-churah-rescue-teams-rushed-to-spot-101798541005794.html",
+   "https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/"
+  ],
+  "Chamba (Churah subdivision): five Forest Corporation labourers missing after an avalanche on Tuesday morning": [
+   "https://www.hindustantimes.com/india-news/five-feared-trapped-under-glacier-avalanche-in-himachal-pradeshs-chamba-churah-rescue-teams-rushed-to-spot-101798541005794.html",
+   "https://www.newindianexpress.com/india/2026/Dec/29/five-forest-corporation-workers-feared-buried-in-chamba-avalanche-283-roads-blocked-across-himachal"
+  ],
+  "Kinnaur: two Delhi-NCR tourists (a man and a woman) killed when their car fell into a gorge on Monday evening (police)": [
+   "https://www.hindustantimes.com/india-news/2-tourists-from-delhi-ncr-killed-as-car-skids-on-black-ice-falls-into-gorge-in-himachal-101798528665448.html",
+   "https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/"
+  ],
+  "1,192 power transformers disrupted across Himachal (SEOC)": [
+   "https://www.hindustantimes.com/india-news/five-feared-trapped-under-glacier-avalanche-in-himachal-pradeshs-chamba-churah-rescue-teams-rushed-to-spot-101798541005794.html",
+   "https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/"
+  ],
+  "Srinagar airport flights resumed Monday 28 Dec after three days": [
+   "https://kashmirobserver.net/2026/12/28/nh-44-partially-reopens-flights-resume-in-kashmir/",
+   "https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/"
+  ],
+  "Jammu-Srinagar NH (NH-44) partly reopened Monday evening after four days": [
+   "https://kashmirobserver.net/2026/12/28/nh-44-partially-reopens-flights-resume-in-kashmir/",
+   "https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/"
+  ],
+  "MeT Srinagar: mostly cold and dry till 2 Jan (brief light snow at a few higher reaches); light to moderate rain/snow at most places on 3-4 Jan; heavy snow at a few higher reaches": [
+   "https://kashmirobserver.net/2026/12/29/cold-wave-to-continue-for-next-5-days-light-to-moderate-rain-snow-likely-on-jan-3-4-met/",
+   "https://risingkashmir.com/weather/weathercolddrykashmirdec-12959554"
+  ]
+ },
+ "photo_source": {
+  "page": "https://unsplash.com/photos/a-snow-covered-mountain-with-trees-and-a-trail-DSVbYBt0kHY",
+  "image_url": "https://images.unsplash.com/photo-1674108886859-3f968080f012?ixlib=rb-4.1.0&q=90&fm=jpg&w=4000",
+  "licence": "Unsplash License (free; not Unsplash+)",
+  "author": "Sneha Chatterjee (@snehachatterj)",
+  "owner": "Sneha Chatterjee",
+  "size": [
+   4000,
+   2250
+  ],
+  "subject": "Sonamarg, Kashmir (Unsplash location: Sonamarg; published 19 Jan 2023): snowbound valley with bare chinar-type trees, pine-covered slopes and a snow peak in low cloud; one tiny figure in a pheran walking away mid-distance, face not visible (dl.py faces=0). An earlier winter, not today's scene.",
+  "framing": {
+   "photo": "_work/2026-12-29-hourly-1956/desks/idlynews/frame/cover_source.png",
+   "focal": [
+    0.55,
+    0.395
+   ],
+   "zoom": 1.25,
+   "upscale": 0.75,
+   "faces": 0,
+   "note": "cropped tighter (zoom 1.25, focal y 0.395) after G2G3 so the dark pine slope sits behind the headline for contrast and the tiny walker falls outside the frame; peak in the clear middle band; no enlargement"
+  },
+  "credit": "Photo: Sneha Chatterjee / Unsplash",
+  "viewed": true
+ },
+ "g1_packet": "201126-idlynews-G1 (BUILD A)",
+ "g2g3_packet": "201718-idlynews-G2G3 (two word FIXes applied: slide 2 label 'Snow and Rain'; '300 more due Tuesday')",
+ "g4_packet": "202053-idlynews-G4 (PASS 13/14)"
+}
