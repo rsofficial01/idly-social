@@ -7308,5 +7308,21 @@
     "tagged": [
       "playstationin"
     ]
+  },
+  {
+    "story_id": null,
+    "account": "idlytech",
+    "media_id": "18134488882952726",
+    "permalink": "https://www.instagram.com/p/DhhDJYnn4AM/",
+    "posted_at": "2026-12-29T02:53:18+00:00",
+    "date": "2026-12-29",
+    "slot": "am",
+    "images": [
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-29/idlytech-0756-emi-phone-lock/01.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-29/idlytech-0756-emi-phone-lock/02.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-29/idlytech-0756-emi-phone-lock/03.jpg",
+      "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-29/idlytech-0756-emi-phone-lock/04.jpg"
+    ],
+    "score_total": 13
   }
 ]
