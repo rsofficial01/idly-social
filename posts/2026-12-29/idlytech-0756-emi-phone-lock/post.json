@@ -1,0 +1,60 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-emi-phone-lock",
+ "date": "29 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Business Today",
+  "Inc42",
+  "Upstox",
+  "Free Press Journal"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Phone on EMI? From 1 Jan, No Lock Before 30 Days Overdue",
+   "photo": "_work/2026-12-29-hourly-0756/desks/idlytech/frame_rbi_patna/cover_source.png",
+   "photo_credit": "Photo: Shivamsetu / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [
+    0.2766,
+    0.537
+   ],
+   "zoom": 1.1
+  },
+  {
+   "type": "detail",
+   "stat": "30 DAYS",
+   "stat_label": "Overdue Before an EMI Phone Can Be Locked",
+   "bullets": [
+    "RBI's new recovery rules for banks and regulated lenders",
+    "Only the device the loan itself paid for",
+    "Incoming calls, SMS and SOS must always keep working"
+   ],
+   "credit_line": "Sources: Business Today, Inc42, Upstox"
+  },
+  {
+   "type": "detail",
+   "stat": "DAY 60",
+   "stat_label": "When Full Restrictions on an EMI Phone Begin",
+   "bullets": [
+    "Days 1–29: nothing restricted; notices must go out first",
+    "Days 30–59: limits added step by step",
+    "Day 60 on: outgoing calls can be blocked too"
+   ],
+   "credit_line": "idly's timeline. Sources: Business Today, Inc42, Free Press Journal"
+  },
+  {
+   "type": "detail",
+   "stat": "₹250",
+   "stat_label": "Owed to You per Hour of Late Unlock",
+   "bullets": [
+    "Unlock due within 1 hour of your payment",
+    "A day's delay: ₹6,000 by idly's maths, capped",
+    "Recovery calls before 8 am, after 7 pm: already barred"
+   ],
+   "credit_line": "idly's maths. Sources: Business Today, Inc42, Free Press Journal, Business Standard"
+  }
+ ]
+}

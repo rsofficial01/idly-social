@@ -1,0 +1,56 @@
+{
+ "account": "idlytech",
+ "slug": "idlytech-0756-emi-phone-lock",
+ "headline": "Phone on EMI? From 1 Jan, No Lock Before 30 Days Overdue",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none: a news carousel (cover + 3 detail slides); no special on Tuesdays",
+ "tags": [],
+ "tag_evidence": "",
+ "sources": [
+  "https://www.businesstoday.in/personal-finance/banking/story/can-banks-lock-your-smartphone-for-missing-an-emi-rbi-says-yes-but-only-in-these-cases-547781-2026-08-07",
+  "https://inc42.com/buzz/rbi-bars-lenders-from-locking-borrowers-devices-except-for-gadget-loans/",
+  "https://upstox.com/news/personal-finance/financial-regulations/missed-emi-rbi-s-new-loan-recovery-rules-explain-what-banks-can-and-cannot-do/article-198316/",
+  "https://freepressjournal.in/business/rbi-new-loan-recovery-rules-from-2027-banks-cannot-harass-borrowers-emi-calls-restricted-to-8-am7-pm",
+  "https://www.venturasecurities.com/news/indian-markets/rbi-tightens-loan-recovery-rules-what-changes-for-banks-and-borrowers-from-january-2027/",
+  "https://www.business-standard.com/finance/news/rbi-extends-recovery-norms-deadline-eases-certification-timeline-126080602037_1.html",
+  "https://newskarnataka.com/business/rbi-rules-on-locking-phones-bought-on-emi/07082026/",
+  "https://www.outlookmoney.com/banking/can-a-bank-disable-your-phone-over-a-loan-default-rbi-has-a-new-answer",
+  "https://business-standard.com/amp/article/finance/rbi-directs-loan-recovery-agents-not-to-intimidate-borrowers-no-calling-before-8am-after-7pm-122081201144_1.html",
+  "https://theprint.in/economy/rbi-directs-loan-recovery-agents-not-to-intimidate-borrowers-no-calling-before-8am-after-7pm/1080375",
+  "https://www.deccanherald.com/business/rbi-directs-loan-recovery-agents-not-to-intimidate-borrowers-no-calling-before-8am-after-7pm-1135618.html"
+ ],
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:RBI_Patna.JPG",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/RBI_Patna.JPG/3840px-RBI_Patna.JPG",
+  "licence": "CC BY-SA 4.0",
+  "author": "Shivamsetu",
+  "owner": "Shivamsetu (own work, Wikimedia Commons)",
+  "size": [
+   3840,
+   2880
+  ],
+  "original_size": [
+   4608,
+   3456
+  ],
+  "subject": "Rooftop sign of the Reserve Bank of India regional office, South Gandhi Maidan Marg, Patna (taken 8 Jul 2014): 'भारतीय रिज़र्व बैंक / RESERVE BANK OF INDIA' with the RBI emblem and an Indian flag, red wall, trees; no people. Commons category 'Reserve Bank of India'. Not the file used on the 20 Dec @idlytech cover (DesiBoy101, Mumbai HQ).",
+  "framing": {
+   "photo": "_work/2026-12-29-hourly-0756/desks/idlytech/frame_rbi_patna/cover_source.png",
+   "focal": [
+    0.2766,
+    0.537
+   ],
+   "zoom": 1.1,
+   "upscale": 0.47,
+   "faces": 0,
+   "note": "framing.py planned focal [0.5,0.5] zoom 1.0; per reviewer G2G3 FIX tightened to zoom 1.1, focal [0.2766,0.537]: crop x 15-2109, y 237-2856 of 3840x2880 keeps the whole emblem roundel and the flag, cuts the empty sky band, drops a partial Indian Overseas Bank board at the right edge; still downscaled (no enlargement)"
+  },
+  "credit": "Photo: Shivamsetu / Wikimedia Commons, CC BY-SA 4.0",
+  "downloaded_with": "dl.py (faces 0, 3840x2880; Commons thumb host, upload.wikimedia.org returned 429)",
+  "sha256": "61b23ae68d203c1f802b3bba13a7060c24c9c7d3e2b8b06e673d8b1c20fac67e",
+  "viewed": true
+ },
+ "g4_packet": "082102-idlytech-G4"
+}
