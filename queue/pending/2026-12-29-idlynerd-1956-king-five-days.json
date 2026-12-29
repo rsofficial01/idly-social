@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-29-idlynerd-1956-king-five-days",
+  "account": "idlynerd",
+  "story_id": null,
+  "idly_article": false,
+  "evergreen": false,
+  "title": "KING grosses ₹375.45 crore worldwide in five days (makers), ₹199.44 crore behind Jawan's same Thursday-to-Monday window",
+  "headline": "KING Trails Jawan by ₹199 Crore After Five Days",
+  "caption": "KING, Shah Rukh Khan's new action film, grossed ₹375.45 crore worldwide in its first five days, its makers, Red Chillies Entertainment, say: ₹343.77 crore from Thursday 24 to Sunday 27 December, and ₹31.68 crore on Monday 28 December.\n\nBy idly's maths, that is ₹199.44 crore behind Jawan's ₹574.89 crore over the same Thursday-to-Monday stretch in September 2023, about 65% of its pace, and ₹119.05 crore ahead of Dunki's ₹256.40 crore over its own Thursday-to-Monday Christmas run in December 2023. Pathaan, which opened on a Wednesday in January 2023, grossed ₹542 crore in a first five days that took in Republic Day. All four are the makers' worldwide gross figures.\n\nKING's Monday was about 37% of its daily average over its first four days, and the film is ₹24.55 crore short of ₹400 crore worldwide. New Year's Day falls on Friday, 1 January.\n\nHave you watched KING in a cinema yet?\n\nSources: 123telugu, Business of Cinema, The Pioneer, Koimoi, Deccan Herald\n\n#KING #ShahRukhKhan #BoxOffice #Bollywood #idlynerd",
+  "alt_text": "An official Red Chillies Entertainment promo still from KING, under the headline \"KING Trails Jawan by ₹199 Crore After Five Days\". The slides that follow give KING's ₹375.45 crore five-day worldwide gross, the same-window totals for Jawan and Dunki, and its ₹31.68 crore first Monday.",
+  "sources": [
+    "123telugu",
+    "Business of Cinema",
+    "The Pioneer"
+  ],
+  "detail_slides": [
+    {
+      "stat": "₹375.45 CR",
+      "stat_label": "KING's Worldwide Gross in Its First Five Days",
+      "bullets": [
+        "Thursday 24 to Sunday 27 Dec: ₹343.77 crore",
+        "Monday 28 Dec added ₹31.68 crore",
+        "Makers' figures, from Red Chillies Entertainment"
+      ],
+      "credit_line": "Worldwide gross, makers' figures. Sources: 123telugu, Business of Cinema, The Pioneer"
+    },
+    {
+      "stat": "₹199 CR",
+      "stat_label": "KING Behind Jawan After the Same Five Days",
+      "bullets": [
+        "Jawan, Thu-Mon, Sept 2023: ₹574.89 crore",
+        "KING, Thu-Mon, Dec 2026: ₹375.45 crore",
+        "Dunki, Thu-Mon, Dec 2023: ₹256.40 crore"
+      ],
+      "credit_line": "idly's maths; makers' worldwide gross. Sources: Koimoi, Business of Cinema, Deccan Herald"
+    },
+    {
+      "stat": "₹31.68 CR",
+      "stat_label": "KING's First Monday, Worldwide Gross",
+      "bullets": [
+        "About 37% of its daily average over days 1-4",
+        "₹24.55 crore short of ₹400 crore worldwide",
+        "Next holiday: New Year's Day, Friday 1 January"
+      ],
+      "credit_line": "idly's maths; makers' figures. Sources: 123telugu, Business of Cinema"
+    }
+  ],
+  "image": {
+    "resolver": "youtube_official",
+    "ref": "https://www.youtube.com/watch?v=uLz8IfNR1AE",
+    "fallback": [
+      {
+        "resolver": "youtube_official",
+        "ref": "https://www.youtube.com/watch?v=unrCOPsPP7E"
+      }
+    ]
+  },
+  "tags": [
+    "redchilliesent"
+  ],
+  "story": false,
+  "scores": {
+    "self": {
+      "hook": 2,
+      "read": 2,
+      "send": 2,
+      "keep": 1,
+      "reply": 2,
+      "original": 1,
+      "alone": 2,
+      "total": 12,
+      "notes": "keep 1: box-office tallies aren't something a reader acts on; the only date on a slide is New Year's Day. original 1: Business of Cinema ran the same Jawan/Pathaan/KING/Dunki table and gaps; ours adds the Thursday-to-Monday like-for-like slide, 65% of Jawan's pace and Monday at 37% of its own days 1-4 average. send 2 is a judgment call: SRK fans and the friends they argue KING with, during the film's first week."
+    }
+  },
+  "notes": "idlynerd desk, hourly 1956 (Tue 29 Dec). G1 200645 BUILD A (KING five-day gross vs Jawan); B Mysaa and C Doomsday KILL. G2G3 201257 PASS; its note applied (slide 4 bullet 3 now a plain statement). Image: Red Chillies 'KING | New Promo | In cinemas now' (uploaded ~19:10 IST 29 Dec, never tried in the lane; 10 earlier KING lane specs failed on lettered/unframeable thumbnails), fallback T-Series 'Daddy Cool (KING Version)(Lyrical)'. Tag evidence: Red Chillies' official YouTube channel About page links instagram.com/redchilliesent (checked 20:12 IST); redchillies.com/contact-us links the same (24 Dec desk). Text fit pre-checked over a neutral placeholder (cover 100px x 3 lines).",
+  "created_at": "2026-12-29T20:15:18+05:30"
+}
