@@ -1,0 +1,96 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-1956-telangana-ev-tax",
+ "headline": "No Thursday Cut-Off: Telangana's EV Tax Waiver Runs Through 2027",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none: news carousel (cover + 3 detail slides); no special due today",
+ "tags": [],
+ "tag_evidence": "",
+ "sources": [
+  "https://www.uniindia.com/south-india/assembly-telangana-ev-tax-exemption-ponnam/293203",
+  "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262",
+  "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309",
+  "https://www.siasat.com/no-diesel-petrol-cars-on-hyderabads-roads-by-2028-ponnam-3610374/",
+  "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-public-feedback-as-ev-tax-exemption-nears-end-2013935",
+  "https://www.siasat.com/telangana-mulls-extending-ev-road-tax-waiver-beyond-dec-31-3607624/"
+ ],
+ "facts": {
+  "100% road tax + registration fee waiver on EVs extended to 31 Dec 2027, announced in the Legislative Assembly on Tue 29 Dec by Transport Minister Ponnam Prabhakar": [
+   "https://www.uniindia.com/south-india/assembly-telangana-ev-tax-exemption-ponnam/293203",
+   "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262",
+   "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309"
+  ],
+  "Was due to end 31 Dec 2026 (Thursday)": [
+   "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262",
+   "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309"
+  ],
+  "Formal orders to be issued soon (not yet issued)": [
+   "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262",
+   "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309",
+   "https://www.siasat.com/no-diesel-petrol-cars-on-hyderabads-roads-by-2028-ponnam-3610374/"
+  ],
+  "Covers EVs bought and registered in Telangana": [
+   "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309",
+   "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-public-feedback-as-ev-tax-exemption-nears-end-2013935"
+  ],
+  "Waiver began with GO 41 on 16 Nov 2024": [
+   "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309",
+   "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-public-feedback-as-ev-tax-exemption-nears-end-2013935",
+   "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262"
+  ],
+  "2,33,675 EVs benefited up to 30 Nov 2026; about ₹2,577 crore forgone": [
+   "https://www.uniindia.com/south-india/assembly-telangana-ev-tax-exemption-ponnam/293203",
+   "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262",
+   "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-public-feedback-as-ev-tax-exemption-nears-end-2013935"
+  ],
+  "idly's maths: ₹2,577 crore / 2,33,675 = ₹1,10,281, about ₹1.1 lakh average per EV": [
+   "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262",
+   "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309"
+  ],
+  "EVs registered: 1,19,770 (Mar 2024) to 3,99,127 (Nov 2026); share 0.80% to 2.08%": [
+   "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262",
+   "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309",
+   "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-public-feedback-as-ev-tax-exemption-nears-end-2013935"
+  ],
+  "Hybrids were suggested but left out": [
+   "https://www.thehansindia.com/news/cities/hyderabad/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027-1157262",
+   "https://newsmeter.in/top-stories/rs-2577-crore-in-revenue-forgone-but-telangana-extends-100-ev-tax-exemption-for-another-year-782309",
+   "https://www.siasat.com/no-diesel-petrol-cars-on-hyderabads-roads-by-2028-ponnam-3610374/"
+  ]
+ },
+ "photo_source": {
+  "page": "https://commons.wikimedia.org/wiki/File:Electric_car_charging_station_in_Begumpet,_Hyderabad.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg/3840px-Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg",
+  "licence": "CC BY-SA 4.0 (Creative Commons Attribution-Share Alike 4.0 International); self-published work on Wikimedia Commons. Cropped by idly (left third with a parked car and its number plate removed).",
+  "author": "iMahesh (Commons author field; uploader User:I.Mahesh)",
+  "owner": "iMahesh",
+  "size": [
+   3840,
+   2560
+  ],
+  "subject": "Electric vehicle charging station under Begumpet metro station, Hyderabad (30 Aug 2019, dusk): green shelter signed 'Hyderabad Metro Rail Ltd - Electric Charging Station - Developed by Fortum India Pvt Ltd' with two Fortum Charge & Drive fast chargers, wet paving. The crop (x 1700-3840 of the 3840 px original) leaves out the charging Mahindra e-Verito taxi and its number plate and the two distant pedestrians; no person or plate in the cover crop.",
+  "framing": {
+   "photo": "_work/2026-12-29-hourly-1956/desks/idlyautomotive/frame_begumpet/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.53,
+   "faces": 0,
+   "pre_crop_source_px": [
+    1700,
+    0,
+    3840,
+    2560
+   ]
+  },
+  "credit": "Photo: iMahesh / Wikimedia Commons, CC BY-SA 4.0",
+  "viewed": true
+ },
+ "g1_packet": "201230-idlyautomotive-G1 (BUILD A)",
+ "g2g3_packet": "202039-idlyautomotive-G2G3 (PASS)",
+ "g4_packet": "202355-idlyautomotive-G4 (PASS 13)"
+}

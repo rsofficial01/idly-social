@@ -1,0 +1,52 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1956-telangana-ev-tax",
+ "date": "29 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": ["UNI", "The Hans India", "NewsMeter", "Siasat", "Deccan Chronicle"],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "No Thursday Cut-Off: Telangana's EV Tax Waiver Runs Through 2027",
+   "photo": "_work/2026-12-29-hourly-1956/desks/idlyautomotive/frame_begumpet/cover_source.png",
+   "photo_credit": "Photo: iMahesh / Wikimedia Commons, CC BY-SA 4.0",
+   "focal": [0.5, 0.5],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "31 Dec 2027",
+   "stat_label": "New End Date for the EV Tax Waiver",
+   "bullets": [
+    "Was due to end this Thursday, 31 Dec 2026",
+    "Road tax and registration fee: both stay at zero",
+    "Announced in the Assembly; formal order to follow"
+   ],
+   "credit_line": "Sources: UNI, The Hans India, NewsMeter, Siasat"
+  },
+  {
+   "type": "detail",
+   "stat": "₹1.1 Lakh",
+   "stat_label": "Average Tax Waived per EV So Far",
+   "bullets": [
+    "₹2,577 crore waived on 2,33,675 EVs till 30 Nov",
+    "An average across every EV type, not per buyer",
+    "Waiver began with GO 41 on 16 November 2024"
+   ],
+   "credit_line": "idly's maths. Sources: UNI, The Hans India, NewsMeter"
+  },
+  {
+   "type": "detail",
+   "stat": "2.08%",
+   "stat_label": "EVs' Share of All Vehicles in Telangana",
+   "bullets": [
+    "Up from 0.80% in Mar 2024; 1 in 48 now",
+    "EVs registered: 1,19,770 then, 3,99,127 by Nov 2026",
+    "Hybrids were left out of the extension"
+   ],
+   "credit_line": "Sources: The Hans India, NewsMeter, Siasat, Deccan Chronicle"
+  }
+ ]
+}
