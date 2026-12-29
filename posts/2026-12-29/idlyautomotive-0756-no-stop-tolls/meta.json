@@ -1,0 +1,66 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-0756-no-stop-tolls",
+ "headline": "9 Toll Plazas Where You No Longer Stop, If Your FASTag Works",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none: news carousel (cover + 3 detail slides); no special today",
+ "tags": [
+  "nhai_official"
+ ],
+ "tag_evidence": "Cover is NHAI's own image (background of NHAI's 'Barrier-less Tolling - eNotice & Grievance Portal', nhfeenotice.parivahan.gov.in). NHAI's own website nhai.gov.in links https://www.instagram.com/nhai_official/ (found in the site's main JS bundle, main.04d2261ed18f8a95934a.js).",
+ "sources": [
+  "https://www.autocarindia.com/industry/barrier-free-tolling-operational-across-nine-national-highway-plazas-441693",
+  "https://www.amarujala.com/automobiles/india-rolls-out-barrier-less-mlff-tolling-at-9-highway-toll-plazas-no-stopping-required-2026-12-25",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=2293021",
+  "https://nhai.gov.in/nhai/sites/default/files/2026-03/NHAI_Press_Release_18-03-2026.pdf",
+  "https://indianmasterminds.com/news/nhai-barrier-less-tolling-system-boosts-toll-revenue-19-84-percent-252844/",
+  "https://swarajyamag.com/infrastructure/indias-barrier-free-toll-network-expands-as-nhai-activates-third-mlff-plaza-in-tamil-nadu",
+  "https://swarajyamag.com/infrastructure/tamil-nadu-gets-its-first-barrierless-tolling-system-at-paranur-toll-plaza-on-nh-179b",
+  "https://www.thenewsminute.com/news/nhai-to-roll-out-automatic-tolling-with-high-speed-cameras-on-chennai-bengaluru-gst-roads",
+  "https://www.outlookbusiness.com/news/nhai-rolls-out-multi-lane-free-flow-tolling-at-gharaunda-toll-plaza-on-nh-44",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=2162163",
+  "https://www.deccanherald.com/india/gujarat/indias-first-barrier-less-tolling-system-starts-at-choryasi-toll-plaza-on-surat-bharuch-highway-3987435",
+  "https://www.autocarindia.com/car-news/new-toll-rules-bring-e-notices-2x-penalty-for-non-payment-439256",
+  "https://nhfeenotice.parivahan.gov.in/",
+  "https://www.livechennai.com/detailnews.asp?newsid=84642",
+  "https://newsonair.gov.in/nhai-launches-multi-lane-free-flow-based-tolling-system-at-daulatpura-toll-plaza-on-delhi-jaipur-section/",
+  "https://newsonair.gov.in/nhai-launches-multi-lane-free-flow-tolling-system-at-manoharpura-toll-plaza-on-delhi-jaipur-section-of-nh-48/"
+ ],
+ "photo_source": {
+  "page": "https://nhfeenotice.parivahan.gov.in/",
+  "image_url": "https://nhfeenotice.parivahan.gov.in/assets/Portal-Background-image-cropped.png",
+  "licence": "Official NHAI image: the background photo of NHAI's own 'Barrier-less Tolling - eNotice & Grievance Portal' (Government of India; NHAI/IHMCL logos, built by NIC). Used as an official image with credit 'Image: NHAI'.",
+  "author": "NHAI",
+  "owner": "National Highways Authority of India (with its toll arm IHMCL)",
+  "size": [
+   3840,
+   1761
+  ],
+  "subject": "Aerial drone view of two MLFF (barrier-less) overhead toll gantries with cameras/RFID readers spanning a four-lane NH, a truck passing under the front gantry, no booths or barriers. Gujarati NHAI signboards (NH-48, Surat district) identify it as the Choryasi fee plaza, Gujarat's MLFF plaza. One tiny unidentifiable roadside worker (back to camera) sits outside the cover crop; no readable plates in the crop.",
+  "framing": {
+   "photo": "_work/2026-12-29-hourly-0756/desks/idlyautomotive/frame_choryasi/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.77,
+   "faces": 0,
+   "crop_source_px": [
+    1216,
+    0,
+    2624,
+    1761
+   ]
+  },
+  "credit": "Image: NHAI",
+  "viewed": true
+ },
+ "g4_packet": "082924-idlyautomotive-G4",
+ "g4_packets_all": [
+  "082815-idlyautomotive-G4 (PASS 13/14, read 1)",
+  "082924-idlyautomotive-G4 (PASS 14/14, after slide-4 bullet swap)"
+ ]
+}

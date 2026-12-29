@@ -1,0 +1,60 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-no-stop-tolls",
+ "date": "29 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Autocar India",
+  "Amar Ujala",
+  "PIB",
+  "NHAI"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "9 Toll Plazas Where You No Longer Stop, If Your FASTag Works",
+   "photo": "_work/2026-12-29-hourly-0756/desks/idlyautomotive/frame_choryasi/cover_source.png",
+   "photo_credit": "Image: NHAI",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "9",
+   "stat_label": "Toll Plazas With No Barrier: FASTag Still Pays",
+   "bullets": [
+    "Delhi-Jaipur NH-48: Shahjahanpur, Manoharpura, Daulatpura",
+    "Mundka (Delhi), Gharaunda (Haryana), Choryasi (Gujarat)",
+    "Tamil Nadu: Paranur, Nemili, Chennasamudram"
+   ],
+   "credit_line": "Sources: MoRTH via Autocar India, Amar Ujala; PIB; Swarajya"
+  },
+  {
+   "type": "detail",
+   "stat": "72 Hours",
+   "stat_label": "To Pay an E-Notice Before the Toll Doubles",
+   "bullets": [
+    "Low balance or a faulty FASTag means an e-notice",
+    "Unpaid after 15 days: VAHAN services can be restricted",
+    "Pay at nhfeenotice.parivahan.gov.in"
+   ],
+   "credit_line": "Sources: NHAI (18 Mar 2026), PIB (1 Aug 2026)"
+  },
+  {
+   "type": "detail",
+   "stat": "+₹89 Crore",
+   "stat_label": "Extra Toll at 7 Barrier-Free Plazas, May-October",
+   "bullets": [
+    "₹449.72 crore before, ₹538.95 crore after: up 19.84%",
+    "So ₹1 in every ₹6 collected there now is the rise",
+    "Choryasi alone: ₹83.35 crore before, ₹102.57 crore after"
+   ],
+   "credit_line": "idly's maths. Sources: Autocar India, Amar Ujala, Indian Masterminds (NHAI data)"
+  }
+ ]
+}
