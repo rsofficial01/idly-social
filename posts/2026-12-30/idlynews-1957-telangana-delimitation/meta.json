@@ -1,0 +1,140 @@
+{
+ "account": "idlynews",
+ "slug": "idlynews-1957-telangana-delimitation",
+ "headline": "Delimitation: UP Gains 40 Seats, Keralam 10. Telangana Assembly Says No",
+ "story_id": null,
+ "idly_article": false,
+ "idly_article_note": "Related idly.news article #5399 (NDTV, DT Next); this post is idly's own synthesis from wider sourcing, no link.",
+ "format": "news",
+ "special": null,
+ "tags": [],
+ "tag_evidence": {},
+ "tag_note": "No tag: the cover is a Flickr/Commons photo by an individual (thotfulspot), not a brand or institution image.",
+ "sources": [
+  "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+  "https://dailypioneer.com/india/telangana-assembly-resolution-against-centre-delimitation-legislation",
+  "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised",
+  "https://www.uniindia.com/south-india/politics-telangana-delimitation-ktr-30ms24/294294",
+  "https://www.ndtv.com/telangana-news/telangana-assembly-passes-resolution-rejecting-centres-delimitation-bill-12530056",
+  "https://www.livelaw.in/top-stories/delimitation-law-challenged-in-supreme-court-for-mandating-50-increase-in-lok-sabha-assembly-seats-to-implement-womens-reservation-562545",
+  "https://www.livelaw.in/top-stories/supreme-court-to-hear-plea-challenging-delimitation-law-on-jan-6-says-judicial-review-over-constitution-amendment-is-limited-562581",
+  "https://www.barandbench.com/news/supreme-court-agrees-to-hear-delimitation-law-challenge-on-jan-6-but-says-its-role-is-limited",
+  "https://www.barandbench.com/amp/story/news/lok-sabha-passes-delimitation-bill-constitutional-amendment-to-raise-lok-sabha-strength-to-850",
+  "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications",
+  "https://newsonair.gov.in/keralam-assembly-rejected-government-resolution-on-delimitation-bill/",
+  "https://thesouthfirst.com/keralam/kerala-assembly-becomes-first-to-reject-delimitation-bill-bjp-mlas-extend-support/",
+  "https://www.thenewsminute.com/kerala/keralam-ldf-udf-join-hands-to-reject-ratification-of-delimitation-bill",
+  "https://thenewsmill.com/2026/12/karnataka-assembly-opposes-delimitation-as-bjp-lawmakers-protest/",
+  "https://deccanherald.com/india/karnataka/karnataka-assembly-adopts-resolution-rejecting-recent-constitutional-amendment-4263541",
+  "https://www.republicworld.com/india/sc-to-hear-plea-challenging-107th-constitutional-amendment-delimitation-act-on-jan-6-2026-12-15-143348"
+ ],
+ "facts": {
+  "Telangana Assembly adopted a resolution rejecting the Centre's delimitation law on Wed 30 Dec 2026": [
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+   "https://dailypioneer.com/india/telangana-assembly-resolution-against-centre-delimitation-legislation",
+   "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised",
+   "https://www.uniindia.com/south-india/politics-telangana-delimitation-ktr-30ms24/294294"
+  ],
+  "Moved by CM A. Revanth Reddy": [
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+   "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised",
+   "https://www.uniindia.com/south-india/politics-telangana-delimitation-ktr-30ms24/294294"
+  ],
+  "The law raises the Lok Sabha's maximum strength from 550 to 850": [
+   "https://www.livelaw.in/top-stories/delimitation-law-challenged-in-supreme-court-for-mandating-50-increase-in-lok-sabha-assembly-seats-to-implement-womens-reservation-562545",
+   "https://www.barandbench.com/amp/story/news/lok-sabha-passes-delimitation-bill-constitutional-amendment-to-raise-lok-sabha-strength-to-850"
+  ],
+  "Every state and UT gets 50% more Lok Sabha seats (Art 334A proviso / s.10 Delimitation Act)": [
+   "https://www.livelaw.in/top-stories/delimitation-law-challenged-in-supreme-court-for-mandating-50-increase-in-lok-sabha-assembly-seats-to-implement-womens-reservation-562545",
+   "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications",
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation"
+  ],
+  "UP 80 to 120, Keralam 20 to 30 (Reddy's examples; idly's maths 80x1.5, 20x1.5)": [
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+   "https://dailypioneer.com/india/telangana-assembly-resolution-against-centre-delimitation-legislation"
+  ],
+  "UP-Keralam gap grows from 60 to 90 (Reddy; idly's maths 120-30)": [
+   "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised",
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation"
+  ],
+  "Resolution asks the Centre to withdraw the law": [
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+   "https://dailypioneer.com/india/telangana-assembly-resolution-against-centre-delimitation-legislation",
+   "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised"
+  ],
+  "Delimitation and women's quota within existing 543 seats": [
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+   "https://dailypioneer.com/india/telangana-assembly-resolution-against-centre-delimitation-legislation",
+   "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised"
+  ],
+  "181 of 543 seats for women (Reddy's proposal; 543/3 = 181, idly's maths)": [
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+   "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised"
+  ],
+  "BJP MLAs tore copies of the resolution (Payal Shankar to PTI)": [
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+   "https://dailypioneer.com/india/telangana-assembly-resolution-against-centre-delimitation-legislation",
+   "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised"
+  ],
+  "KTR (BRS working president) called it 'unilateral'": [
+   "https://www.uniindia.com/south-india/politics-telangana-delimitation-ktr-30ms24/294294",
+   "https://english.punjabkesari.com/india/telangana-assembly-passes-resolution-rejecting-constitutional-amendment-for-delimitation-revised"
+  ],
+  "KTR: it came after the President's assent and gazette notification": [
+   "https://www.uniindia.com/south-india/politics-telangana-delimitation-ktr-30ms24/294294",
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation",
+   "https://dailypioneer.com/india/telangana-assembly-resolution-against-centre-delimitation-legislation"
+  ],
+  "Keralam Assembly voted down the Centre's ratification resolution on 10 Dec": [
+   "https://newsonair.gov.in/keralam-assembly-rejected-government-resolution-on-delimitation-bill/",
+   "https://thesouthfirst.com/keralam/kerala-assembly-becomes-first-to-reject-delimitation-bill-bjp-mlas-extend-support/",
+   "https://www.thenewsminute.com/kerala/keralam-ldf-udf-join-hands-to-reject-ratification-of-delimitation-bill"
+  ],
+  "Karnataka Assembly passed a resolution against the amendment on 22 Dec": [
+   "https://thenewsmill.com/2026/12/karnataka-assembly-opposes-delimitation-as-bjp-lawmakers-protest/",
+   "https://deccanherald.com/india/karnataka/karnataka-assembly-adopts-resolution-rejecting-recent-constitutional-amendment-4263541"
+  ],
+  "Supreme Court hears the challenge to the Constitution (107th Amendment) Act and Delimitation Act on 6 Jan": [
+   "https://www.livelaw.in/top-stories/supreme-court-to-hear-plea-challenging-delimitation-law-on-jan-6-says-judicial-review-over-constitution-amendment-is-limited-562581",
+   "https://www.barandbench.com/news/supreme-court-agrees-to-hear-delimitation-law-challenge-on-jan-6-but-says-its-role-is-limited",
+   "https://www.republicworld.com/india/sc-to-hear-plea-challenging-107th-constitutional-amendment-delimitation-act-on-jan-6-2026-12-15-143348"
+  ],
+  "Lok Sabha has 543 seats today": [
+   "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications",
+   "https://www.dtnext.in/news/national/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation"
+  ]
+ },
+ "idly_maths": [
+  "80 x 1.5 = 120 (UP)",
+  "20 x 1.5 = 30 (Keralam)",
+  "gap 80-20 = 60 -> 120-30 = 90",
+  "543 / 3 = 181"
+ ],
+ "baseline": "python3 -m pipeline.baseline check run (Telangana/Keralam/Karnataka story; no Tamil Nadu claim on the card or caption). Printed no STOP; log notes the 12 Nov plan (+50% per state).",
+ "photo": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/LeglislativeBuilding_Hyderabad.jpg/3840px-LeglislativeBuilding_Hyderabad.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LeglislativeBuilding_Hyderabad.jpg",
+  "original_source": "https://www.flickr.com/photos/thotfulspot/407280308/",
+  "licence": "CC BY 2.0",
+  "author": "thotfulspot",
+  "w": 3840,
+  "h": 2880,
+  "original_size": "2560x1920. upload.wikimedia.org returned HTTP 429 on every try (6 retries over ~2 min); used Commons' own 3840 px rendition of the 2560x1920 original (thumb.wikimedia.org), which carries the original's full detail (side-by-side check vs the 1920 px copy). Flickr's largest public size is 1024 px.",
+  "file": "_work/2026-12-30-hourly-1957/desks/idlynews/tg_legis_3840.jpg",
+  "what_it_shows": "The white domed towers of the legislature complex at Public Gardens, Hyderabad (Commons caption: 'Former legislative building of Unified AP in 2007'), seat of the Telangana Legislature since 2014; road traffic in front; no identifiable person (riders small, helmeted, backs to camera).",
+  "faces": 0,
+  "viewed": true
+ },
+ "framing": {
+  "photo": "_work/2026-12-30-hourly-1957/desks/idlynews/frame_tg_legis2/cover_source.png",
+  "focal": [
+   0.535,
+   0.5
+  ],
+  "zoom": 1.0,
+  "upscale": 0.47,
+  "full_bleed": true,
+  "note": "focal 0.535 keeps all four towers whole (0.56 cut the left tower); main dome top ~255 px down, below the logo band; traffic light/sign sit at the left sixth, not centre"
+ },
+ "credit": "Photo: thotfulspot / Wikimedia Commons, CC BY 2.0"
+}

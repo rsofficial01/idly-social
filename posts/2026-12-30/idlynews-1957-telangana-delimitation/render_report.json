@@ -1,0 +1,80 @@
+[
+ {
+  "size": 74,
+  "lines": 3,
+  "overflow": false,
+  "top": 1028,
+  "credit_line": "Photo: thotfulspot / Wikimedia Commons, CC BY 2.0",
+  "slug": "idlynews-1957-telangana-delimitation",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-30/idlynews-1957-telangana-delimitation/01.jpg",
+  "scale": 0.469
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: LiveLaw, Bar & Bench, Al Jazeera, PTI, IANS",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1957-telangana-delimitation",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlynews-1957-telangana-delimitation/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 192,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Adopted 30 Dec. Sources: PTI, IANS, UNI",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1957-telangana-delimitation",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlynews-1957-telangana-delimitation/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 304,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: LiveLaw, Bar & Bench, AIR, South First, The News Mill, PTI",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlynews-1957-telangana-delimitation",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlynews-1957-telangana-delimitation/04.jpg",
+  "scale": null
+ }
+]

@@ -1,0 +1,65 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-1957-telangana-delimitation",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "PTI",
+  "IANS",
+  "UNI",
+  "LiveLaw",
+  "Bar & Bench",
+  "Al Jazeera",
+  "AIR",
+  "South First",
+  "The News Mill"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Delimitation: UP Gains 40 Seats, Keralam 10. Telangana Assembly Says No",
+   "photo": "_work/2026-12-30-hourly-1957/desks/idlynews/frame_tg_legis2/cover_source.png",
+   "photo_credit": "Photo: thotfulspot / Wikimedia Commons, CC BY 2.0",
+   "focal": [
+    0.535,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "+50%",
+   "stat_label": "More Lok Sabha Seats for Every State",
+   "bullets": [
+    "The law lifts the Lok Sabha cap from 550 to 850",
+    "UP: 80 to 120. Keralam: 20 to 30 (idly's maths)",
+    "Revanth Reddy: the UP-Keralam gap grows from 60 to 90"
+   ],
+   "credit_line": "Sources: LiveLaw, Bar & Bench, Al Jazeera, PTI, IANS"
+  },
+  {
+   "type": "detail",
+   "stat": "181 OF 543",
+   "stat_label": "Seats for Women: Telangana's Counter-Proposal",
+   "bullets": [
+    "Resolution: withdraw the law, keep today's 543 seats",
+    "CM Revanth Reddy proposes reserving 181 for women",
+    "BJP MLAs tore copies; BRS's KTR called it \"unilateral\""
+   ],
+   "credit_line": "Adopted 30 Dec. Sources: PTI, IANS, UNI"
+  },
+  {
+   "type": "detail",
+   "stat": "6 JAN",
+   "stat_label": "Supreme Court Hears the Delimitation Law Challenge",
+   "bullets": [
+    "10 Dec: Keralam's Assembly voted down ratification",
+    "22 Dec: Karnataka's Assembly passed a resolution against it",
+    "KTR: the law already has assent and is gazetted"
+   ],
+   "credit_line": "Sources: LiveLaw, Bar & Bench, AIR, South First, The News Mill, PTI"
+  }
+ ]
+}
