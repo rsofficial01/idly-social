@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: Nike",
+  "slug": "idlyhype-0756-sb-af1-black",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-30/idlyhype-0756-sb-af1-black/01.jpg",
+  "scale": 0.562
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks (checked 30 Dec), Nike, VegNonVeg",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-sb-af1-black",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlyhype-0756-sb-af1-black/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 304,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Superkicks, Nike Singapore, Nike Philippines, Highsnobiety, Sneaker News",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-sb-af1-black",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlyhype-0756-sb-af1-black/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: Superkicks, Highsnobiety, Sneaker News, Deccan Herald, The Hans India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-0756-sb-af1-black",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlyhype-0756-sb-af1-black/04.jpg",
+  "scale": null
+ }
+]

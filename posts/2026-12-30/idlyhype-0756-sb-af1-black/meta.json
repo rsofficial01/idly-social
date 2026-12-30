@@ -1,0 +1,97 @@
+{
+ "account": "idlyhype",
+ "slug": "idlyhype-0756-sb-af1-black",
+ "headline": "Nike's All-Black SB AF1: ₹937 Less in India Than the US",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none",
+ "tags": [],
+ "tag_evidence": "No tag: Nike's Instagram handle is not linked on the Nike launch pages or nike.com/sg pages checked (no instagram.com link found), so not confirmed on its own site this run.",
+ "sources": [
+  "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite",
+  "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite.js",
+  "https://www.vegnonveg.com/products/nike-sb-air-force-1-navyblack",
+  "https://www.nike.com/ph/launch/t/nike-sb-air-force-1-low-black",
+  "https://www.nike.com/sg/launch/t/nike-sb-air-force-1-low-black",
+  "https://www.highsnobiety.com/p/nike-sb-air-force-1-black/",
+  "https://sneakernews.com/2026/12/29/nike-sb-air-force-1-triple-black-hm8517-002/",
+  "https://www.deccanherald.com/business/markets/rupee-slips-2-paise-to-9360-against-us-dollar-as-crude-prices-rise-4271169",
+  "https://www.thehansindia.com/business/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar-1157224"
+ ],
+ "facts": {
+  "Superkicks lists Nike SB Air Force 1 HM8517-002 (Black/Black-Black-Anthracite) at ₹10,295; published 29 Dec; UK 7-11 all available when checked 30 Dec ~08:00 IST": [
+   "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite",
+   "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite.js (variants available: true; published_at 2026-12-29T14:55+05:30)"
+  ],
+  "Same SB AF1 model (HM8517-400 navy/black) at ₹10,295 at VegNonVeg": [
+   "https://www.vegnonveg.com/products/nike-sb-air-force-1-navyblack",
+   "https://www.vegnonveg.com/search?q=HM8517"
+  ],
+  "Plush padded collar; outsole with forefoot pivot circle (Nike product copy)": [
+   "https://www.nike.com/ph/launch/t/nike-sb-air-force-1-low-black",
+   "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite"
+  ],
+  "8 Jan release on Nike SNKRS Singapore (SGD 175) and Philippines (₱6,695)": [
+   "https://www.nike.com/sg/launch/t/nike-sb-air-force-1-low-black",
+   "https://www.nike.com/ph/launch/t/nike-sb-air-force-1-low-black"
+  ],
+  "US price $120": [
+   "https://www.highsnobiety.com/p/nike-sb-air-force-1-black/",
+   "https://sneakernews.com/2026/12/29/nike-sb-air-force-1-triple-black-hm8517-002/"
+  ],
+  "US: Highsnobiety says from 7 Jan (select stores, skate shops; Black Sheep 8 Jan); Sneaker News says Spring 2027 via Nike and skate shops - shown as 'reports differ'": [
+   "https://www.highsnobiety.com/p/nike-sb-air-force-1-black/",
+   "https://sneakernews.com/2026/12/29/nike-sb-air-force-1-triple-black-hm8517-002/"
+  ],
+  "Second all-black SB AF1 after a near-identical pair earlier/summer 2026": [
+   "https://sneakernews.com/2026/12/29/nike-sb-air-force-1-triple-black-hm8517-002/",
+   "https://www.highsnobiety.com/p/nike-sb-air-force-1-black/"
+  ],
+  "Rupee closed at 93.60 per dollar on 29 Dec": [
+   "https://www.deccanherald.com/business/markets/rupee-slips-2-paise-to-9360-against-us-dollar-as-crude-prices-rise-4271169",
+   "https://www.thehansindia.com/business/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar-1157224"
+  ],
+  "idly's maths: 120 x 93.60 = ₹11,232; 11,232 - 10,295 = ₹937": [
+   "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite",
+   "https://www.highsnobiety.com/p/nike-sb-air-force-1-black/",
+   "https://sneakernews.com/2026/12/29/nike-sb-air-force-1-triple-black-hm8517-002/",
+   "https://www.deccanherald.com/business/markets/rupee-slips-2-paise-to-9360-against-us-dollar-as-crude-prices-rise-4271169",
+   "https://www.thehansindia.com/business/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar-1157224"
+  ],
+  "Superkicks listed it 29 Dec, 10 days before Nike SG/PH's 8 Jan (29 Dec -> 8 Jan = 10 days)": [
+   "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite.js (published_at 2026-12-29T14:55+05:30)",
+   "https://www.nike.com/sg/launch/t/nike-sb-air-force-1-low-black",
+   "https://www.nike.com/ph/launch/t/nike-sb-air-force-1-low-black"
+  ]
+ },
+ "photo_source": {
+  "page": "https://www.nike.com/ph/launch/t/nike-sb-air-force-1-low-black",
+  "also_on": "https://www.nike.com/sg/launch/t/nike-sb-air-force-1-low-black",
+  "image_url": "https://static.nike.com/a/images/w_1920,q_auto,f_auto/c41c6fd7-8e84-4bf3-970c-e37c61ce8dc5/nike-sb-air-force-1-low-black-hm8517-002-release-date.jpg",
+  "licence": "Nike's own official SNKRS launch imagery for the Nike SB Air Force 1 Low 'Black' (HM8517-002), on Nike's own launch pages (brand imagery, editorial use), credited Image: Nike",
+  "author": "Nike",
+  "owner": "Nike",
+  "size": [
+   1920,
+   2400
+  ],
+  "subject": "Nike's studio close-up of the all-black Nike SB Air Force 1 Low (HM8517-002): black suede upper, black laces, tonal Swoosh, Nike tongue label and silver 'SB-1' lace dubrae, on black; no people, no watermark",
+  "faces": 0,
+  "local": "_work/2026-12-30-hourly-0756/desks/idlyhype/sb3.jpg",
+  "framing": {
+   "tool": "python3 -m pipeline.framing",
+   "photo": "_work/2026-12-30-hourly-0756/desks/idlyhype/frame3/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 0.56,
+   "faces": 0,
+   "ok": true
+  },
+  "credit": "Image: Nike",
+  "viewed": true
+ }
+}

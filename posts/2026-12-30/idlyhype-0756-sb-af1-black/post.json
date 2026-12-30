@@ -1,0 +1,60 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-0756-sb-af1-black",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Superkicks",
+  "VegNonVeg",
+  "Nike",
+  "Highsnobiety",
+  "Sneaker News"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Nike's All-Black SB AF1: ₹937 Less in India Than the US",
+   "photo": "_work/2026-12-30-hourly-0756/desks/idlyhype/frame3/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹10,295",
+   "stat_label": "Superkicks' Price for Nike's All-Black SB AF1",
+   "bullets": [
+    "Listed 29 Dec; UK 7-11 in stock on 30 Dec",
+    "Padded skate collar, pivot-circle outsole grip",
+    "VegNonVeg has the navy pair at ₹10,295 too"
+   ],
+   "credit_line": "Sources: Superkicks (checked 30 Dec), Nike, VegNonVeg"
+  },
+  {
+   "type": "detail",
+   "stat": "8 JAN",
+   "stat_label": "Nike's Release Date in Singapore and the Philippines",
+   "bullets": [
+    "Superkicks listed it 10 days earlier, on 29 Dec",
+    "US: $120; 7 Jan or spring, reports differ",
+    "Second all-black SB AF1, after a summer pair"
+   ],
+   "credit_line": "Sources: Superkicks, Nike Singapore, Nike Philippines, Highsnobiety, Sneaker News"
+  },
+  {
+   "type": "detail",
+   "stat": "₹937",
+   "stat_label": "SB AF1: How Much Less India Pays",
+   "bullets": [
+    "$120 at 29 Dec's ₹93.60 close = ₹11,232",
+    "India's MRP includes GST; US price is pre-tax"
+   ],
+   "credit_line": "idly's maths. Sources: Superkicks, Highsnobiety, Sneaker News, Deccan Herald, The Hans India"
+  }
+ ]
+}
