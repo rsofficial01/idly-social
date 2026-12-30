@@ -1,0 +1,62 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-0756-survivalists-free",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Epic Games Store",
+  "Steam",
+  "Team17",
+  "ComicBook",
+  "Beebom",
+  "GameRant"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "This Monkey-Training Survival Game Is Free Till 9:30 PM Tonight",
+   "photo": "_work/2026-12-30-hourly-0756/desks/idlynerd/frame2/cover_source.png",
+   "photo_credit": "Image: Team17 (via Steam)",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "9:30 PM",
+   "stat_label": "The Survivalists Is Free on Epic Till Tonight",
+   "bullets": [
+    "Epic's offer ends 16:00 UTC, Wednesday 30 December",
+    "Needs a free Epic account; for Windows PCs",
+    "Epic says a claimed game stays in your library"
+   ],
+   "credit_line": "idly's IST conversion. Sources: Epic Games Store, ComicBook"
+  },
+  {
+   "type": "detail",
+   "stat": "₹1,999",
+   "stat_label": "The Survivalists' List Price on Steam in India",
+   "bullets": [
+    "₹199 in Steam's Winter Sale, which ends 4 January",
+    "Train monkeys to do chores or fight beside you",
+    "By Team17, out 9 October 2020; up to 4 players"
+   ],
+   "credit_line": "Sources: Steam, Team17"
+  },
+  {
+   "type": "detail",
+   "stat": "₹17,556",
+   "stat_label": "13 Epic Freebies at Steam India List Prices",
+   "bullets": [
+    "One free game a day since 17 December",
+    "Alien: Isolation priciest at ₹3,325, Fortune Seller cheapest at ₹345",
+    "The Survivalists, at ₹1,999, is the third priciest"
+   ],
+   "credit_line": "idly's maths. Sources: Steam, Beebom, GameRant"
+  }
+ ]
+}

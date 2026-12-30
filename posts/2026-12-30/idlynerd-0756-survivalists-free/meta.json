@@ -1,0 +1,86 @@
+{
+ "account": "idlynerd",
+ "slug": "idlynerd-0756-survivalists-free",
+ "headline": "This Monkey-Training Survival Game Is Free Till 9:30 PM Tonight",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none",
+ "tags": [
+  "team17ltd"
+ ],
+ "tag_evidence": "Team17's own site links https://www.instagram.com/team17ltd in the footer of https://www.team17.com/ and of The Survivalists page https://www.team17.com/games/the-survivalists-2 (checked 30 Dec 2026, 08:15 IST). The cover is Team17's own store screenshot.",
+ "sources": [
+  "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=IN&allowCountries=IN",
+  "https://comicbook.com/gaming/news/epic-games-store-launcher-pc-game-free-december-29-2026/",
+  "https://store.steampowered.com/api/appdetails?appids=897450&cc=in",
+  "https://store.steampowered.com/app/897450/The_Survivalists/",
+  "https://www.team17.com/games/the-survivalists-2",
+  "https://beebom.com/epic-games-holiday-free-games-2026/",
+  "https://gamerant.com/epic-games-store-free-games-list/",
+  "https://www.epicgames.com/help/c-202300000001642/c-202300000001639/a202300000016075?lang=en-US"
+ ],
+ "facts": {
+  "Free on Epic 29 Dec 16:00 UTC to 30 Dec 16:00 UTC (= 9:30 PM IST, idly's conversion)": [
+   "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=IN&allowCountries=IN",
+   "https://comicbook.com/gaming/news/epic-games-store-launcher-pc-game-free-december-29-2026/",
+   "https://beebom.com/epic-games-holiday-free-games-2026/"
+  ],
+  "Needs a free Epic account; a claimed game stays in your library (Epic says)": [
+   "https://www.epicgames.com/help/c-202300000001642/c-202300000001639/a202300000016075?lang=en-US",
+   "https://beebom.com/epic-games-free-games-list/amp"
+  ],
+  "Windows PC": [
+   "https://store.steampowered.com/api/appdetails?appids=897450&cc=in",
+   "https://store.epicgames.com/p/the-survivalists-a43bfc"
+  ],
+  "Team17 game, set in The Escapists universe, out 9 October 2020": [
+   "https://store.steampowered.com/api/appdetails?appids=897450&cc=in",
+   "https://www.team17.com/games/the-survivalists-2",
+   "https://comicbook.com/gaming/news/epic-games-store-launcher-pc-game-free-december-29-2026/"
+  ],
+  "Explore, build, craft, train monkeys (chores, back you up in fights); up to three friends (4 players)": [
+   "https://store.steampowered.com/app/897450/The_Survivalists/",
+   "https://www.team17.com/games/the-survivalists-2"
+  ],
+  "Steam India list ₹1,999; ₹199 in the Winter Sale ending 4 January": [
+   "https://store.steampowered.com/api/appdetails?appids=897450&cc=in",
+   "https://store.steampowered.com/app/897450/The_Survivalists/"
+  ],
+  "13 one-day Epic freebies since 17 Dec (Sandrock, PlateUp!, 1000xRESIST, Graveyard Keeper, Demonic Mahjong, Dungeon Clawler, Fortune Seller, Sea of Stars: Sunset Edition, Deathloop, UNBEATABLE, Monument Valley 3, Alien: Isolation, The Survivalists)": [
+   "https://beebom.com/epic-games-holiday-free-games-2026/",
+   "https://gamerant.com/epic-games-store-free-games-list/"
+  ],
+  "Steam India list prices sum to ₹17,556 (1,899+880+880+880+770+690+345+1,500+2,499+1,215+674+3,325+1,999); Alien: Isolation ₹3,325 priciest, Fortune Seller ₹345 cheapest, The Survivalists third": [
+   "https://store.steampowered.com/api/storesearch/?term=<title>&cc=IN",
+   "https://store.steampowered.com/api/appdetails?appids=214490&cc=in"
+  ]
+ },
+ "photo_source": {
+  "page": "https://store.steampowered.com/app/897450/The_Survivalists/",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/ss_7831199e74297f28d817ee09ca8d39dcf8147c9c.1920x1080.jpg",
+  "licence": "Official publisher store screenshot (Team17's own Steam store media), used with credit for editorial coverage of the giveaway",
+  "author": "Team17",
+  "owner": "Team17",
+  "size": [
+   1920,
+   1080
+  ],
+  "subject": "In-game screenshot of The Survivalists: a castaway fights a glowing skeleton in a torch-lit temple, a monkey and a second castaway nearby; illustrated, no real people, no text, no watermark",
+  "crop": "plain crop x 180-948, y 0-960 (768x960, 4:5), no compositing: _work/2026-12-30-hourly-0756/desks/idlynerd/surv/ss10_crop2.png (re-cropped so the temple fire sits below the headline, not behind '9:30')",
+  "framing": {
+   "ok": true,
+   "photo": "_work/2026-12-30-hourly-0756/desks/idlynerd/frame2/cover_source.png",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "upscale": 1.41,
+   "faces": 0,
+   "note": "enlarged and sharpened"
+  },
+  "credit": "Image: Team17 (via Steam)",
+  "viewed": true
+ }
+}
