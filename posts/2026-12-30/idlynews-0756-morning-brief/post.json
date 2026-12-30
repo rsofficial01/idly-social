@@ -1,0 +1,93 @@
+{
+ "acct": "idlynews",
+ "slug": "idlynews-0756-morning-brief",
+ "date": "30 Dec 2026",
+ "format": "brief",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "The Hindu",
+  "Indian Express",
+  "Hindustan Times",
+  "PRS Legislative Research",
+  "DT Next (PTI)",
+  "Greater Kashmir (PTI)",
+  "Deccan Herald",
+  "The Quint",
+  "Business Standard",
+  "Deccan Chronicle",
+  "TRT World",
+  "theSun (AFP)",
+  "UN News",
+  "CBS News"
+ ],
+ "case_ok": [],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Railways Bill Clears Parliament: ₹3,000 Fine for Stone-Pelting at Trains",
+   "photo": "_work/2026-12-30-hourly-0756/desks/idlynews/frame_ls/cover_source.png",
+   "photo_credit": "Photo: Ministry of Parliamentary Affairs / PIB, GODL-India",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "6 OF 13",
+   "stat_label": "New Bills Passed by Both Houses So Far",
+   "bullets": [
+    "Railways: wider RPF powers, ₹3,000 fine for stone-pelting at trains",
+    "GST: Bills drop officers' arrest powers; prosecution only above ₹5 crore",
+    "Also passed: anti-doping Bill; Delhi demolition shield extended to 2030"
+   ],
+   "credit_line": "Final sitting 30 Dec; idly's count. Sources: PRS, The Hindu, Indian Express, HT, DT Next (PTI)"
+  },
+  {
+   "type": "detail",
+   "stat": "2.30 CRORE",
+   "stat_label": "Voters on Jharkhand's Final Roll After SIR",
+   "bullets": [
+    "Down from 2.65 crore: 34.19 lakh fewer, about 13% (idly's maths)",
+    "CEO: 45.28 lakh names deleted; Ranchi district had the most flagged",
+    "Left off: appeal within 15 days, by 13 Jan"
+   ],
+   "credit_line": "Roll published 29 Dec; appeal date by idly's maths. Sources: IE, The Hindu, HT, UNI"
+  },
+  {
+   "type": "detail",
+   "stat": "38 OF 38",
+   "stat_label": "Tamil Nadu Districts Now Declared Drought-Hit",
+   "bullets": [
+    "₹6,000 crore: half for relief and water, half for rural jobs",
+    "Chennai, Coimbatore among 14 added to the 24 of 23 Dec",
+    "In January 2017, all 32 districts at the time were declared drought-hit"
+   ],
+   "credit_line": "Declared 29 Dec. Sources: The Hindu, IE, Deccan Herald; 2017: The Quint, Business Standard"
+  },
+  {
+   "type": "detail",
+   "stat": "17",
+   "stat_label": "Indians Aboard Ship Hit by Drone Near Hormuz",
+   "bullets": [
+    "One seafarer died of injuries; India says the other 16 are safe",
+    "MV Ocean Freedom was hit Monday, then diverted to Khor Fakkan, UAE",
+    "India calls ship attacks a 'grave concern'; no attacker named"
+   ],
+   "credit_line": "Attack on 28 Dec. Sources: Indian Express, TRT World, theSun (AFP)"
+  },
+  {
+   "type": "detail",
+   "stat": "29 DEC",
+   "stat_label": "UN Security Council Holds Emergency Meeting on Cuba",
+   "bullets": [
+    "Held after Monday's US strikes in Havana",
+    "UN chief António Guterres urged maximum restraint",
+    "US envoy: Trump 'did his duty'; Cuba says it poses no threat"
+   ],
+   "credit_line": "New York time. Sources: UN News, CBS News, The Hindu"
+  }
+ ]
+}
