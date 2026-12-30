@@ -1,0 +1,52 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-1957-boi-cyber-fraud",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": ["Inc42", "Digit", "The Daily Jagran", "The Hans India", "Upstox", "Reuters", "Business Today", "RBI"],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Bank of India Tells Police: ₹5.2 Crore Gone From 67 Customers",
+   "photo": "_work/2026-12-30-hourly-1957/desks/idlytech/frame_boi_atg2/cover_source.png",
+   "photo_credit": "Photo: AroundTheGlobe / Wikimedia Commons, CC BY-SA 3.0",
+   "focal": [0.45, 0.5],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "₹1",
+   "stat_label": "What Bank of India's Security Check Allegedly Logged",
+   "bullets": [
+    "Far larger sums actually moved, reports say",
+    "175 of 223 attempts went through, the complaint says",
+    "29 attempts from 29 IP addresses in two hours"
+   ],
+   "credit_line": "Sources: Inc42, Digit, The Daily Jagran"
+  },
+  {
+   "type": "detail",
+   "stat": "384",
+   "stat_label": "Cyber Incidents at RBI-Regulated Firms in 2026",
+   "bullets": [
+    "181 in all of 2025: over twice as many",
+    "Losses: ₹419 crore vs ₹76 crore, about 5.5x",
+    "Up to 21 Dec; Rajya Sabha reply, 29 Dec"
+   ],
+   "credit_line": "idly's maths. Sources: The Hans India (IANS), Upstox, Inc42"
+  },
+  {
+   "type": "detail",
+   "stat": "1930",
+   "stat_label": "Call If Money Leaves Without Your Consent",
+   "bullets": [
+    "Or report it at cybercrime.gov.in",
+    "Tell your bank at once too",
+    "Bank's own failure? RBI: zero liability for you"
+   ],
+   "credit_line": "Sources: RBI, Business Today, Inc42"
+  }
+ ]
+}

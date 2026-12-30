@@ -1,0 +1,17 @@
+Bank of India has told police that over ₹5.2 crore was taken from 67 customers' accounts in 175 unauthorised transactions, out of 223 attempts. The Maharashtra Nodal Cyber Police have registered an FIR; those behind it are not yet identified (Inc42, Digit, The Daily Jagran, Gujarat Samachar).
+
+According to reports, investigators found two alleged gaps: the multi-factor check logged the transfers as ₹1 while far larger sums moved, and beneficiary details were manipulated. Reports say that let the transactions clear the bank's fraud-risk system without extra authentication. The bank's fraud team found 29 suspicious attempts from 29 IP addresses in about two hours (Inc42, Digit, The Daily Jagran).
+
+It is not the only lender hit this month. Axis Bank told the stock exchanges on 27 December that it had detected a cybersecurity incident, with no impact on operations, it said (Reuters, Free Press Journal, Inc42). Reports say a compromised vendor system at Jio Payments Bank let about ₹3.6 crore out on 19 December (Inc42, Business Today, Digit).
+
+Across RBI-regulated entities, 384 cyber incidents were reported in 2026 up to 21 December, against 181 in all of 2025, and reported losses were ₹419.23 crore against ₹76.08 crore, Minister of State for Finance Pankaj Chaudhary told the Rajya Sabha on 29 December (IANS via The Hans India, Upstox, Inc42). By idly's maths, that is more than twice the incidents and about 5.5 times the losses; the ministry says losses could come down after recoveries.
+
+If money leaves your account without your consent, call 1930 or report it at cybercrime.gov.in, and tell your bank at once. Under RBI's rules, a customer has zero liability when the loss comes from the bank's own failure (RBI, Business Today).
+
+Did any of your bank apps stop working this week?
+
+Sources: Inc42, Digit, The Daily Jagran, Gujarat Samachar, The Hans India (IANS), Upstox, Reuters, Free Press Journal, Business Today, RBI
+
+#CyberSecurity #BankOfIndia #Banking #DigitalPayments #idlytech
+
+Photo: AroundTheGlobe / Wikimedia Commons, CC BY-SA 3.0

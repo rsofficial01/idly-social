@@ -1,0 +1,134 @@
+{
+ "account": "idlytech",
+ "slug": "idlytech-1957-boi-cyber-fraud",
+ "headline": "Bank of India Tells Police: ₹5.2 Crore Gone From 67 Customers",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none: news carousel (cover + 3 detail slides); follow-up to the 26 Dec bank-cyber-wave post with new milestones (first customer-account losses at Bank of India, Parliament's 2026 count) and a new cover still",
+ "tags": [],
+ "tag_evidence": {},
+ "sources": [
+  "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore",
+  "https://cybercrime.gov.in/",
+  "https://english.gujaratsamachar.com/news/business/bank-of-india-cyber-fraud-rs-522-crore-stolen-from-67-customer-accounts-fraudsters-allegedly-bypassed-mfa-83977837187",
+  "https://freepressjournal.in/tech/axis-bank-reports-a-cybersecurity-incident-says-banking-services-unaffected",
+  "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+  "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+  "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
+  "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+  "https://news24online.com/business/lost-money-in-a-bank-cyber-fraud-new-rbi-rules-from-january-1-will-help-you-claim-it-back/965503/",
+  "https://upstox.com/news/business-news/latest-updates/cyber-incidents-at-banks-financial-institutions-surge-to-384-in-2026-losses-cross-419-crore/article-205819/",
+  "https://www.businesstoday.in/personal-finance/story/rbi-rules-2027-from-rs25000-fraud-compensation-to-fd-rates-9-banking-changes-you-should-know-575368-2026-12-23",
+  "https://www.businesstoday.in/technology/news/story/jio-payments-bank-cyber-fraud-rs3-63-crore-lost-through-third-party-system-breach-575824-2026-12-28",
+  "https://www.digit.in/news/general/bank-of-india-reports-rs-52-crore-cyber-fraud-involving-67-customers-and-175-transactions-check-details.html",
+  "https://www.digit.in/news/general/jio-payments-bank-cyberattack-over-100-transactions-led-to-theft-of-rs-3-63-crore-full-story-in-5-points.html",
+  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11040",
+  "https://www.siasat.com/how-to-keep-your-bank-account-safe-amid-fresh-cyberattacks-3607743/",
+  "https://www.thedailyjagran.com/india/news/bank-of-india-cyber-attack-hackers-steal-rs-522-crore-from-customers-alter-multifactor-authentication-10341828",
+  "https://www.thehansindia.com/business/cybersecurity-losses-at-financial-institutions-surge-over-fivefold-to-rs-419-crore-in-2026-govt-1157309",
+  "https://www.thestar.com.my/tech/tech-news/2026/12/28/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations"
+ ],
+ "facts": {
+  "Bank of India told police (complaint to Maharashtra Nodal Cyber Police, FIR registered) that over ₹5.2 crore (₹5.22 crore) was taken from 67 customers' accounts": [
+   "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+   "https://www.digit.in/news/general/bank-of-india-reports-rs-52-crore-cyber-fraud-involving-67-customers-and-175-transactions-check-details.html",
+   "https://www.thedailyjagran.com/india/news/bank-of-india-cyber-attack-hackers-steal-rs-522-crore-from-customers-alter-multifactor-authentication-10341828",
+   "https://english.gujaratsamachar.com/news/business/bank-of-india-cyber-fraud-rs-522-crore-stolen-from-67-customer-accounts-fraudsters-allegedly-bypassed-mfa-83977837187"
+  ],
+  "175 unauthorised transactions succeeded out of 223 attempts": [
+   "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+   "https://www.digit.in/news/general/bank-of-india-reports-rs-52-crore-cyber-fraud-involving-67-customers-and-175-transactions-check-details.html",
+   "https://www.thedailyjagran.com/india/news/bank-of-india-cyber-attack-hackers-steal-rs-522-crore-from-customers-alter-multifactor-authentication-10341828",
+   "https://english.gujaratsamachar.com/news/business/bank-of-india-cyber-fraud-rs-522-crore-stolen-from-67-customer-accounts-fraudsters-allegedly-bypassed-mfa-83977837187"
+  ],
+  "Those behind it not yet identified": [
+   "https://www.thedailyjagran.com/india/news/bank-of-india-cyber-attack-hackers-steal-rs-522-crore-from-customers-alter-multifactor-authentication-10341828",
+   "https://english.gujaratsamachar.com/news/business/bank-of-india-cyber-fraud-rs-522-crore-stolen-from-67-customer-accounts-fraudsters-allegedly-bypassed-mfa-83977837187"
+  ],
+  "Alleged: MFA check logged the transactions as ₹1 while larger sums moved; beneficiary details manipulated; cleared fraud-risk system without extra authentication": [
+   "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+   "https://www.digit.in/news/general/bank-of-india-reports-rs-52-crore-cyber-fraud-involving-67-customers-and-175-transactions-check-details.html",
+   "https://www.thedailyjagran.com/india/news/bank-of-india-cyber-attack-hackers-steal-rs-522-crore-from-customers-alter-multifactor-authentication-10341828",
+   "https://english.gujaratsamachar.com/news/business/bank-of-india-cyber-fraud-rs-522-crore-stolen-from-67-customer-accounts-fraudsters-allegedly-bypassed-mfa-83977837187"
+  ],
+  "29 suspicious attempts from 29 IP addresses in about two hours": [
+   "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+   "https://www.digit.in/news/general/bank-of-india-reports-rs-52-crore-cyber-fraud-involving-67-customers-and-175-transactions-check-details.html",
+   "https://www.thedailyjagran.com/india/news/bank-of-india-cyber-attack-hackers-steal-rs-522-crore-from-customers-alter-multifactor-authentication-10341828",
+   "https://english.gujaratsamachar.com/news/business/bank-of-india-cyber-fraud-rs-522-crore-stolen-from-67-customer-accounts-fraudsters-allegedly-bypassed-mfa-83977837187"
+  ],
+  "Axis Bank told the exchanges on 27 Dec (Sunday) it detected a cybersecurity incident; preliminary assessment: no impact on operations": [
+   "https://www.thestar.com.my/tech/tech-news/2026/12/28/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations",
+   "https://freepressjournal.in/tech/axis-bank-reports-a-cybersecurity-incident-says-banking-services-unaffected",
+   "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/"
+  ],
+  "Jio Payments Bank: compromised third-party vendor system; about ₹3.6 crore (₹3.63 crore) out on 19 Dec, reports say": [
+   "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+   "https://www.businesstoday.in/technology/news/story/jio-payments-bank-cyber-fraud-rs3-63-crore-lost-through-third-party-system-breach-575824-2026-12-28",
+   "https://www.digit.in/news/general/jio-payments-bank-cyberattack-over-100-transactions-led-to-theft-of-rs-3-63-crore-full-story-in-5-points.html"
+  ],
+  "384 cyber incidents at RBI-regulated entities in 2026 up to 21 Dec vs 181 in 2025": [
+   "https://www.thehansindia.com/business/cybersecurity-losses-at-financial-institutions-surge-over-fivefold-to-rs-419-crore-in-2026-govt-1157309",
+   "https://upstox.com/news/business-news/latest-updates/cyber-incidents-at-banks-financial-institutions-surge-to-384-in-2026-losses-cross-419-crore/article-205819/",
+   "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
+   "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore"
+  ],
+  "Reported losses ₹419.23 crore (2026, to 21 Dec) vs ₹76.08 crore (2025)": [
+   "https://www.thehansindia.com/business/cybersecurity-losses-at-financial-institutions-surge-over-fivefold-to-rs-419-crore-in-2026-govt-1157309",
+   "https://upstox.com/news/business-news/latest-updates/cyber-incidents-at-banks-financial-institutions-surge-to-384-in-2026-losses-cross-419-crore/article-205819/",
+   "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
+   "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore"
+  ],
+  "MoS Finance Pankaj Chaudhary, written reply in Rajya Sabha, Tuesday 29 Dec": [
+   "https://www.thehansindia.com/business/cybersecurity-losses-at-financial-institutions-surge-over-fivefold-to-rs-419-crore-in-2026-govt-1157309",
+   "https://upstox.com/news/business-news/latest-updates/cyber-incidents-at-banks-financial-institutions-surge-to-384-in-2026-losses-cross-419-crore/article-205819/",
+   "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/"
+  ],
+  "Ministry: losses could come down after recoveries": [
+   "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+   "https://upstox.com/news/business-news/latest-updates/cyber-incidents-at-banks-financial-institutions-surge-to-384-in-2026-losses-cross-419-crore/article-205819/"
+  ],
+  "idly's maths: 384/181 = 2.12x (more than twice); 419.23/76.08 = 5.51x (about 5.5x)": [
+   "https://www.thehansindia.com/business/cybersecurity-losses-at-financial-institutions-surge-over-fivefold-to-rs-419-crore-in-2026-govt-1157309",
+   "https://upstox.com/news/business-news/latest-updates/cyber-incidents-at-banks-financial-institutions-surge-to-384-in-2026-losses-cross-419-crore/article-205819/"
+  ],
+  "Report unauthorised debits on helpline 1930 or cybercrime.gov.in, and to the bank": [
+   "https://cybercrime.gov.in/",
+   "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
+   "https://www.businesstoday.in/personal-finance/story/rbi-rules-2027-from-rs25000-fraud-compensation-to-fd-rates-9-banking-changes-you-should-know-575368-2026-12-23"
+  ],
+  "RBI rules: zero customer liability when the loss comes from the bank's own failure (negligence/deficiency/security breach)": [
+   "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11040",
+   "https://www.businesstoday.in/personal-finance/story/rbi-rules-2027-from-rs25000-fraud-compensation-to-fd-rates-9-banking-changes-you-should-know-575368-2026-12-23",
+   "https://news24online.com/business/lost-money-in-a-bank-cyber-fraud-new-rbi-rules-from-january-1-will-help-you-claim-it-back/965503/"
+  ],
+  "Report to your bank at once (RBI advice)": [
+   "https://www.siasat.com/how-to-keep-your-bank-account-safe-amid-fresh-cyberattacks-3607743/",
+   "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11040"
+  ]
+ },
+ "photo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bank_of_India_Main_Branch_Mumbai_2.jpg",
+  "used_rendition": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bank_of_India_Main_Branch_Mumbai_2.jpg/1920px-Bank_of_India_Main_Branch_Mumbai_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_India_Main_Branch_Mumbai_2.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "AroundTheGlobe",
+  "description": "Bank of India Mumbai Main Branch building (Commons category 'Bank of India, Mumbai Main'), taken during the Wikipedia Takes Mumbai 1 photowalk",
+  "w": 1920,
+  "h": 1440,
+  "original_size": [
+   2592,
+   1944
+  ],
+  "note": "Commons 1920px standard rendition of the 2592x1944 original. The original (upload.wikimedia.org) and Special:FilePath were retried ~25 times from 20:21 to 20:40 IST and always refused with HTTP 429; Wikimedia's error says to use the standard thumbnail sizes (1920 is the largest standard size under 2592). Same file, author, licence.",
+  "file": "_work/2026-12-30-hourly-1957/desks/idlytech/boi_atg2.jpg",
+  "viewed": true,
+  "faces": 0,
+  "rejected": [
+   "Bank_of_India,_Mumbai.JPG (Karthik Nadar): dl.py face detected, blown-out sky",
+   "Bank_of_India_Main_Branch_Mumbai_1.jpg: dl.py face",
+   "Bank_of_India,_Mumbai_main_branch_as_viewed_from_left_side.jpg (DesiBoy101): dl.py face; right-side file already used by @idlynews"
+  ]
+ }
+}
