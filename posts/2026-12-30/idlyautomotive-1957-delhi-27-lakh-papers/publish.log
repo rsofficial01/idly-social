@@ -1,0 +1,22 @@
+{
+  "status": "posted",
+  "story_id": null,
+  "account": "idlyautomotive",
+  "media_id": "18202523923350043",
+  "permalink": "https://www.instagram.com/p/Dhk6TtDlIPQ/",
+  "posted_at": "2026-12-30T14:53:02+00:00",
+  "date": "2026-12-30",
+  "slot": "pm",
+  "images": [
+    "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-30/idlyautomotive-1957-delhi-27-lakh-papers/01.jpg",
+    "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-30/idlyautomotive-1957-delhi-27-lakh-papers/02.jpg",
+    "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-30/idlyautomotive-1957-delhi-27-lakh-papers/03.jpg",
+    "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-30/idlyautomotive-1957-delhi-27-lakh-papers/04.jpg"
+  ],
+  "score_total": 13
+}
+
+  warning: baseline (tn): this caption touches 12 known items, 7 needing care (tn-highest-debt-state: disputed, academic-wrongly-picked-up-instagram-2026: single_source, aiadmk-2011-land-grab-cells: alleged, aiadmk-2011-no-political-overtones-claim: single_source, aiadmk-2011-paramakudi-firing: disputed); run: python3 -m pipeline.baseline check --region tn --file <caption file>
+  @idlyautomotive: quota 2/25 used in the last 24h
+  container 18037153691881996 created; waiting for FINISHED
+  published @idlyautomotive: https://www.instagram.com/p/Dhk6TtDlIPQ/
