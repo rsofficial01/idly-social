@@ -1,0 +1,15 @@
+From Friday, 1 January 2027, mobile operators such as Jio, Airtel, Vi and BSNL must treat a wider set of failures as a "significant network outage", under TRAI's amended quality-of-service regulations released on 1 December (TRAI, Beebom, The Hans India). Until now that meant a whole district losing service for more than four hours. It now also covers more than 10% of an operator's cells across a licensed service area, usually a state-sized telecom circle, being down for over four hours (TRAI, Beebom, Gizbot).
+
+Each such outage must be reported to TRAI within 24 hours, and operators must post the affected area and the likely restoration time on their websites as soon as it happens (TRAI, The Hans India).
+
+The relief stays as it was. If an outage runs past 24 hours, prepaid users get their validity extended by the days lost and postpaid users get a proportional rent rebate on the next bill; more than 12 hours down in a calendar day counts as a full day (TRAI, Beebom, Gizbot). Some reports have said the new 10% trigger also earns compensation, but TRAI's regulation text ties the rebate and validity extension to district-wide outages (TRAI). By idly's maths, a district outage from 9 am Monday to 9 pm Tuesday counts as two days, so a 28-day plan would run 30.
+
+Coverage maps graded Excellent, Good, Fair or Limited for 2G, 3G, 4G and 5G follow from 1 April 2027 (TRAI, Beebom, The Hans India).
+
+Which network, if any, dropped out on you this week?
+
+Sources: TRAI, Beebom, Gizbot, The Hans India
+
+#TRAI #MobileNetwork #Telecom #Prepaid #idlytech
+
+Photo: Vizag Explore / Unsplash

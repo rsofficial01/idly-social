@@ -1,0 +1,80 @@
+[
+ {
+  "size": 88,
+  "lines": 3,
+  "overflow": false,
+  "top": 986,
+  "credit_line": "Photo: Vizag Explore / Unsplash",
+  "slug": "idlytech-0756-telco-outage-rules",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-30/idlytech-0756-telco-outage-rules/01.jpg",
+  "scale": 0.88
+ },
+ {
+  "stat": 132,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: TRAI, Beebom, The Hans India",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-telco-outage-rules",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlytech-0756-telco-outage-rules/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 184,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: TRAI, Beebom, Gizbot",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-telco-outage-rules",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlytech-0756-telco-outage-rules/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 264,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths. Sources: TRAI, Beebom, Gizbot",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlytech-0756-telco-outage-rules",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlytech-0756-telco-outage-rules/04.jpg",
+  "scale": null
+ }
+]

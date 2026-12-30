@@ -1,0 +1,60 @@
+{
+ "acct": "idlytech",
+ "slug": "idlytech-0756-telco-outage-rules",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "TRAI",
+  "Beebom",
+  "Gizbot",
+  "The Hans India"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "From Friday, Telcos Must Post Major Outages and Fix Times Online",
+   "photo": "_work/2026-12-30-hourly-0756/desks/idlytech/frame_vizag/cover_source.png",
+   "photo_credit": "Photo: Vizag Explore / Unsplash",
+   "focal": [
+    0.4125,
+    0.4864
+   ],
+   "zoom": 1.1
+  },
+  {
+   "type": "detail",
+   "stat": "10% OF CELLS",
+   "stat_label": "Down 4+ Hours Is Now a Major Outage",
+   "bullets": [
+    "Until now: only a whole district dark 4+ hours",
+    "From 1 Jan: also 10%+ of a telco's cells in a circle",
+    "Report to TRAI in 24 hours; area, fix time posted online"
+   ],
+   "credit_line": "Sources: TRAI, Beebom, The Hans India"
+  },
+  {
+   "type": "detail",
+   "stat": "24 HOURS",
+   "stat_label": "Before an Outage Earns Validity or a Rebate",
+   "bullets": [
+    "Prepaid: validity extended by the days lost",
+    "Postpaid: pro-rata rent rebate on the next bill",
+    "TRAI's text ties this relief to district-wide outages"
+   ],
+   "credit_line": "Sources: TRAI, Beebom, Gizbot"
+  },
+  {
+   "type": "detail",
+   "stat": "2 DAYS",
+   "stat_label": "Extra Validity for a 36-Hour District Outage",
+   "bullets": [
+    "9 am Monday to 9 pm Tuesday: 15 h + 21 h",
+    "Over 12 hours in a calendar day counts as a full day",
+    "So a 28-day plan would run 30 days"
+   ],
+   "credit_line": "idly's maths. Sources: TRAI, Beebom, Gizbot"
+  }
+ ]
+}
