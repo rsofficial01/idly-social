@@ -1,0 +1,64 @@
+{
+ "acct": "idlynerd",
+ "slug": "idlynerd-1957-jumanji-new-years-eve",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Sacnilk",
+  "Bollywood Hungama",
+  "Free Press Journal",
+  "Koimoi",
+  "The Numbers",
+  "Box Office Mojo",
+  "MediaPost",
+  "Republic World"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Samay Raina Voices Kevin Hart in Hindi Jumanji, Opening 31 Dec",
+   "photo": "_work/2026-12-30-hourly-1957/desks/idlynerd/jumanji_trailer_bg.jpg",
+   "photo_credit": "Image: Sony Pictures, via jumanji.movie",
+   "focal": [
+    1.0,
+    0.5
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "31 DEC",
+   "stat_label": "Jumanji: Open World Opens in Indian Cinemas",
+   "bullets": [
+    "In English, Hindi, Tamil and Telugu, with 3D shows",
+    "Hindi: Samay Raina voices Kevin Hart's Mouse Finbar",
+    "Sony Pictures India moved it from 25 December"
+   ],
+   "credit_line": "Sources: Sacnilk, Bollywood Hungama, Free Press Journal, NewsBytes"
+  },
+  {
+   "type": "detail",
+   "stat": "1 LAKH+",
+   "stat_label": "Day-One Tickets Booked Before Release",
+   "bullets": [
+    "Sacnilk: 1.01 lakh incl. block seats, 6:02 PM",
+    "Bollywood Hungama: 1,07,096 by 3:45 PM, 30 Dec",
+    "3D shows lead both trackers' counts"
+   ],
+   "credit_line": "Trade trackers' counts. Sources: Sacnilk, Bollywood Hungama"
+  },
+  {
+   "type": "detail",
+   "stat": "₹5.05 CR",
+   "stat_label": "Jumanji: The Next Level's India Day One",
+   "bullets": [
+    "The bar for Open World's India opening, 31 Dec",
+    "Friday 13 Dec 2019; previews added ₹1.15 crore",
+    "US-Canada: Open World $55.6M, The Next Level $59.2M"
+   ],
+   "credit_line": "idly's comparison. Sources: Bollywood Hungama, Republic World, The Numbers, Box Office Mojo"
+  }
+ ]
+}
