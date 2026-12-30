@@ -1,0 +1,98 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-0756-ev-1-in-15",
+ "headline": "Jan-Nov: 1 in 15 New Cars Registered Was Electric. Windsor Led",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none",
+ "tags": [
+  "mgmotorin"
+ ],
+ "tag_evidence": "Image owner is JSW MG Motor India. MG's own Windsor EV page (https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india) and its newsroom page link instagram.com/MGMotorIN as the brand's Instagram (checked in the page HTML on 30 Dec 2026). Verified badge not checked from this session.",
+ "sources": [
+  "https://www.autocarindia.com/industry/new-models-account-for-23-percent-of-indias-2026-ev-sales-441700",
+  "https://www.autocarindia.com/industry/mgs-ev-market-share-falls-despite-windsor-retaining-sales-lead-in-2026-441714",
+  "https://autocarpro.in/analysis/the-new-ev-pecking-order-136810",
+  "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+  "https://www.carwale.com/mg-cars/windsor-ev/",
+  "https://www.carwale.com/tata-cars/punch-ev/",
+  "https://www.cardekho.com/tata/punch-ev",
+  "https://www.autocarindia.com/car-news/tata-punch-ev-facelift-launched-at-rs-969-lakh-439066"
+ ],
+ "facts": {
+  "3,32,192 (3.32 lakh) electric cars registered in India, Jan-Nov 2026 (VAHAN)": [
+   "https://www.autocarindia.com/industry/mgs-ev-market-share-falls-despite-windsor-retaining-sales-lead-in-2026-441714",
+   "https://autocarpro.in/analysis/the-new-ev-pecking-order-136810",
+   "https://www.autocarindia.com/industry/new-models-account-for-23-percent-of-indias-2026-ev-sales-441700"
+  ],
+  "Up 86% on Jan-Nov 2025": [
+   "https://www.autocarindia.com/industry/new-models-account-for-23-percent-of-indias-2026-ev-sales-441700",
+   "https://autocarpro.in/analysis/the-new-ev-pecking-order-136810"
+  ],
+  "EV share of new car (four-wheeler) registrations 6.7%, up from 4.2% a year earlier": [
+   "https://www.autocarindia.com/industry/new-models-account-for-23-percent-of-indias-2026-ev-sales-441700",
+   "https://autocarpro.in/analysis/the-new-ev-pecking-order-136810"
+  ],
+  "MG Windsor EV 40,519 registrations Jan-Nov 2026, best-selling electric car": [
+   "https://www.autocarindia.com/industry/mgs-ev-market-share-falls-despite-windsor-retaining-sales-lead-in-2026-441714",
+   "https://autocarpro.in/analysis/the-new-ev-pecking-order-136810"
+  ],
+  "Tata Punch EV 37,371": [
+   "https://www.autocarindia.com/industry/new-models-account-for-23-percent-of-indias-2026-ev-sales-441700",
+   "https://autocarpro.in/analysis/the-new-ev-pecking-order-136810"
+  ],
+  "Mahindra XEV 9S 35,421": [
+   "https://www.autocarindia.com/industry/new-models-account-for-23-percent-of-indias-2026-ev-sales-441700",
+   "https://autocarpro.in/analysis/the-new-ev-pecking-order-136810"
+  ],
+  "MG's EV market share fell from 29.7% to 18.5%": [
+   "https://www.autocarindia.com/industry/mgs-ev-market-share-falls-despite-windsor-retaining-sales-lead-in-2026-441714",
+   "https://autocarpro.in/analysis/the-new-ev-pecking-order-136810"
+  ],
+  "Windsor EV starts at ₹14.85 lakh ex-showroom (Excite, ₹14,84,800)": [
+   "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+   "https://www.carwale.com/mg-cars/windsor-ev/"
+  ],
+  "Windsor EV from ₹9.99 lakh with MG's battery rental (BaaS) plus a per-km fee": [
+   "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+   "https://www.carwale.com/mg-cars/windsor-ev/"
+  ],
+  "Tata Punch EV starts at ₹9.89 lakh ex-showroom": [
+   "https://www.carwale.com/tata-cars/punch-ev/",
+   "https://www.cardekho.com/tata/punch-ev"
+  ],
+  "idly's maths: 6.7% = about 1 in 15 (1/0.067 = 14.9); 3,32,192 / 334 days = about 995 a day; 40,519 - 37,371 = 3,148": [
+   "computed from https://www.autocarindia.com/industry/new-models-account-for-23-percent-of-indias-2026-ev-sales-441700",
+   "computed from https://autocarpro.in/analysis/the-new-ev-pecking-order-136810"
+  ],
+  "Tata Punch EV from ₹6.49 lakh ex-showroom with Tata's battery rental (BaaS), plus ₹2.6/km": [
+   "https://www.carwale.com/tata-cars/punch-ev/",
+   "https://www.autocarindia.com/car-news/tata-punch-ev-facelift-launched-at-rs-969-lakh-439066"
+  ]
+ },
+ "photo_source": {
+  "page": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+  "image_url": "https://mgmotor.scene7.com/is/image/mgmotor/012-windsor-pro-banner-images-portrait?wid=2160&fmt=jpg&qlt=92",
+  "licence": "Manufacturer product image (JSW MG Motor India), from the maker's own Windsor EV page; credited 'Image: JSW MG Motor India'",
+  "author": "JSW MG Motor India",
+  "owner": "JSW MG Motor India",
+  "size": [
+   2160,
+   3840
+  ],
+  "subject": "MG Windsor EV (dark blue), front three-quarter, driving on a highway with hills and clouds behind; 'WINDSOR EV' badge in the plate holder (no registration number); no people, no text, no watermark",
+  "faces": 0,
+  "framing": {
+   "photo": "_work/2026-12-30-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+   "focal": [
+    0.5,
+    0.635
+   ],
+   "zoom": 1.0,
+   "note": "framing.py: ok, focal 0.5/0.5, zoom 1.0, downscaled 0.5 (no upscale). Moved focal y to 0.635 so the whole car sits at about 15-51% of the frame height: roof clear of the logo (top 12.6%), wheels above the headline block (bottom 45%); full car width kept with margins."
+  },
+  "credit": "Image: JSW MG Motor India",
+  "viewed": true
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-0756-ev-1-in-15",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Autocar India",
+  "Autocar Professional"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Jan-Nov: 1 in 15 New Cars Registered Was Electric. Windsor Led",
+   "photo": "_work/2026-12-30-hourly-0756/desks/idlyautomotive/frame/cover_source.png",
+   "photo_credit": "Image: JSW MG Motor India",
+   "focal": [
+    0.5,
+    0.635
+   ],
+   "zoom": 1.0
+  },
+  {
+   "type": "detail",
+   "stat": "3.32 LAKH",
+   "stat_label": "Electric Cars Registered in India, Jan-Nov 2026",
+   "bullets": [
+    "Up 86% on the same 11 months of 2025",
+    "6.7% of all new cars, up from 4.2%",
+    "About 1,000 a day, or 1 in 15 cars, by idly's maths"
+   ],
+   "credit_line": "VAHAN registrations. Sources: Autocar India, Autocar Professional"
+  },
+  {
+   "type": "detail",
+   "stat": "40,519",
+   "stat_label": "Windsor EVs Registered Jan-Nov, Still India's No. 1",
+   "bullets": [
+    "Tata Punch EV: 37,371",
+    "Mahindra XEV 9S: 35,421",
+    "Windsor's lead: 3,148, with December still to count"
+   ],
+   "credit_line": "VAHAN registrations, Jan-Nov 2026; lead is idly's maths. Sources: Autocar India, Autocar Professional"
+  },
+  {
+   "type": "detail",
+   "stat": "₹14.85 LAKH",
+   "stat_label": "Where the No. 1 Windsor EV's Price Starts",
+   "bullets": [
+    "Or ₹9.99 lakh with MG's battery rental, plus a per-km fee",
+    "Tata Punch EV: ₹9.89 lakh, or ₹6.49 lakh with rental",
+    "Ex-showroom prices as listed on 30 December"
+   ],
+   "credit_line": "Sources: MG Motor India, CarWale, CarDekho, Autocar India"
+  }
+ ]
+}
