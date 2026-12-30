@@ -1,0 +1,80 @@
+[
+ {
+  "size": 100,
+  "lines": 3,
+  "overflow": false,
+  "top": 950,
+  "credit_line": "Image: Nike",
+  "slug": "idlyhype-1957-corteiz-black-shox",
+  "slide": 1,
+  "type": "cover",
+  "jpg": "posts/2026-12-30/idlyhype-1957-corteiz-black-shox/01.jpg",
+  "scale": 0.594
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "idly's maths at 29 Dec's ₹93.60 close. Sources: Nike, Complex, Sneaker News, Captain Creps",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1957-corteiz-black-shox",
+  "slide": 2,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlyhype-1957-corteiz-black-shox/02.jpg",
+  "scale": null
+ },
+ {
+  "stat": 272,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Checked by idly, 30 Dec, 8:10 PM IST. Sources: Superkicks, VegNonVeg, Nike, afaqs",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1957-corteiz-black-shox",
+  "slide": 3,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlyhype-1957-corteiz-black-shox/03.jpg",
+  "scale": null
+ },
+ {
+  "stat": 320,
+  "label": 54,
+  "bullet": 44,
+  "overflow": false,
+  "credit_line": "Sources: Nike, Sneaker News, Sole Retriever, Complex",
+  "credit_injected": false,
+  "credit_collision": [],
+  "credit_truncated": false,
+  "credit_inside": true,
+  "credit_rect": [
+   72,
+   1180,
+   1008,
+   1200
+  ],
+  "slug": "idlyhype-1957-corteiz-black-shox",
+  "slide": 4,
+  "type": "detail",
+  "jpg": "posts/2026-12-30/idlyhype-1957-corteiz-black-shox/04.jpg",
+  "scale": null
+ }
+]

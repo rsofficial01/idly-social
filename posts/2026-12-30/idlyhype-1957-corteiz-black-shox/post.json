@@ -1,0 +1,63 @@
+{
+ "acct": "idlyhype",
+ "slug": "idlyhype-1957-corteiz-black-shox",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "Nike",
+  "Complex",
+  "Sneaker News",
+  "Captain Creps",
+  "Superkicks",
+  "VegNonVeg",
+  "afaqs"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Corteiz's Black Shox Hits SNKRS Today. Nike.in Doesn't List It",
+   "photo": "_work/2026-12-30-hourly-1957/desks/idlyhype/frame_r419_7/cover_source.png",
+   "photo_credit": "Image: Nike",
+   "focal": [
+    0.55,
+    0.45
+   ],
+   "zoom": 1.1
+  },
+  {
+   "type": "detail",
+   "stat": "$190",
+   "stat_label": "US Price of Corteiz's Black Shox R419",
+   "bullets": [
+    "On Nike SNKRS from 30 Dec; code IQ9951-002",
+    "Corteiz sold it first on r419.com, 25 Dec",
+    "About ₹17,784, before import duty and shipping"
+   ],
+   "credit_line": "idly's maths at 29 Dec's ₹93.60 close. Sources: Nike, Complex, Sneaker News, Captain Creps"
+  },
+  {
+   "type": "detail",
+   "stat": "₹13,995",
+   "stat_label": "What India Gets: The Plain Black-Red Shox R4",
+   "bullets": [
+    "Superkicks' price; the R419 is Corteiz's R4 redesign",
+    "No R419 on Nike.in, Superkicks or VegNonVeg",
+    "Nykaa has run Nike.in since Feb 2026; no SNKRS Web"
+   ],
+   "credit_line": "Checked by idly, 30 Dec, 8:10 PM IST. Sources: Superkicks, VegNonVeg, Nike, afaqs"
+  },
+  {
+   "type": "detail",
+   "stat": "3",
+   "stat_label": "Colourways in Corteiz's Shox R419 Pack",
+   "bullets": [
+    "Game Royal, Metallic Silver, and now Black",
+    "Corteiz's Clint419 put his C-Star logo on the toe",
+    "CRTZ Shox logos on tongue, heel and sole"
+   ],
+   "credit_line": "Sources: Nike, Sneaker News, Sole Retriever, Complex"
+  }
+ ]
+}
