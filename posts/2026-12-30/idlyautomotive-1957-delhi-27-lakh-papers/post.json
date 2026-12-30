@@ -1,0 +1,61 @@
+{
+ "acct": "idlyautomotive",
+ "slug": "idlyautomotive-1957-delhi-27-lakh-papers",
+ "date": "30 Dec 2026",
+ "format": "news",
+ "story_id": null,
+ "idly_article": false,
+ "sources": [
+  "PIB",
+  "Autocar Professional",
+  "Delhi Traffic Police",
+  "Business Today",
+  "CarDekho"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "27 Lakh Delhi Vehicles Lack a Valid PUC, Fitness Certificate or Insurance",
+   "photo": "_work/2026-12-30-hourly-1957/desks/idlyautomotive/frame_indiagate/cover_source.png",
+   "photo_credit": "Photo: Rachit Chaudhary / Unsplash",
+   "focal": [
+    0.575,
+    0.59
+   ],
+   "zoom": 1.2
+  },
+  {
+   "type": "detail",
+   "stat": "27,37,214",
+   "stat_label": "Delhi Vehicles Missing at Least One Valid Paper",
+   "bullets": [
+    "Fitness certificate, PUC or insurance: at least one invalid",
+    "All of them still have a valid registration",
+    "Nitin Gadkari's Rajya Sabha reply, 30 December"
+   ],
+   "credit_line": "Sources: PIB (Road Transport Ministry), Autocar Professional"
+  },
+  {
+   "type": "detail",
+   "stat": "₹10,000",
+   "stat_label": "Delhi Challan for Driving Without a Valid PUC",
+   "bullets": [
+    "No insurance: ₹2,000, and ₹4,000 if caught again",
+    "PUC fine: Section 190(2), Motor Vehicles Act",
+    "Amounts from Delhi Traffic Police's fine list"
+   ],
+   "credit_line": "Sources: Delhi Traffic Police, Business Today, CarDekho"
+  },
+  {
+   "type": "detail",
+   "stat": "2,219",
+   "stat_label": "Vehicles Scrapped in Delhi Since 2022-23",
+   "bullets": [
+    "UP's NCR districts: 1,92,195, about 87 times more",
+    "Scrapping: up to 25% off road tax, 50% for BS-I",
+    "Plus no registration fee on your next vehicle"
+   ],
+   "credit_line": "To 14 Dec 2026; 87x is idly's maths. Sources: PIB, Autocar Professional"
+  }
+ ]
+}

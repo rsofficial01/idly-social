@@ -1,0 +1,72 @@
+{
+ "account": "idlyautomotive",
+ "slug": "idlyautomotive-1957-delhi-27-lakh-papers",
+ "headline": "27 Lakh Delhi Vehicles Lack a Valid PUC, Fitness Certificate or Insurance",
+ "story_id": null,
+ "idly_article": false,
+ "format": "news",
+ "special": "none",
+ "tags": [],
+ "tag_evidence": {},
+ "sources": [
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+  "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910",
+  "https://traffic.delhipolice.gov.in/en/node/24",
+  "https://www.businesstoday.in/india/story/delhi-no-puc-no-fuel-rule-back-petrol-diesel-cng-lpg-pollution-under-control-certificate-527007-2026-04-23",
+  "https://cardekho.com/india-car-news/motor-vehicles-act-2019-know-all-changes-in-fines-and-penalties-for-offenders-24278.htm"
+ ],
+ "facts": {
+  "27,37,214 vehicles with valid registration in Delhi do not have a valid fitness certificate or valid PUCC or valid insurance (i.e. at least one of the three is missing), 'as on date'": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+   "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910",
+   "https://ibgnews.com/2026/12/30/delhi-ncr-scraps-over-2-60-lakh-old-vehicles/"
+  ],
+  "Figure given by road transport minister Nitin Gadkari in a written Rajya Sabha reply; PIB release posted 30 Dec 2026, 6:13 PM (Wednesday)": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+   "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910"
+  ],
+  "2,60,692 vehicles scrapped at RVSFs in Delhi/NCR, FY2022-23 to 14 Dec 2026": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+   "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910"
+  ],
+  "Delhi 2,219; Uttar Pradesh (NCR) 1,92,195; Haryana 66,278; no Rajasthan RVSF in NCR": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+   "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910"
+  ],
+  "FY2026-27 (to 14 Dec) 1,05,533 vs FY2025-26 1,02,997": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+   "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910"
+  ],
+  "Certificate of Deposit: no registration certificate fee on the vehicle registered against it (GSR 714(E)); motor vehicle tax concession up to 25% non-transport / 15% transport (GSR 720(E)); implemented by states/UTs": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+   "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910"
+  ],
+  "Delhi: driving without a valid PUC = ₹10,000 fine, Section 190(2) MV Act (Delhi Traffic Police list: 'W/O PUCC 115 CMVR/190(2) MVA 10000 10000'). Note: a 7 Dec 2026 Business Today/PTI piece gives ₹1,000 first offence; the official Delhi Traffic Police list and Business Today's 23 Apr 2026 report give ₹10,000, so the slide attributes the amount to Delhi Traffic Police's list": [
+   "https://traffic.delhipolice.gov.in/en/node/24",
+   "https://www.businesstoday.in/india/story/delhi-no-puc-no-fuel-rule-back-petrol-diesel-cng-lpg-pollution-under-control-certificate-527007-2026-04-23"
+  ],
+  "Driving without insurance: ₹2,000 first offence, ₹4,000 subsequent (Section 146/196 MV Act; Delhi Traffic Police list; MV Amendment Act 2019)": [
+   "https://traffic.delhipolice.gov.in/en/node/24",
+   "https://cardekho.com/india-car-news/motor-vehicles-act-2019-know-all-changes-in-fines-and-penalties-for-offenders-24278.htm"
+  ],
+  "idly's maths: 1,92,195 / 2,219 = 86.6, about 87 times": [
+   "main: computed from https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+   "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910"
+  ],
+  "GSR 200(E) dated 26.03.2025: motor vehicle tax concession up to 50% against a Certificate of Deposit for BS-I and earlier vehicles (and BS-II medium/heavy goods and passenger vehicles)": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+   "https://www.autocarpro.in/news/over-26-lakh-vehicles-scrapped-at-delhi-ncr-facilities-since-2022-23-136910"
+  ]
+ },
+ "photo": {
+  "url": "https://images.unsplash.com/photo-1596601133894-f5acb46b3732?q=90&w=4000",
+  "page": "https://unsplash.com/photos/white-concrete-arch-during-night-time-4TPjD2ic3qI",
+  "licence": "Unsplash License (free; not Unsplash+), checked on the photo page 30 Dec 2026",
+  "author": "Rachit Chaudhary (@rachitchaudhary)",
+  "w": 4000,
+  "h": 2667,
+  "file": "_work/2026-12-30-hourly-1957/desks/idlyautomotive/delhi_indiagate_rachit.jpg",
+  "viewed": true,
+  "what": "India Gate, New Delhi, at night (tagged location: India Gate, New Delhi), with motion-blurred traffic incl. an auto-rickshaw; no readable number plates; people only as tiny distant silhouettes"
+ }
+}
