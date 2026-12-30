@@ -1,0 +1,6 @@
+{
+ "self": "_work/2026-12-30-hourly-1957/selfscores/idlynews-1957-telangana-delimitation.v2.json",
+ "reviewer": "_work/2026-12-30-hourly-1957/gates/answers/idlynews-G4-202351.score.json",
+ "g4": "idlynews-G4-202351",
+ "notes": "MIN per check 13/14 (reply 1). Cover photo: Commons 3840px rendition of the 2560x1920 original (upload.wikimedia.org returned 429 throughout); CC BY 2.0, thotfulspot; no tag. Cover headline has a non-breaking space in 'Keralam 10' (keep it). No Tamil Nadu claim; baseline check ran clean. After publishing, optionally log to the baseline (delimitation thread): Telangana Assembly resolution 30 Dec."
+}
