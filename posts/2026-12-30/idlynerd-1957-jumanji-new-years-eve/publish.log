@@ -1,0 +1,26 @@
+{
+  "status": "posted",
+  "story_id": null,
+  "account": "idlynerd",
+  "media_id": "18125743334516253",
+  "permalink": "https://www.instagram.com/p/Dhk7FcBoEfO/",
+  "posted_at": "2026-12-30T14:59:47+00:00",
+  "date": "2026-12-30",
+  "slot": "pm",
+  "images": [
+    "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-30/idlynerd-1957-jumanji-new-years-eve/01.jpg",
+    "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-30/idlynerd-1957-jumanji-new-years-eve/02.jpg",
+    "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-30/idlynerd-1957-jumanji-new-years-eve/03.jpg",
+    "https://raw.githubusercontent.com/rsofficial01/idly-social/main/posts/2026-12-30/idlynerd-1957-jumanji-new-years-eve/04.jpg"
+  ],
+  "score_total": 12,
+  "tagged": [
+    "sonypictures",
+    "jumanjimovie"
+  ]
+}
+
+  warning: baseline (tn): this caption touches 6 known items, 3 needing care (aiadmk-2011-media-access-retrospective: single_source, gim-2019-committed: disputed, gim-2019-realised: single_source); run: python3 -m pipeline.baseline check --region tn --file <caption file>
+  @idlynerd: quota 1/25 used in the last 24h
+  container 18042529181886268 created; waiting for FINISHED
+  published @idlynerd: https://www.instagram.com/p/Dhk7FcBoEfO/
